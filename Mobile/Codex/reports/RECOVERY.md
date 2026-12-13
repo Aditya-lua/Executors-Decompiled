@@ -102,3 +102,63 @@ excluded from this repository.
 Recovered decompiled Roblox client code remains (c) Roblox Corporation; the
 Codex/"Ocean" executor code is analyzed here for research and documentation
 only. No executor binaries are redistributed in this repository.
+
+
+## Fourth pass addendum (2026-12-13, runtime-emulation)
+
+A fourth pass ran the library under a Unicorn-based emulation harness
+(`scripts/prelude-emu.py`): ELF mapped at Ghidra-parity addresses, 169 imports
+stubbed, 156 static constructors executed, `JNI_OnLoad` driven to completion.
+
+New confirmed findings:
+
+- **Product identity**: the UI/product codename is **Wave** — decrypted UI
+  strings ("Welcome to Wave", "Wave for Android", "How Wave starts and
+  behaves."), storage paths (`/sdcard/Wave/workspace`,
+  `/sdcard/Wave/autoexecute`, `/sdcard/Wave/ui_preferences.txt`), and the
+  `wave_desktop_mobile_ui.txt` preferences file. `Ocean` (SONAME
+  `libocean_android.so`) remains the library codename; the log tag is
+  `OceanAndroid`.
+- **VM binding proven live**: the binder's `dl_iterate_phdr` walk matches the
+  module name `libroblox.so` and logs `Roblox VM binding %s` on the real
+  `OceanAndroid` tag. In emulation it binds against the fake module record the
+  harness provides.
+- **Runtime string table fully decrypted**: the in-place `.data` obfuscation is
+  applied by the 156 static constructors. Post-init memory contains the whole
+  plaintext dictionary (692 strings, see
+  [data/decrypted-runtime-dictionary.txt](data/decrypted-runtime-dictionary.txt)):
+  - the complete `wave_decompiler` RTTI surface — `LVM::AstStatBlock`,
+    `FunctionDecompiler`, `StructuredEmitter::emitStepMachine`,
+    `TransformerSet::runFixedPoint`, `materializeLoopCarried`,
+    `renderRegisterMachine`, `tryExpressionDag`, `MachineLoopIsland`,
+    `MachineCaptureContext`, `DecompileJob`;
+  - executor internals: `SetFpsCap(LState*)`, `EnsureDrawingHook()`,
+    `DrawingObject`, `AsyncHttpJob`, `RequestHandler`/`OnRequest`/
+    `OnServerRequest`;
+  - the Roblox globals list the environment binds (`game`, `Game`,
+    `Workspace`, `plugin`, `script`, `shared`, `Vector2/3`, `CFrame`,
+    `RaycastResult`, `UDim2`, `UDim`, `Rect`, `Color3`, `NumberRange`);
+  - the `writefile` extension blocklist (`.exe .scr .bat .com .csh .msi .vbs
+    .vbe .wsf .wsh .ps1 .dll .apk .dex .pif .cmd .lnk .reg .hta .jar .jse
+    .msc .msp .cpl`).
+- **Environment descriptor tables** at `0x866358/0x866398/0x8663e8` (Ghidra)
+  are iterator snapshots of one master (name, value) list consumed by the
+  prelude loader's registration loop; the `RobloxEncoder` type is the
+  template-expansion engine's encoder class.
+- **Prelude plaintext status**: still not recovered, with the gate now
+  precisely identified. The loader (`FUN_00251474`) requires an executor
+  script-context object whose creation happens on the task-driven worker
+  path (`FUN_00308bc8` "get-or-create script context for VM" -> init cluster
+  `FUN_00309014`/`FUN_00309230` -> loader call site `0x30a5b4`), triggered by
+  Roblox-side lifecycle events that a static host cannot produce. Direct
+  invocation with captured worker arguments fails the context check
+  (`ctx+0x48 == 0`), and the expansion engine (`FUN_0046d420` +
+  `FUN_00442b18` + coroutine worker `FUN_0024d21c`) requires that context.
+  Unhandled-exception paths in the emulation (a `std::system_error("thread::
+  detach failed")` from skipped threads) were diagnosed and fixed via fake
+  pthread handles; C++ unwind support was enabled by injecting the
+  `PT_GNU_EH_FRAME` phdr the linker omitted.
+
+Harness usage: `python3 scripts/prelude-emu.py libcodex_android.so` (env vars
+`EMU_ENTRY`, `NEUTRAL_LUA`, `NEUTRAL_RANGE`, `RUN_WORKER`, `CALL_LOADER`,
+`TRACE_BLOCKS`, `FAKE_FOPEN`). Requires `pip install unicorn capstone`.

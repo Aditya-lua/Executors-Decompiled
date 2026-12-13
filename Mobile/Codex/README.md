@@ -12,6 +12,7 @@ original buildable project. Android/executor runtime behavior was not tested.
 
 - [Recovery report](reports/RECOVERY.md)
 - [Three-pass deep-dive report](reports/deep-dive-2026-12-13.txt)
+- [Runtime-decrypted string dictionary](data/decrypted-runtime-dictionary.txt)
 - [Input identity and provenance](evidence/input.json)
 - [Native function index](data/functions.tsv)
 
@@ -20,10 +21,10 @@ original buildable project. Android/executor runtime behavior was not tested.
 | Artifact | Coverage |
 | --- | --- |
 | Native core | 4,145 of 4,151 `libcodex_android.so` (arm64-v8a) functions as Ghidra pseudocode (99.86%) |
-| String layer | Full string dumps, 1,202 string→function cross-references, 83 ChaCha20-encrypted strings decrypted |
+| String layer | Full string dumps, 1,202 string→function cross-references, 83 ChaCha20-encrypted strings decrypted, 692-string runtime dictionary decrypted via constructor emulation |
 | Injection evidence | 2 patched Java classes documented; 2-line `System.loadLibrary` injection |
 | Embedded Luau | Compiler, VM, buffer library, FastFlag set, and the `wave` bytecode decompiler identified |
-| UI stack | Dear ImGui + Vulkan backend proven from log strings and RTTI |
+| UI stack | Dear ImGui + Vulkan backend proven from log strings and RTTI; product codename "Wave" confirmed from decrypted UI strings |
 
 The stock `libroblox.so` engine and the x86_64 executor variant are inventoried,
 not decompiled.
