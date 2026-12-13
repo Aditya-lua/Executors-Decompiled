@@ -1,0 +1,1381 @@
+== 0x1f4850 (13 strings)
+   %.17g
+   '%s' is not a callback member
+   \u%04x
+   `Y:Jm
+   decompiler option '%s' must be a boolean
+   decompiler option '%s' must be a number
+   decompiler option '%s' must be an integer between 0 and %u
+   getcustomasset: file '%s' does not exist
+   gethiddenproperty: property '%s' not found
+   o=}aV
+   sethiddenproperty: property '%s' not found
+   unsupported decompiler option '%s'
+   until
+== 0x239b24 (3 strings)
+   replicatesignal: Out of range value for Argument #%d ('%s')
+   replicatesignal: failed to convert argument #%d
+   until
+== 0x23fc1c (1 strings)
+   until
+== 0x251474 (1 strings)
+   actor observed %p global=%p
+== 0x258fe4 (2 strings)
+   run_on_actor: %s
+   until
+== 0x268e4c (1 strings)
+   y:_~P
+== 0x270af8 (13 strings)
+   '%.*s'...
+   3=zr K
+   ;yeY( n<
+   DW_EH_PE_aligned pointer encoding not supported
+   Expected %s (to close %s at column %d), got %s%s
+   LuauCompileLoopUnrollNegativeZero
+   Reached error limit (%d)
+   __metatable
+   attempt to illegally access private field
+   o	PRR,<
+   o=}aV
+   operator|
+   return
+== 0x29b91c (3 strings)
+   Hc|z?u
+   [font] Texture #%03d: resize failed. Will grow.
+   operator||
+== 0x29cbb0 (1 strings)
+   Hc|z?u
+== 0x29f0f8 (1 strings)
+   evaluateExpression
+== 0x2a60f8 (1 strings)
+   LuauExperimentalIfLocalSyntax
+== 0x2aaa60 (3 strings)
+   Expected '=' after variable name in 'while local', got ','; only a single binding is allowed
+   [font] Texture #%03d: resize failed. Will grow.
+   ~#ZC>
+== 0x2e0b8c (1 strings)
+   HTTP Error %d - %s
+== 0x2ecb74 (1 strings)
+   double
+== 0x2efc28 (1 strings)
+   %s is blocked for security reasons
+== 0x2f7160 (2 strings)
+   native observer installed entry=%p rva=0x44f9423
+   unknown
+== 0x2f8cb8 (4 strings)
+   NEGATIVE size=%.17g nargs=%d state=%p global=%p caller=%p pc=%d
+   frame=%d isC=%d source=%s line=%d name=%s proto=%p
+   fulcrum-buffer api=%u buffer=%p buffer_len=%u offset=%d length=%d pc=%d before=%u after=%u value=%.17g
+   recent=%u size=%.17g nargs=%d proto=%p pc=%d
+== 0x2f9ccc (1 strings)
+   actual-write=%u table=%p tableReg=%d key=%d pc=%d
+== 0x2fad5c (3 strings)
+   decoder-metatable=%p
+   frame=%d isC=%d source=%s line=%d name=%s proto=%p
+   fulcrum-register-write pc=%d virtualpc=%d opcode=%d key=%d
+== 0x2fe194 (7 strings)
+   %s%d buffer=%p len=%u prefix=%s
+   %s%d function=%p isC=%d nups=%u proto=%p native=%p name=%s
+   %s%d number=%.17g
+   %s%d string[%u]=%.*s
+   %s%d table=%p array=%d hashlog=%u
+   %s%d tag=%d bits=%llx
+   resume state=%p global=%p ci=%p nargs=%d
+== 0x2ffa9c (1 strings)
+   insn pc=%d raw=%08x decoded=%08x op=%u A=%u B=%u C=%u D=%d len=%d%s
+== 0x30130c (3 strings)
+   %s%d number=%.17g
+   %s%d tag=%d bits=%llx
+   [font] Texture #%03d: resize failed. Will grow.
+== 0x306218 (1 strings)
+   loaded %zu autoexecute script(s)
+== 0x307cc4 (1 strings)
+   session ready place=%lld job=%s global=%p
+== 0x308a64 (1 strings)
+   until
+== 0x308bc8 (1 strings)
+   until
+== 0x30ae90 (1 strings)
+   exec %s status=%d error=%s
+== 0x30f238 (1 strings)
+   until
+== 0x310250 (1 strings)
+   until
+== 0x3116f8 (2 strings)
+   stack overflow
+   thread identity=%d context=%p
+== 0x3125a8 (1 strings)
+   stack overflow
+== 0x312894 (1 strings)
+   stack overflow
+== 0x312a28 (3 strings)
+   integer
+   no value
+   stack overflow
+== 0x315774 (15 strings)
+   %s:%d: 
+   LuauCoroutineFinally
+   LuauCustomYieldablePcalls
+   __namecall
+   evaluateExpression
+   invalid argument #%d (%s expected, got %s)
+   invalid argument #%d (%s)
+   invalid argument #%d to '%s' (%s expected, got %s)
+   invalid argument #%d to '%s' (%s)
+   missing argument #%d
+   missing argument #%d (%s expected)
+   missing argument #%d to '%s' (%s expected)
+   no value
+   stack overflow
+   stack overflow (%s)
+== 0x31899c (1 strings)
+   false
+== 0x3193d4 (5 strings)
+   Cannot override instance member '%s' of parent class '%s' in child class '%s'
+   [font] Texture #%03d: resize failed. Will grow.
+   __init
+   luaR_constructobject
+   luaR_defaultcreateobject
+== 0x319f1c (9 strings)
+   %s.__init must be called with an instance of the class as its first argument
+   Class %s must define a constructor because it has private fields
+   Class %s must define a constructor because it is derived from a class that defines one
+   Class %s must define a constructor because it or a class it inherits from has private fields
+   Non-open class '%s' cannot be extended
+   Overriding comparison metamethods is not allowed ('%s' in class '%s')
+   The constructor of %s must be called with 2 arguments.  Got %d
+   __init
+   __tostring
+== 0x31b118 (16 strings)
+   %s:%d: %s
+   C stack overflow
+   LuauSkipDebugLocked
+   attempt to call missing method '%s' of %s
+   attempt to compare %s %s %s
+   attempt to concatenate %s with %s
+   attempt to index %s with %s
+   attempt to index %s with '%s'
+   attempt to modify a readonly table
+   attempt to perform arithmetic (%s) on %s
+   attempt to perform arithmetic (%s) on %s and %s
+   cannot index %s with a %s
+   invalid 'for' %s (number expected, got %s)
+   libroblox.so
+   stack overflow
+   this %s does not have a key named '%s'
+== 0x31c424 (1 strings)
+   cannot resume non-suspended coroutine
+== 0x31c4c8 (2 strings)
+   C stack overflow
+   cannot resume dead coroutine
+== 0x31c6e8 (5 strings)
+   LuauInlineHitsThreshold
+   LuauIsYieldableSimplify
+   LuauPcallErrorContinuationReentry
+   error in error handling
+   not enough memory
+== 0x31fce0 (6 strings)
+   LuauGcHeapShrinkFix
+   LuauGcTraceUdata
+   LuauRuntimeFeedback
+   LuauSandboxFreezesVectorMetatable
+   __index
+   memory allocation error: block too big
+== 0x321ae4 (5 strings)
+   00010203040506070809101112131415161718192021222324252627282930313233343536373839404142434445464748495051525354555657585960616263646566676869707172737475767778798081828384858687888990919293949596979899
+   LuauBufferSweep
+   LuauCageSplitData
+   [string "
+   double
+== 0x322cfc (1 strings)
+   LuauBufferCage
+== 0x323640 (3 strings)
+   LuauSaltedInterningTable
+   invalid key to 'next'
+   table overflow
+== 0x3247c4 (3 strings)
+   table index contains NaN
+   table index is NaN
+   table index is nil
+== 0x325c58 (1 strings)
+   integer
+== 0x32ab40 (26 strings)
+   %s%.*s
+   %s: bytecode type version mismatch (expected [%d..%d], got %d)
+   %s: bytecode version mismatch (expected [%d..%d], got %d)
+   '__index' chain too long; possible loop
+   '__len' must return a number
+   '__newindex' chain too long; possible loop
+   *error*
+   DebugLuauUserDefinedClassesRuntime
+   LuauLoadExplicitGcDisable
+   LuauPromoteProto
+   access private field of
+   assign private field of
+   attempt to access private instance field of a class
+   attempt to assign private field of an object with a different class
+   attempt to illegally access private field
+   attempt to illegally access private field of a class
+   extend
+   get length of
+   initial value
+   iterate over
+   limit
+   not enough memory
+   string length overflow
+   t'@)x#
+   unknown
+   verify object is an instance of
+== 0x33bf60 (36 strings)
+   "%.*s"
+   '%.*s'
+   '...'
+   '..='
+   '//='
+   '{{', which is invalid (did you mean '\{'?)
+   <eof>
+   <unknown>
+   Unicode character U+%x
+   Unicode character U+%x (did you mean '%s'?)
+   `%.*s`
+   `%.*s{
+   attribute
+   break
+   comment
+   decryption failed: %s
+   elseif
+   false
+   function
+   identifier
+   interpolated string
+   invalid UTF-8 sequence
+   local
+   malformed string
+   number
+   repeat
+   return
+   string
+   the beginning of an interpolated string
+   the end of an interpolated string
+   the middle of an interpolated string
+   unfinished comment
+   until
+   while
+   }%.*s`
+   }%.*s{
+== 0x33e87c (1 strings)
+   decryption failed: %s
+== 0x33f73c (1 strings)
+   vector
+== 0x340588 (16 strings)
+   @deprecated can be parametrized only by 1 argument
+   DebugLuauReportReturnTypeVariadicWithTypeSuffix
+   DebugLuauUserDefinedClasses
+   LuauAllowGlobalDeclarationToBeCalledClass
+   LuauExperimentalIfLocalSyntax
+   LuauExportValueSyntax
+   LuauNoInline
+   LuauParseErrorLimit
+   LuauRecursionLimit
+   LuauSolverV2
+   LuauTypeLengthLimit
+   Only constant string allowed as value for '%s'
+   Only constants keys 'use' and 'reason' are allowed for @deprecated attribute
+   Unknown argument '%s' for @deprecated. Only string constants for 'use' and 'reason' are allowed
+   Unknown argument type for @deprecated
+   reason
+== 0x3411ec (2 strings)
+   LuauExperimentalIfLocalSyntax
+   LuauSingleTypeOptionalPackReturnsAttributeParens
+== 0x34127c (22 strings)
+   LuauDeclarationFixCrashOnBadUnicode
+   LuauExperimentalWhileLocalSyntax
+   LuauTypeGroupInTypeArgumentsLocation
+   __add
+   __call
+   __concat
+   __div
+   __idiv
+   __index
+   __init
+   __iter
+   __len
+   __mod
+   __mul
+   __pow
+   __sub
+   __tostring
+   __unm
+   checked
+   deprecated
+   native
+   noinline
+== 0x341f50 (5 strings)
+   __index
+   __metatable
+   __mode
+   __newindex
+   __type
+== 0x3431a8 (2 strings)
+   %error-id%
+   number
+== 0x343b70 (15 strings)
+   Assigned expression must be a variable or a field
+   Exceeded allowed recursion depth; simplify your %s to make the code compile
+   Expected %s when parsing %s, got %s
+   Expected %s, got %s
+   Incomplete statement: expected a class definition after 'open'
+   Incomplete statement: expected assignment or a function call
+   Variable '%s' is constant and may not be reassigned
+   block
+   class
+   const
+   continue
+   declare
+   export
+   if statement
+   while loop
+== 0x345370 (5 strings)
+   Attributes are not supported on class declarations
+   Expected 'function' after local declaration with attribute, but got %s instead
+   for loop
+   index range
+   variable name
+== 0x346678 (25 strings)
+   Assigned expression must be a variable or a field
+   Classes cannot define '%s' as a metamethod
+   Exceeded allowed recursion depth; simplify your %s to make the code compile
+   Expected 'function', 'local function', 'const function', 'declare function' or a function type declaration after attribute, but got %s instead
+   Exporting values is not compatible with top-level return (export/return conflict)
+   Missing initializer in const declaration
+   Only class properties and functions can be declared within a class
+   Private class properties cannot start with '__'
+   Private class properties must begin with '_'
+   Public class properties cannot begin with '_'
+   The 'self' parameter cannot have a type annotation
+   Variable '%s' is constant and may not be reassigned
+   assignment
+   break statement must be inside a loop
+   class name
+   const
+   declare
+   export
+   expression
+   extends
+   method name
+   private
+   public
+   type alias
+   type name
+== 0x349394 (87 strings)
+   'export' may only be applied to top-level statements
+   'export' must be followed by an identifier or 'function'
+   'export' must be followed by an identifier or 'function'; try removing 'local'
+   'export' must be followed by an identifier, 'function', or a class declaration
+   'export' must be followed by an identifier, 'function', or a class declaration; try removing 'const'
+   'export' must be followed by an identifier, 'function', or a class declaration; try removing 'local'
+   'self' must be present as the unannotated first parameter
+   All declaration parameters aside from 'self' must be annotated
+   All declaration parameters must be annotated
+   Assigned expression must be a variable or a field
+   Attribute list cannot be empty
+   Attribute name is missing
+   Cannot duplicate attribute '@%s'
+   Cannot have more than one indexer on an extern type
+   Cannot use '%s' as a method name: names starting with '__' are reserved
+   Class nest exceeded the maximum depth of %zu
+   Class properties cannot start with '__'
+   Duplicate class member '%s'
+   Duplicate exported identifier '%s'
+   Exceeded allowed recursion depth; simplify your %s to make the code compile
+   Exceeded the maximum of %zu private fields in a class
+   Exceeded the maximum of %zu private methods in a class
+   Expected '=' after variable name in 'if local', got ','; only a single binding is allowed
+   Expected '=' after variable name in 'while local', got ','; only a single binding is allowed
+   Expected 'function' after export declaration with attribute, but got %s instead
+   Expected `type` keyword after `extern`, but got %s instead
+   Expected `with` keyword before listing properties of the external type, but got %s instead
+   Expected a function type declaration after attribute, but got %s instead
+   Expected a method type declaration after attribute, but got %s instead
+   Expected a statement, got ','; did you forget to wrap the list of return types in parentheses?
+   Expected blank or 'read' or 'write' attribute, got '%s'
+   Expected default type after type name
+   Expected default type pack after type pack name
+   Expected expression after ',' but got ')' instead
+   Expected type after ',' but got ')' instead
+   Expected type after ',' but got '>' instead
+   Expected type pack after '=', got type
+   Exporting values is not compatible with top-level return (export/return conflict)
+   Function return type annotations are written after ':' instead of '->'
+   Generic types come before generic type packs
+   Incomplete statement: expected a class definition after 'open'
+   Invalid attribute '@%s'
+   Only literals can be passed as arguments for attributes
+   Private class properties cannot start with '__'
+   Private class properties must begin with '_'
+   Public class properties cannot begin with '_'
+   String literal contains malformed escape sequence or \0
+   Type function cannot assign to outer local '%s'
+   Type function cannot reference outer local '%s'
+   Unexpected '!'; did you mean 'not'?
+   Variable '%s' is constant and may not be reassigned
+   attribute name
+   class
+   class property name
+   class reference expression
+   const
+   continue statement must be inside a loop
+   declare must be followed by an identifier, 'function', or 'extern type'
+   elseif
+   evaluateExpression
+   expression
+   extends
+   extern
+   field name
+   function
+   function name
+   function parameter list start
+   generic name
+   generic type pack annotation
+   global function declaration
+   global function name
+   global variable declaration
+   global variable name
+   if local declaration
+   if statement
+   method name
+   private
+   property name
+   property type annotation
+   supertype name
+   table field
+   type function name
+   type name
+   variable name
+   while local declaration
+   while loop
+   write
+== 0x352938 (3 strings)
+   Exceeded allowed recursion depth; simplify your %s to make the code compile
+   Unexpected '...' after type annotation
+   type annotation
+== 0x353a44 (8 strings)
+   Composite type was not an intersection or union.
+   Exceeded allowed recursion depth; simplify your %s to make the code compile
+   Exceeded allowed type length; simplify your type annotation to make the code compile
+   Expected '->' after '()' when parsing function type; did you mean 'nil'?
+   Mixing union and intersection types is not allowed; consider wrapping in parentheses.
+   Return types in function type annotations are written after '->' instead of ':'
+   function type
+   type annotation
+== 0x35463c (1 strings)
+   table type
+== 0x3546ac (1 strings)
+   Cannot have more than one table indexer
+== 0x35488c (2 strings)
+   table field
+   write
+== 0x35492c (5 strings)
+   Exceeded allowed recursion depth; simplify your %s to make the code compile
+   String literal contains malformed escape sequence or \0
+   function parameters
+   table field
+   type annotation
+== 0x355ed8 (17 strings)
+   Double braces are not permitted within interpolated strings; did you mean '\{'?
+   Exceeded allowed recursion depth; simplify your %s to make the code compile
+   Expected type, got %s
+   Interpolated string literal contains malformed escape sequence
+   Interpolated string literals cannot be used as types
+   Malformed interpolated string, expected expression inside '{}'
+   Malformed interpolated string, got %s
+   Malformed interpolated string; did you forget to add a '`'?
+   Malformed string; did you forget to finish it?
+   String literal contains malformed escape sequence
+   Unexpected '...' after type name; type pack is not allowed in this context
+   Using 'function' as a type annotation is not supported, consider replacing with a function type annotation e.g. '(...any) -> ...any'
+   attributes are not allowed in declaration context
+   field name
+   type annotation
+   typeof
+   typeof type
+== 0x3572ec (5 strings)
+   Malformed interpolated string; did you forget to add a '`'?
+   Malformed interpolated string; did you forget to add a '}'?
+   Unexpected '!='; did you mean '~='?
+   Unexpected '&&'; did you mean 'and'?
+   Unexpected '||'; did you mean 'or'?
+== 0x357fa8 (4 strings)
+   ; did you mean to use '{' when defining a table?
+   Expected %s (to close %s at column %d), got %s%s
+   Expected %s (to close %s at line %d), got %s%s
+   expression
+== 0x358304 (23 strings)
+   0123456789
+   ; did you forget to close %s at line %d?
+   Ambiguous syntax: this looks like an argument list for a function call, but could also be a start of new statement; use ';' to separate statements
+   Cannot use '...' outside of a vararg function
+   Double braces are not permitted within interpolated strings; did you mean '\{'?
+   Exceeded allowed recursion depth; simplify your %s to make the code compile
+   Expected '(', '{' or <string> when parsing function call, got %s
+   Expected ',' after table constructor element
+   Expected '=' after variable name in 'if local', got ','; only a single binding is allowed
+   Expected 'function' declaration after attribute, but got %s instead
+   Expected function call arguments after '('
+   Expected identifier when parsing %s, got %s
+   Expected identifier, got %s
+   Malformed number
+   Malformed string; did you forget to finish it?
+   String literal contains malformed escape sequence
+   const
+   expression
+   if local declaration
+   if then else expression
+   method name
+   table field
+   table literal
+== 0x35b48c (2 strings)
+   Reached error limit (%d)
+   vector
+== 0x35ce2c (1 strings)
+   vector
+== 0x365004 (11 strings)
+   %.17g
+   %.17g, %.17g, %.17g
+   %.17g, %.17g, %.17g, %.17g
+   %.9g, %.9g, %.9g
+   %.9g, %.9g, %.9g, %.9g
+   .%.*s
+   \x%02X
+   class %.*s (public fields: %zu, public methods: %zu, private fields: %u, private methods: %u)
+   false
+   function %s
+   {...}
+== 0x365c3c (2 strings)
+    (conflict)
+   function
+== 0x365f28 (2 strings)
+    (conflict)
+   } sizenode=%u
+== 0x365fc4 (44 strings)
+   '%.*s'
+   '%.*s'...
+   DebugLuauTimeTracing
+   LuauBytecodeLoadbSkip
+   LuauInlinerNamecallSelfFromMove
+   arshift
+   assert
+   atan2
+   bit32
+   boolean
+   btest
+   buffer
+   clamp
+   create
+   cross
+   extract
+   floor
+   frexp
+   getmetatable
+   isfinite
+   isinf
+   isnan
+   ldexp
+   log10
+   lrotate
+   lshift
+   magnitude
+   normalize
+   number
+   rawequal
+   rawget
+   rawlen
+   rawset
+   round
+   select
+   setmetatable
+   sqrt2
+   string
+   table
+   tonumber
+   tostring
+   typeof
+   unpack
+   vector
+== 0x36bd28 (37 strings)
+   DebugLuauBufferVectorFastcalls
+   LuauCompileTableBuiltinsCreateClear
+   byteswap
+   clear
+   countlz
+   countrz
+   create
+   getfenv
+   insert
+   optimize 
+   readf32
+   readf64
+   readi16
+   readi32
+   readi8
+   readu16
+   readu32
+   readu8
+   readvectorf32x2
+   readvectorf32x3
+   readvectorf32x4
+   replace
+   rrotate
+   rshift
+   setfenv
+   unpack
+   writef32
+   writef64
+   writei16
+   writei32
+   writei8
+   writeu16
+   writeu32
+   writeu8
+   writevectorf32x2
+   writevectorf32x3
+   writevectorf32x4
+== 0x36d6e4 (6 strings)
+   Exceeded function instruction limit; split the function into parts to compile
+   Exceeded jump distance limit; simplify the code to compile
+   Exceeded userdata type limit in the compilation options
+   Out of registers when trying to allocate %d registers: exceeded limit %d
+   __EXP
+   operator%
+== 0x36f390 (29 strings)
+   'export' may only be applied to top-level statements
+   :%d: %s
+   Class nest exceeded the maximum depth of %zu
+   Exceeded constant limit; simplify the code to compile
+   Exceeded jump distance limit; simplify the code to compile
+   Exceeded return count limit; simplify the code to compile
+   Local does not have corresponding variable
+   Out of local registers when trying to allocate %s: exceeded limit %d
+   Out of registers when trying to allocate %d registers: exceeded limit %d
+   boolean
+   builtin %s.%s/%d%s
+   builtin %s/%d%s
+   expression only compiled for side effects
+   freeze
+   getfenv
+   inlining failed: can't inline recursive calls
+   inlining failed: function is variadic
+   inlining failed: module uses getfenv/setfenv
+   ipairs
+   number
+   pairs
+   pcall
+   require
+   setfenv
+   string
+   table
+   three
+   vector
+   xpcall
+== 0x379780 (1 strings)
+   allocation: closure with %d upvalues
+== 0x37a2bc (3 strings)
+   Exceeded closure limit; simplify the code to compile
+   Out of registers when trying to allocate %d registers: exceeded limit %d
+   Out of upvalue registers when trying to allocate %s: exceeded limit %d
+== 0x37a5ac (1 strings)
+   Out of registers when trying to allocate %d registers: exceeded limit %d
+== 0x37a96c (3 strings)
+   'export' may only be applied to top-level statements
+   Exceeded jump distance limit; simplify the code to compile
+   Out of registers when trying to allocate %d registers: exceeded limit %d
+== 0x37bd9c (4 strings)
+   Attempt to access private field of a global
+   Exceeded constant limit; simplify the code to compile
+   Out of registers when trying to allocate %d registers: exceeded limit %d
+   Out of upvalue registers when trying to allocate %s: exceeded limit %d
+== 0x37d0c4 (7 strings)
+   Exceeded constant limit; simplify the code to compile
+   Exceeded jump distance limit; simplify the code to compile
+   Out of registers when trying to allocate %d registers: exceeded limit %d
+   allocation: table array %d
+   allocation: table hash %d
+   allocation: table hash %d array %d
+   allocation: table template %d
+== 0x37ecc4 (1 strings)
+   Exceeded jump distance limit; simplify the code to compile
+== 0x37f09c (3 strings)
+   Exceeded constant limit; simplify the code to compile
+   Out of registers when trying to allocate %d registers: exceeded limit %d
+   format
+== 0x37ff6c (1 strings)
+   Attempt to access undefined private field
+== 0x3809c4 (1 strings)
+   Out of registers when trying to allocate %d registers: exceeded limit %d
+== 0x380d88 (1 strings)
+   vector
+== 0x38151c (60 strings)
+   %*s%.*s
+   %s%s%s%s%s
+   ;yeY( n<
+   Attempt to assign static field of a class
+   Exceeded constant limit; simplify the code to compile
+   Exceeded jump distance limit; simplify the code to compile
+   Exceeded result count limit; simplify the code to compile
+   Expected %s (to close %s at column %d), got %s%s
+   Expected type pack after '=', got type
+   In window '%s': %s
+   Local %s used in the repeat..until condition is undefined because continue statement on line %d jumps over it
+   LuauCompileCapturedCallTarget
+   LuauCompileConstantModelIife
+   LuauCompileConstantRecordFix
+   LuauCompileInlineDepth
+   LuauCompileInlineThreshold
+   LuauCompileInlineThresholdMaxBoost
+   LuauCompileLoopUnrollNegativeZero
+   LuauCompileLoopUnrollThreshold
+   LuauCompileLoopUnrollThresholdMaxBoost
+   LuauCompileRequireNoInline
+   LuauCompileTableFoldConditionLocals
+   LuauCompileTableFoldFix
+   LuauExportedTypesParticipateInScc
+   LuauOptimizeExportTable
+   Out of registers when trying to allocate %d registers: exceeded limit %d
+   SetActiveID() 0x%08X in "%s"%*s(previously 0x%08X in "%s")
+   Type function cannot assign to outer local '%s'
+   [focus] FocusWindow("%s", UnlessBelowModal): prevented by "%s".
+   [imgui-error] (current settings: Assert=%d, Log=%d, Tooltip=%d)
+   [imgui-error] In window '%s': %s
+   [nav] NavInitRequest: from NavInitWindow(), init_for_nav=%d, window="%s", layer=%d
+   [popup] ClosePopupsOverWindow("%s")
+   __init
+   boolean
+   buffer
+   freeze
+   inlining failed: can't convert fixed returns to multret
+   inlining failed: can't inline recursive calls
+   inlining failed: high register pressure
+   inlining failed: mismatched enclosing classes
+   inlining failed: too expensive (cost %d, profit %.2fx)
+   inlining failed: too many inlined frames
+   inlining succeeded (cost %d, profit %.2fx, depth %d)
+   ipairs
+   loop unroll failed: invalid iteration count
+   loop unroll failed: mutable loop variable
+   loop unroll failed: too expensive (iterations %d, cost %d, profit %.2fx)
+   loop unroll failed: too many iterations (%d)
+   loop unroll succeeded (iterations %d, cost %d, profit %.2fx)
+   loop unroll succeeded: empty loop
+   normalize
+   number
+   pairs
+   setmetatable
+   string
+   thread
+   unknown
+   until
+   vector
+== 0x3bd33c (16 strings)
+   ##Popup_%08x
+   ##Tooltip_%02d
+   ##Tooltip_DragDrop_%02d
+   (void*)0x%p
+   0x%08X [override]
+   A4Phw
+   SetShortcutRouting(%s, flags=%04X, owner_id=0x%08X) -> always, no register
+   SetShortcutRouting(%s, flags=%04X, owner_id=0x%08X) -> filtered as potential char input
+   SetShortcutRouting(%s, flags=%04X, owner_id=0x%08X) -> score %d
+   [focus] SetNavWindow("%s")
+   [popup] - Closing PopupID 0x%08X Window "%s"
+   [popup] CloseCurrentPopup %d -> %d
+   [popup] ClosePopupToLevel(%d), restore_under=%d
+   [popup] OpenPopup("%s" -> 0x%08X)
+   [popup] OpenPopupEx(0x%08X)
+   decryption failed: %s
+== 0x3c7b28 (5 strings)
+   %s###Menu_%02d
+   [%05d] 
+   [%s] [%05d] 
+   evaluateExpression
+   sizeof...
+== 0x3d46d4 (5 strings)
+   [font] Created baked %.2fpx
+   [font] Discard baked %.2f for "%s"
+   [font] Failed packing %dx%d rectangle. Returning fallback.
+   [font] Texture #%03d: resize failed. Will grow.
+   [font] Texture #%03d: resize+repack %dx%d => Texture #%03d: %dx%d
+== 0x3de9f8 (1 strings)
+   until
+== 0x3e0dec (1 strings)
+   sizeof...
+== 0x3e31ec (1 strings)
+   qXrE2J
+== 0x3e6910 (2 strings)
+   *c(24p
+   readu16
+== 0x3e8078 (1 strings)
+   LuauCustomYieldablePcalls
+== 0x3ef148 (1 strings)
+   evaluateExpression
+== 0x3f2e14 (1 strings)
+   [table] 0x%08X RefScale %.3f -> %.3f, scaling width by %.3f
+== 0x3f522c (1 strings)
+   [table] Reconcile columns for table 0x%08X
+== 0x3f5668 (1 strings)
+   [table] - old %d -> new %d "%s"
+== 0x3f62e8 (1 strings)
+   until
+== 0x3f6568 (1 strings)
+   until
+== 0x3f6eb8 (1 strings)
+   evaluateExpression
+== 0x3fd794 (1 strings)
+   9NSt6__ndk110__function6__baseIFbvEEE
+== 0x4042c8 (2 strings)
+   ##Combo_%02d
+   ;yeY( n<
+== 0x406a8c (2 strings)
+   [selection] %s: Request: SetAll %d (= %s)
+   [selection] %s: Request: SetRange %lld..%lld (0x%llX..0x%llX) = %d (dir %d)
+== 0x409230 (1 strings)
+   countrz
+== 0x413338 (2 strings)
+   %d %d %d %d %d %d %d
+   %d %d %d %d %d %d %d %d %d
+== 0x413634 (1 strings)
+   %d %d %d
+== 0x413788 (1 strings)
+   3 %d %d %d %d %d %d %d %d %d %d %d %d %d %d %d %d %d %d
+== 0x413c64 (1 strings)
+   %02x 
+== 0x41f214 (1 strings)
+   inlining failed: too many inlined frames
+== 0x425e78 (1 strings)
+   inlining failed: too many inlined frames
+== 0x425fbc (2 strings)
+   String literal contains malformed escape sequence
+   Type function cannot assign to outer local '%s'
+== 0x4260f4 (2 strings)
+   Type function cannot assign to outer local '%s'
+   __pow
+== 0x426af4 (2 strings)
+   [font] Texture #%03d: resize failed. Will grow.
+   expand 3
+== 0x433c10 (1 strings)
+   [font] Texture #%03d: resize failed. Will grow.
+== 0x43dcb0 (3 strings)
+   [font] Texture #%03d: resize failed. Will grow.
+   [table] 0x%08X RefScale %.3f -> %.3f, scaling width by %.3f
+   inlining failed: too many inlined frames
+== 0x44cad4 (1 strings)
+   Mg:vh
+== 0x455e8c (1 strings)
+   evaluateExpression
+== 0x45a710 (1 strings)
+   evaluateExpression
+== 0x4acd50 (1 strings)
+   jte\Q
+== 0x4b7da4 (2 strings)
+   Expected %s (to close %s at column %d), got %s%s
+   until
+== 0x4c1724 (1 strings)
+   %.17g
+== 0x4c2b18 (2 strings)
+   o=}aV
+   vvvv{vvvvvv
+== 0x4c99d8 (1 strings)
+   decryption failed: %s
+== 0x4ca390 (1 strings)
+   until
+== 0x4d42bc (1 strings)
+   until
+== 0x4d5e94 (1 strings)
+   until
+== 0x4d6394 (1 strings)
+   until
+== 0x4e0358 (1 strings)
+   unknown
+== 0x4e1924 (1 strings)
+   until
+== 0x4f42e8 (1 strings)
+   until
+== 0x4f5614 (1 strings)
+   until
+== 0x4f59dc (1 strings)
+   Expected %s (to close %s at column %d), got %s%s
+== 0x4f5e88 (1 strings)
+   Expected %s (to close %s at column %d), got %s%s
+== 0x4f6628 (1 strings)
+   Expected %s (to close %s at column %d), got %s%s
+== 0x4f7530 (1 strings)
+   until
+== 0x4f8f44 (1 strings)
+   until
+== 0x4fb084 (1 strings)
+   unknown
+== 0x509ccc (1 strings)
+   until
+== 0x50a72c (1 strings)
+   until
+== 0x50cd50 (1 strings)
+   6qKRh
+== 0x510768 (1 strings)
+   LuauCompileCapturedCallTarget
+== 0x513fc0 (1 strings)
+   until
+== 0x514020 (1 strings)
+   until
+== 0x517238 (1 strings)
+   LuauCompileCapturedCallTarget
+== 0x524878 (1 strings)
+   fzK;h
+== 0x5284a4 (1 strings)
+   until
+== 0x530984 (1 strings)
+   [font] Texture #%03d: resize failed. Will grow.
+== 0x534e7c (8 strings)
+   '%.*s'...
+   BBBBBB
+   [font] Texture #%03d: resize failed. Will grow.
+   failed to read '%s'
+   get length of
+   gggggggggggggggMMMMMM
+   luaR_defaultcreateobject
+   until
+== 0x53e498 (1 strings)
+   until
+== 0x54e0e8 (1 strings)
+   unknown
+== 0x54e27c (1 strings)
+   unknown
+== 0x55b984 (1 strings)
+   [font] Texture #%03d: resize failed. Will grow.
+== 0x567ad8 (1 strings)
+   double
+== 0x5761b8 (1 strings)
+   double
+== 0x582510 (1 strings)
+   double
+== 0x582664 (1 strings)
+   double
+== 0x583740 (1 strings)
+   double
+== 0x5887a0 (1 strings)
+   e5!^P
+== 0x590830 (1 strings)
+   unknown
+== 0x5909d8 (1 strings)
+   unknown
+== 0x59565c (1 strings)
+   unknown
+== 0x597158 (1 strings)
+   right-brace
+== 0x598884 (1 strings)
+   6qKRh
+== 0x599d8c (1 strings)
+   right-brace
+== 0x59d7ec (1 strings)
+   unknown
+== 0x59f2cc (1 strings)
+   [font] Texture #%03d: resize failed. Will grow.
+== 0x5ac878 (1 strings)
+   [font] Texture #%03d: resize failed. Will grow.
+== 0x5aea28 (1 strings)
+   unknown
+== 0x5aecfc (1 strings)
+   unknown
+== 0x5af984 (1 strings)
+   The expression contained mismatched ( and ).
+== 0x5b0f04 (4 strings)
+   The expression contained mismatched ( and ).
+   [font] Texture #%03d: resize failed. Will grow.
+   decryption failed: %s
+   unknown
+== 0x5b8c70 (1 strings)
+   [font] Texture #%03d: resize failed. Will grow.
+== 0x5bc634 (1 strings)
+   [font] Texture #%03d: resize failed. Will grow.
+== 0x5c7be0 (1 strings)
+   unknown
+== 0x5cb508 (2 strings)
+   operator=
+   unknown
+== 0x5e8014 (1 strings)
+   unknown
+== 0x5e9400 (1 strings)
+   operator=
+== 0x5ea8cc (1 strings)
+   unknown
+== 0x5eaf5c (1 strings)
+   decryption failed: %s
+== 0x5ecda0 (1 strings)
+   SetShortcutRouting(%s, flags=%04X, owner_id=0x%08X) -> score %d
+== 0x5eddd4 (1 strings)
+   readvectorf32x2
+== 0x5ee924 (1 strings)
+   readvectorf32x2
+== 0x5f0594 (1 strings)
+   unknown
+== 0x5f507c (1 strings)
+   [font] Texture #%03d: resize failed. Will grow.
+== 0x5f5d60 (1 strings)
+   BBBBBB
+== 0x6022cc (1 strings)
+   																																													
+== 0x60c020 (1 strings)
+   pT'}u
+== 0x613f94 (1 strings)
+   BBBBBBBBBBBBBBB
+== 0x6151f8 (1 strings)
+   [font] Texture #%03d: resize failed. Will grow.
+== 0x660a58 (1 strings)
+   The expression contained mismatched ( and ).
+== 0x6627c0 (1 strings)
+   unknown
+== 0x662ba0 (4 strings)
+   The expression contained mismatched ( and ).
+   [font] Texture #%03d: resize failed. Will grow.
+   decryption failed: %s
+   unknown
+== 0x67aa00 (1 strings)
+   unknown
+== 0x67ab1c (2 strings)
+   [font] Texture #%03d: resize failed. Will grow.
+   unknown
+== 0x67c300 (1 strings)
+   [font] Texture #%03d: resize failed. Will grow.
+== 0x67c950 (2 strings)
+   [font] Texture #%03d: resize failed. Will grow.
+   decryption failed: %s
+== 0x67f2c0 (1 strings)
+   until
+== 0x680ee0 (4 strings)
+   Expected %s (to close %s at column %d), got %s%s
+   [font] Texture #%03d: resize failed. Will grow.
+   o=}aV
+   until
+== 0x684604 (1 strings)
+   until
+== 0x6848d8 (1 strings)
+   until
+== 0x685f84 (2 strings)
+   The expression contained mismatched ( and ).
+   [font] Texture #%03d: resize failed. Will grow.
+== 0x68ac7c (2 strings)
+   The expression contained mismatched ( and ).
+   [font] Texture #%03d: resize failed. Will grow.
+== 0x68e584 (1 strings)
+   TYYYYYYYYYYYYYYY
+== 0x692f24 (1 strings)
+   evaluateExpression
+== 0x6a7288 (1 strings)
+   [font] Texture #%03d: resize failed. Will grow.
+== 0x6a76a4 (1 strings)
+   [font] Texture #%03d: resize failed. Will grow.
+== 0x6a7bd4 (1 strings)
+   [font] Texture #%03d: resize failed. Will grow.
+== 0x6a8018 (1 strings)
+   [font] Texture #%03d: resize failed. Will grow.
+== 0x6b18b8 (1 strings)
+   [font] Texture #%03d: resize failed. Will grow.
+== 0x6c8994 (1 strings)
+   o=}aV
+== 0x6ce7b0 (1 strings)
+   [font] Texture #%03d: resize failed. Will grow.
+== 0x6d57c8 (1 strings)
+   operator|
+== 0x6e65a0 (5 strings)
+   Expected %s (to close %s at column %d), got %s%s
+   evaluateExpression
+   inlining failed: mismatched enclosing classes
+   o=}aV
+   until
+== 0x6fea6c (7 strings)
+   000102030405060708091011121314151617181920212223242526272829303132333435363738394041424344454647484950515253545556575859606162636465666768697071727374757677787980818283848586878889909192939495969798990123456789abcdefghijklmnopqrstuvwxyz
+   clock_gettime(CLOCK_MONOTONIC) failed
+   clock_gettime(CLOCK_REALTIME) failed
+   nan(ind)
+   nan(snan)
+   string_view::substr
+   vector
+== 0x719d94 (1 strings)
+   __next_prime overflow
+== 0x71a494 (1 strings)
+   000102030405060708091011121314151617181920212223242526272829303132333435363738394041424344454647484950515253545556575859606162636465666768697071727374757677787980818283848586878889909192939495969798990123456789abcdefghijklmnopqrstuvwxyz
+== 0x71a930 (1 strings)
+   000102030405060708091011121314151617181920212223242526272829303132333435363738394041424344454647484950515253545556575859606162636465666768697071727374757677787980818283848586878889909192939495969798990123456789abcdefghijklmnopqrstuvwxyz
+== 0x71ab04 (1 strings)
+   000102030405060708091011121314151617181920212223242526272829303132333435363738394041424344454647484950515253545556575859606162636465666768697071727374757677787980818283848586878889909192939495969798990123456789abcdefghijklmnopqrstuvwxyz
+== 0x71ca3c (7 strings)
+   000102030405060708091011121314151617181920212223242526272829303132333435363738394041424344454647484950515253545556575859606162636465666768697071727374757677787980818283848586878889909192939495969798990123456789abcdefghijklmnopqrstuvwxyz
+   Unknown error %d
+   basic_string
+   generic
+   system
+   unspecified generic_category error
+   unspecified system_category error
+== 0x71db98 (14 strings)
+   __thread_specific_ptr construction failed
+   condition_variable timed_wait failed
+   condition_variable wait failed
+   condition_variable::timed wait: mutex not locked
+   condition_variable::wait: mutex not locked
+   ios_base::clear
+   iostream
+   mutex lock failed
+   random_device failed to open 
+   random_device got EOF
+   random_device got an unexpected error
+   recursive_mutex constructor failed
+   thread::detach failed
+   unspecified iostream_category error
+== 0x71fb04 (1 strings)
+   w+bxe
+== 0x72d114 (1 strings)
+   %I:%M:%S %p
+== 0x72eb44 (1 strings)
+   locale not supported
+== 0x72f68c (1 strings)
+   0123456789
+== 0x72f998 (1 strings)
+   money_get error
+== 0x72ff80 (134 strings)
+    [enable_if:
+    at offset 
+    auto
+    complex
+    decltype(auto)
+    imaginary
+    noexcept
+    requires 
+    restrict
+    typename 
+    volatile
+   %.0Lf
+   %s failed to acquire mutex
+   %s failed to broadcast
+   %s failed to release mutex
+   %s:%d: %s
+   'block-literal'
+   (anonymous namespace)
+   , std::allocator<char>
+   0123456789
+   ::friend 
+   <char, std::char_traits<char>
+   > typename 
+   LuauCompileCapturedCallTarget
+   Popping empty vector!
+   Pure virtual function called!
+   September
+   Unknown error type
+   VTT for 
+   Wednesday
+   [font] Texture #%03d: resize failed. Will grow.
+   __cxa_guard_abort
+   __cxa_guard_acquire
+   __cxa_guard_acquire detected recursive initialization: do you have a function-local static variable whose initialization depends on that function?
+   __cxa_guard_release
+   __float128
+   __int128
+   allocator
+   at root "%s"
+   bad_array_new_length
+   basic_iostream
+   basic_istream
+   basic_ostream
+   basic_string
+   call to getcwd failed
+   call to pathconf failed
+   canonical
+   catching a class without an object?
+   char16_t
+   char32_t
+   char8_t
+   construction vtable for 
+   copy_file
+   covariant return thunk to 
+   create_directories
+   create_directory
+   current_path
+   decimal128
+   decimal32
+   decimal64
+   decltype
+   decltype(auto)
+   directory_iterator::directory_iterator(...)
+   directory_iterator::operator++()
+   double
+   failed to determine attributes for the specified path
+   false
+   filesystem error: %s
+   filesystem error: %s ["%s"]
+   filesystem error: %s ["%s"] ["%s"]
+   float
+   guard variable for 
+   initializer for module 
+   invocation function for block in 
+   libc++abi
+   libc++abi: 
+   long double
+   long long
+   money_get error
+   noexcept
+   noexcept 
+   non-virtual thunk to 
+   nullptr
+   operator 
+   operator name does not start with 'operator'
+   operator"" 
+   out/llvm-project/libcxxabi/src/cxa_demangle.cpp
+   out/llvm-project/libcxxabi/src/demangle/ItaniumDemangle.h
+   out/llvm-project/libcxxabi/src/private_typeinfo.cpp
+   posix_stat
+   reference temporary for 
+   remove
+   remove_all
+   right-brace
+   short
+   shrinkToSize() can't expand!
+   signed char
+   sizeof...
+   sizeof... 
+   std::bad_alloc
+   std::bad_cast
+   std::exception
+   std::nullptr_t
+   string literal
+   struct
+   template parameter object for 
+   template<
+   terminate_handler unexpectedly returned
+   terminate_handler unexpectedly threw an exception
+   terminating
+   terminating due to %s exception of type %s
+   terminating due to %s exception of type %s: %s
+   terminating due to %s foreign exception
+   thread-local initialization routine for 
+   thread-local wrapper routine for 
+   throw
+   typeinfo for 
+   typeinfo name for 
+   typename 
+   unexpected
+   union
+   unknown
+   unsigned __int128
+   unsigned char
+   unsigned int
+   unsigned long
+   unsigned long long
+   unsigned short
+   vector
+   virtual thunk to 
+   vtable for 
+   wchar_t
+   weakly_canonical
+   yptnk
+== 0x75909c (6 strings)
+    restrict
+    volatile
+   %s:%d: %s
+   out/llvm-project/libcxxabi/src/demangle/Utility.h
+   pixel vector[
+   unsigned 
+== 0x75af68 (3 strings)
+   %s:%d: %s
+   Invalid access!
+   out/llvm-project/libcxxabi/src/demangle/ItaniumDemangle.h
+== 0x75b294 (1 strings)
+   [font] Texture #%03d: resize failed. Will grow.
+== 0x75b514 (3 strings)
+   %s:%d: %s
+   [font] Texture #%03d: resize failed. Will grow.
+   out/llvm-project/libcxxabi/src/fallback_malloc.cpp
+== 0x75b814 (14 strings)
+   CIE ID is not zero
+   CIE start does not match
+   CIE version is not 1 or 3
+   FDE has zero length
+   FDE is really a CIE
+   _Unwind_Resume
+   _Unwind_Resume() can't return
+   during phase1 personality function said it would stop here, but now in phase2 it did not stop here
+   exynos9810
+   getSLEB128
+   libunwind: %s - %s
+   ro.arch
+   truncated sleb128 expression
+   unwind_phase2
+== 0x75d5cc (3 strings)
+   getRegister
+   libunwind: %s - %s
+   unsupported arm64 register
+== 0x75d678 (3 strings)
+   libunwind: %s - %s
+   setRegister
+   unsupported arm64 register
+== 0x75e038 (5 strings)
+   getRegister
+   getSavedFloatRegister
+   libunwind: %s - %s
+   unsupported arm64 register
+   unsupported restore location for float register
+== 0x75e0c4 (3 strings)
+   libunwind: %s - %s
+   setRegister
+   unsupported arm64 register
+== 0x75e404 (22 strings)
+   getRegister
+   getSLEB128
+   getSavedRegister
+   libunwind: %s - %s
+   libunwind: malformed DW_CFA_GNU_negative_offset_extended DWARF unwind, reg too big
+   libunwind: malformed DW_CFA_def_cfa DWARF unwind, reg too big
+   libunwind: malformed DW_CFA_def_cfa_register DWARF unwind, reg too big
+   libunwind: malformed DW_CFA_def_cfa_sf DWARF unwind, reg too big
+   libunwind: malformed DW_CFA_expression DWARF unwind, reg too big
+   libunwind: malformed DW_CFA_offset_extended DWARF unwind, reg too big
+   libunwind: malformed DW_CFA_offset_extended_sf DWARF unwind, reg too big
+   libunwind: malformed DW_CFA_register DWARF unwind, reg too big
+   libunwind: malformed DW_CFA_register DWARF unwind, reg2 too big
+   libunwind: malformed DW_CFA_restore_extended DWARF unwind, reg too big
+   libunwind: malformed DW_CFA_same_value DWARF unwind, reg too big
+   libunwind: malformed DW_CFA_undefined DWARF unwind, reg too big
+   libunwind: malformed DW_CFA_val_expression DWARF unwind, reg too big
+   libunwind: malformed DW_CFA_val_offset DWARF unwind, reg (%lu) out of range
+   libunwind: malformed DW_CFA_val_offset_sf DWARF unwind, reg too big
+   truncated sleb128 expression
+   unsupported arm64 register
+   unsupported restore location for register
+== 0x75efc8 (12 strings)
+   DW_EH_PE_aligned pointer encoding not supported
+   DW_EH_PE_datarel is invalid with a datarelBase of 0
+   DW_EH_PE_funcrel pointer encoding not supported
+   DW_EH_PE_textrel pointer encoding not supported
+   getEncodedP
+   getSLEB128
+   getULEB128
+   libunwind: %s - %s
+   malformed uleb128 expression
+   truncated sleb128 expression
+   truncated uleb128 expression
+   unknown pointer encoding
+== 0x75fad8 (12 strings)
+   DWARF opcode not implemented
+   DW_OP_deref_size with bad size
+   DW_OP_fbreg not implemented
+   DW_OP_piece not implemented
+   evaluateExpression
+   getRegister
+   getSLEB128
+   libunwind: %s - %s
+   libunwind: unsupported .eh_frame_hdr at %lx: need at least 4 bytes of data but only got %zd
+   libunwind: unsupported .eh_frame_hdr version: %u at %lx
+   truncated sleb128 expression
+   unsupported arm64 register
+== 0x7606f8 (5 strings)
+   Can't binary search on variable length encoded data.
+   Unknown DWARF encoding for search table.
+   getTableEntrySize
+   libunwind: %s - %s
+   unknown register

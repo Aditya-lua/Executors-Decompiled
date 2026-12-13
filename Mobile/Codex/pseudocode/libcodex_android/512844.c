@@ -1,0 +1,90 @@
+// function: _INIT_153
+// address: 0x512844
+// status: ok
+// provider: Ghidra 12.2 via REA (decompiled, not original source)
+
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void _INIT_153(void)
+
+{
+  FUN_0081deac(&DAT_00883930);
+  __cxa_atexit((undefined *)0x81df50,&DAT_00883930,&PTR_LOOP_00865530);
+  __cxa_atexit(FUN_0081de40,&DAT_00883958,&PTR_LOOP_00865530);
+  __cxa_atexit(FUN_0081de40,&DAT_00883980,&PTR_LOOP_00865530);
+  DAT_00883bb8 = 0;
+  DAT_00883bb0 = 0;
+  DAT_00883bc8 = 0;
+  DAT_00883bc0 = 0;
+  DAT_00883bd8 = 0;
+  DAT_00883bd0 = 0;
+  __cxa_atexit(&LAB_0050e870,&DAT_00883bb0,&PTR_LOOP_00865530);
+  __cxa_atexit((undefined *)0x81bf48,&DAT_0087d358,&PTR_LOOP_00865530);
+  __cxa_atexit(FUN_0081de40,&DAT_008839a8,&PTR_LOOP_00865530);
+  DAT_00883be8 = 0;
+  _DAT_00883be0 = 0;
+  uRam0000000000883bf8 = 0;
+  DAT_00883bf0 = 0;
+  DAT_00883c08 = 0;
+  DAT_00883c00 = 0;
+  __cxa_atexit(FUN_0037a3dc,&DAT_00883be0,&PTR_LOOP_00865530);
+  __cxa_atexit(FUN_0081de40,&DAT_008839d0,&PTR_LOOP_00865530);
+  __cxa_atexit(&LAB_0050ea20,&DAT_00883800,&PTR_LOOP_00865530);
+  __cxa_atexit(FUN_0081de40,&DAT_008839f8,&PTR_LOOP_00865530);
+  __cxa_atexit(FUN_0081de40,&DAT_00883a20,&PTR_LOOP_00865530);
+  uRam0000000000883c18 = 0;
+  _DAT_00883c10 = 0;
+  uRam0000000000883c28 = 0;
+  _DAT_00883c20 = 0;
+  uRam0000000000883c38 = 0;
+  _DAT_00883c30 = 0;
+  __cxa_atexit(&LAB_0050ea90,&DAT_00883c10,&PTR_LOOP_00865530);
+  __cxa_atexit(FUN_0081de40,&DAT_00883a48,&PTR_LOOP_00865530);
+  __cxa_atexit(FUN_0081de40,&DAT_00883a70,&PTR_LOOP_00865530);
+  __cxa_atexit(&LAB_0050eb6c,&DAT_0087d580,&PTR_LOOP_00865530);
+  __cxa_atexit(FUN_0081de40,&DAT_00883a98,&PTR_LOOP_00865530);
+  DAT_00883ae0 = 0x3f800000;
+  DAT_00883ac8 = 0;
+  DAT_00883ac0 = 0;
+  DAT_00883ad8 = 0;
+  DAT_00883ad0 = 0;
+  __cxa_atexit(&LAB_0050ec20,&DAT_00883ac0,&PTR_LOOP_00865530);
+  __cxa_atexit(FUN_0081de40,&DAT_00883ae8,&PTR_LOOP_00865530);
+  __cxa_atexit(&LAB_0050ecbc,&DAT_00883820,&PTR_LOOP_00865530);
+  __cxa_atexit(&LAB_0050ecdc,&DAT_00883838,&PTR_LOOP_00865530);
+  DAT_00883b30 = 0x3f800000;
+  uRam0000000000883b18 = 0;
+  _DAT_00883b10 = 0;
+  uRam0000000000883b28 = 0;
+  _DAT_00883b20 = 0;
+  __cxa_atexit(&LAB_0050ecfc,&DAT_00883b10,&PTR_LOOP_00865530);
+  DAT_00883b58 = 0x3f800000;
+  uRam0000000000883b40 = 0;
+  _DAT_00883b38 = 0;
+  uRam0000000000883b50 = 0;
+  _DAT_00883b48 = 0;
+  __cxa_atexit(&LAB_0050ed54,&DAT_00883b38,&PTR_LOOP_00865530);
+  DAT_00883b80 = 0x3f800000;
+  uRam0000000000883b68 = 0;
+  _DAT_00883b60 = 0;
+  uRam0000000000883b78 = 0;
+  _DAT_00883b70 = 0;
+  __cxa_atexit(&LAB_0050edd8,&DAT_00883b60,&PTR_LOOP_00865530);
+  __cxa_atexit(&LAB_0050ee5c,&DAT_00883850,&PTR_LOOP_00865530);
+  FUN_005132e4(0x883cd8);
+  DAT_008834f8 = DAT_00883ce4 != 0;
+  uRam0000000000883c48 = 0;
+  _DAT_00883c40 = 0;
+  uRam0000000000883c58 = 0;
+  _DAT_00883c50 = 0;
+  uRam0000000000883c68 = 0;
+  _DAT_00883c60 = 0;
+  __cxa_atexit(FUN_0037a3dc,&DAT_00883c40,&PTR_LOOP_00865530);
+  __cxa_atexit(&LAB_0050ea20,&DAT_00883868,&PTR_LOOP_00865530);
+  __cxa_atexit((undefined *)0x81bf48,&DAT_00883880,&PTR_LOOP_00865530);
+  __cxa_atexit(FUN_0050ee7c,&DAT_0087d658,&PTR_LOOP_00865530);
+  __cxa_atexit((undefined *)0x81bf48,&DAT_00883898,&PTR_LOOP_00865530);
+  return;
+}
+

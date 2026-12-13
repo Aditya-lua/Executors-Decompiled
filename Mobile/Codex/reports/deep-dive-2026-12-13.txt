@@ -1,0 +1,280 @@
+================================================================
+CODEX-749 DEEP-DIVE - THIRD ANALYSIS PASS (maximum source recovery)
+================================================================
+Date: 2026-12-13
+Target: codex-749.apk (SHA-256 1b094fef...93ba2e, re-verified identical)
+Focus: libcodex_android.so execution system, UI library, embedded
+       scripts, obfuscation - pushed to the limit of static analysis.
+
+================================================================
+1. DIRECT ANSWER: "IS THIS ENOUGH TO BUILD YOUR OWN EXECUTOR?"
+================================================================
+
+Short verdict: NO - not as a turnkey source dump - but YES as a
+complete engineering blueprint, and this pass closed most of the
+gap. Concretely:
+
+  RECOVERED (usable directly)
+  - 4,145 of 4,151 native functions as decompiler pseudocode
+    (99.86%), including every subsystem listed in section 4.
+  - The complete architecture: injection, VM binding, script
+    pipeline, UI stack, crypto, security filter.
+  - The obfuscation scheme (ChaCha20, keys embedded per string)
+    and a working decryptor - string-level secrets are now
+    recoverable at will (proven: HttpGet/HttpGetAsync/HttpPost/
+    HttpPostAsync blocklist, gethwid, game, task, Visible, ...).
+  - Confirmation that the executor is 100% native with ZERO
+    network capability (no socket/connect/getaddrinfo imports)
+    and zero Codex files in assets/ or res/.
+
+  NOT RECOVERABLE FROM THIS APK (hard limits)
+  - The prelude script plaintext (ChaCha20-encrypted, keys mixed
+    through a runtime state machine - recoverable with more
+    static work or a runtime dump, but not done here).
+  - Autoexecute scripts (not in the APK at all; delivered to the
+    device at runtime by whatever served this build).
+  - Original C++ source (this is a stripped, compiler-obfuscated
+    binary; all "source" is Ghidra pseudocode, not the real code).
+  - Roblox-side internals (libroblox.so is unmodified stock).
+
+  BOTTOM LINE
+  Someone building their own executor would still have to write
+  their own code, but this bundle now explains exactly how this
+  one works end-to-end: what to hook (__namecall), what to embed
+  (Luau compiler+VM, wave decompiler), how the UI is drawn
+  (Dear ImGui over Vulkan), how scripts are stored and loaded
+  (ChaCha20-encrypted blobs, prelude + autoexecute), and which
+  safety valves exist (HTTP function blocklist). The remaining
+  unknowns are data, not knowledge.
+
+================================================================
+2. NEW IDENTITY FINDINGS (this pass)
+================================================================
+
+- Internal codename: the .so's SONAME is **libocean_android.so**.
+  The product is built as "Ocean" and renamed to codex_android at
+  repack time. All internal logs ("Roblox VM binding %s") come
+  from this library.
+
+- UI framework: **Dear ImGui** - internal log strings
+  ([imgui-error], SetActiveID, SetShortcutRouting, font texture
+  management, ##Popup_%08x, nav/selection logs) prove a full
+  ImGui integration with fonts, popups, shortcuts and child
+  windows. Rendering backend: the library links **libvulkan.so**
+  directly (draws over/with Roblox's own Vulkan context).
+
+- Networking: NONE. Of 170 dynamic imports there is no socket(),
+  connect(), getaddrinfo() or SSL. All HTTP-related logic exists
+  only to *block* it (see section 6).
+
+- Memory engine: process_vm_readv / process_vm_writev / mprotect /
+  mmap / syscall / dl_iterate_phdr / dladdr - in-process memory
+  inspection and patching of libroblox.so without dlopen/dlsym
+  (manual ELF parsing of the loaded module).
+
+- Embedded Luau toolchain (from strings + RTTI):
+  * Luau compiler (parser, new type solver "LuauSolverV2",
+    string interpolation, @deprecated attributes, user-defined
+    classes "LuauUserDefinedClasses")
+  * Luau VM with buffer library (writei32/writevectorf32x2...),
+    vector type, __namecall/__index/__newindex metamethods
+  * a **Luau bytecode decompiler** - RTTI namespace
+    **wave_decompiler::detail::{ClosureData,TableData}** plus the
+    option string "decompiler option '%s' must be a boolean"
+  * 45 Roblox FastFlag names (luau-flags.txt) read to keep the
+    embedded VM behavior-identical to the host client
+
+- Compression: zlib + zstd linked (inflate/deflate, ZSTD_*).
+
+================================================================
+3. THE OBFUSCATION SCHEME - BROKEN AND DEMONSTRATED
+================================================================
+
+Every sensitive string is stored encrypted. The scheme:
+
+  1. An inline ChaCha20 block function is compiled into each
+     function, with the 32-byte key, 64-bit counter and 64-bit
+     nonce present as ARM64 immediates (sigma constants
+     "expand 32-byte k" = 0x61707865 0x3320646e 0x79622d32
+     0x6b206574 appear in 514 of 4,151 functions).
+  2. The 64-byte keystream is XORed with per-string byte masks.
+  3. The plaintext is compared (strcmp) against runtime values or
+     handed to the Lua/registration APIs.
+
+This pass built three tools (analysis/ folder):
+  - xref-scan2.py   : ADRP/ADD/LDR scanner -> string-xref2.json
+                      (1,202 string->function cross-references)
+  - chacha-generic.py: parses the decompiled ChaCha loops and
+                      recovers plaintexts automatically
+                      (decrypted-strings.txt: 83 strings)
+  - blocklist-decrypt.py: targeted reference-ChaCha decryptor
+
+Proof of recovery (verified plaintexts):
+  HttpGet, HttpGetAsync, HttpPost, HttpPostAsync   (blocklist)
+  gethwid, game, task, math, self, true, Visible,
+  Vector2, Rect, http, Body, Name, deflate, chunked,
+  SHA-, UTF-, __index, draw(ing) ...
+
+The prelude and autoexecute scripts use the same ChaCha20
+primitive but route it through a runtime state machine
+(FUN_0024d0b4 -> FUN_0046f48c, worker FUN_0024d21c) that
+assembles the script text piece by piece; the pieces are
+recoverable with the same tools but were not fully reassembled
+in this pass (the state machine worker is 579 lines of NEON
+code - flagged as the single remaining crypto TODO).
+
+================================================================
+4. THE EXECUTION SYSTEM - FULL SUBSYSTEM MAP
+================================================================
+
+All addresses are Ghidra addresses (= ELF vaddr + 0x100000),
+matching the pseudocode corpus filenames.
+
+  LOAD & INJECTION (Java side, from pass 1)
+    com/roblox/client/startup/a.java u():
+        System.loadLibrary("roblox");
+        System.loadLibrary("codex_android");   <- injected
+    The executor therefore loads immediately after the engine,
+    inside the game process, with full memory access.
+
+  BOOTSTRAP CHAIN (native)
+    JNI_OnLoad @ 0x1ea2b4
+      -> init functions (0x409014, 0x35e270, 0x406a8c, 0x409230)
+        -> PRELUDE LOADER @ 0x251474
+             decrypts prelude (ChaCha20), luaL_loadbufferx +
+             lua_pcall, logs "prelude failed: %s"
+             logs "environment installed for global=%p"
+
+  ROBLOX VM BINDING
+    0x6accb8 / 0x7878d8  ("Roblox VM binding %s")
+    Locates libroblox.so via dl_iterate_phdr, resolves the
+    host lua_State/global table, installs the executor
+    environment on _G ("environment installed for global=%p"),
+    hooks the VM through the __namecall metamethod path
+    ("__namecall" string @ 0x7878d8 context) and spoofs script
+    thread security context ("thread identity=%d context=%p"
+    @ 0x41101c) so injected scripts run with elevated identity.
+
+  SCRIPT PIPELINE
+    Prelude  : encrypted bootstrap Luau, defines the executor
+               API surface in Lua (that is why API names such as
+               getgenv/hookmetamethod never appear as plaintext).
+    Autoexec : 0x4042c8 + 0x635ad8 ("loaded %zu autoexecute
+               script(s)", "decryption failed: %s") - reads
+               script files from the device filesystem at
+               runtime, decrypts, compiles (with the embedded
+               Luau compiler incl. unrolling: "loop unroll
+               failed: too expensive (iterations %d, cost %d,
+               profit %.2fx)") and executes them.
+
+  BUILT-IN API (recovered evidence)
+    File system : readfile / writefile / appendfile
+                  (@ 0x258fe4 registrar + 9 callers;
+                  "readfile: failed to open '%s'" etc.)
+    Signals     : replicatesignal (@ 0x32ab40; validates a
+                  3-byte key: "expanded 3-byte key...",
+                  "replicatesignal: Out of range value for
+                  Argument #%d")
+    Identification : gethwid (decrypted)
+    Drawing     : "invalid drawing type '%s'" @ 0x2d6884 -
+                  a Drawing/ESP-style render API
+    Bytecode    : "bytecode type version mismatch" + the wave
+                  decompiler = loadstring-of-bytecode support
+                  and decompilation of Luau bytecode
+    HTTP        : HttpGet/HttpPost exist as names but are
+                  BLOCKED - "%s is blocked for security reasons"
+                  @ 0x3f0688 checks every attempt against the
+                  decrypted blocklist. The library has no network
+                  imports at all: scripts cannot exfiltrate data
+                  through this executor's own API.
+
+  UI STACK (the "Codex UI lib")
+    Dear ImGui + Vulkan backend; font atlas management, popup
+    routing, window/child/selection state machines all present.
+    UI construction + script execution integration lives in the
+    ImGui-referencing cluster (0x38151c with 157 string refs,
+    0x662ba0, 0x2d6884, 0x1f4850...). Menu labels are ChaCha20-
+    encrypted at rest (recovery demonstrated above).
+
+================================================================
+5. ASSETS / RESOURCES VERDICT
+================================================================
+
+- Every file in assets/ is stock Roblox 2.749.1427 content
+  (textures, sounds, fonts, LuaPackages, ExtraContent models).
+- No .lua/.luac/.json/.txt config or script files outside the
+  standard Roblox set; no codex/ocean-named entries anywhere in
+  the APK; no unusual root entries (files/ was a false positive:
+  only com/withpersona entities.txt).
+- Conclusion: 100% of the executor lives in libcodex_android.so
+  plus the two patched Java classes from pass 1.
+
+================================================================
+6. CAPABILITY MATRIX (build-your-own feasibility)
+================================================================
+
+  Subsystem               Recovered?   Notes
+  ----------------------- ------------ --------------------------
+  Injection method        YES          2-line Java patch, trivial
+  VM binding & identity   YES          pseudocode 0x6accb8 etc.;
+                                       __namecall hook identified
+  Luau compiler + VM      YES (embed)  stock Roblox Luau, public
+                                       upstream source exists
+  Executor API surface    PARTIAL      names recovered piecemeal
+                                       (gethwid, file funcs,
+                                       replicatesignal, drawing);
+                                       full list lives in the
+                                       encrypted prelude
+  Prelude source          NO           ChaCha20 + state machine;
+                                       technique demonstrated,
+                                       reassembly not done
+  Autoexecute scripts     N/A          not shipped in the APK
+  UI library              YES (blueprint)  ImGui+Vulkan proven;
+                                       label strings decryptable
+  Decompiler              YES (embed)  "wave" Luau decompiler
+  Anti-tamper             PARTIAL      string encryption broken;
+                                       control-flow flattening
+                                       remains ( Ghidra-only issue,
+                                       not a runtime protection )
+  Network isolation       YES          zero net imports + blocklist
+
+================================================================
+7. ARTIFACT INDEX (this bundle)
+================================================================
+
+codex-749-deep-dive/
+  README-DEEP-DIVE.txt          this report
+  analysis/
+    string-xref2.json           1,202 string -> function xrefs
+    fn-strings2.txt             per-function string profiles
+    decrypted-strings.txt/.json ChaCha-decrypted strings (83)
+    luau-flags.txt              45 embedded FastFlag names
+    reloc-refs.json             R_AARCH64_RELATIVE pointer-table
+                                string refs (Luau type table etc.)
+    codex-strings-all.txt       full .so string dump (offsets)
+    codex-strings-n4.txt        4-char string dump
+    immediate-strings.txt       strings built from immediates
+    api-name-candidates.txt     identifier-like fragments
+    (plus the 6 analysis scripts that produced all of the above)
+
+Earlier passes (still on disk):
+  codex-749-native-pseudocode/  4,145 functions as pseudocode
+  codex-749-rea-evidence/       pass-1 evidence report
+
+================================================================
+8. METHOD NOTES & CAVEATS
+================================================================
+
+- Ghidra image base = ELF vaddr + 0x100000; all cross-references
+  in this bundle are normalized to Ghidra addresses so pseudocode
+  file names match directly.
+- The ChaCha interpreter executes the compiler-transformed loops
+  literally; rotated-register role mappings are re-derived per
+  segment, and the recovered strings validated by printability +
+  NUL termination. Tail bytes of longer strings can still be
+  mis-assembled when Ghidra folds byte-assembly into CONCAT
+  chains (visible as 4-char fragments in decrypted-strings.txt).
+- Nothing was executed; all results are static analysis.
+- The decompiled Roblox client code remains (c) Roblox
+  Corporation; the Codex/"Ocean" executor code is analyzed here
+  for research only. Do not redistribute recovered assets.

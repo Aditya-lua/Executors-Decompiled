@@ -1,0 +1,39 @@
+{
+  "apk": {
+    "path": "codex-749.apk",
+    "bytes": 224661219,
+    "sha256": "1b094fef309b94d553f158951c11acf13f37e4edce71c73c545238407593ba2e",
+    "sha256_reverified": "2026-12-13 (identical to first pass)",
+    "package": "com.roblox.client",
+    "roblox_version": "2.749.1427",
+    "version_code": 24086,
+    "min_sdk": 26,
+    "target_sdk": 36,
+    "abis": [
+      "arm64-v8a",
+      "x86_64"
+    ],
+    "signature": "debug cert CN=Android Debug, SHA-256 f3c82e41... (non-official, repack confirmation)"
+  },
+  "native": {
+    "libcodex_android.so (arm64-v8a)": {
+      "bytes": 7835928,
+      "sha256": "33985984878229c325fc5f0b359b6647e885b5136ad702970e79212a0ee1d10e",
+      "soname_internal": "libocean_android.so",
+      "exports": [
+        "JNI_OnLoad"
+      ]
+    },
+    "libcodex_android.so (x86_64)": {
+      "bytes": 8045264,
+      "note": "not decompiled; arm64 is the analysis target"
+    },
+    "libtrampoline.so (arm64-v8a)": {
+      "bytes": 5104,
+      "sha256": "50506346d08f40a483df80025b62246298816ebf344ec3ccdb854a14582bdd35"
+    },
+    "libroblox.so": "stock, unmodified, inventoried not decompiled"
+  },
+  "exclusions": "APK, DEX, native binaries and tool caches excluded from this repository; hashes above are the provenance record.",
+  "java_layer": "stock Roblox client except 2 patched classes: com/roblox/client/startup/a.java u() adds System.loadLibrary(\"codex_android\") after libroblox; analytics/CrashpadHandler.java adds libtrampoline.so to CRASHPAD_LIBS"
+}

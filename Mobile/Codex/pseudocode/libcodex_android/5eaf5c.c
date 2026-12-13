@@ -1,0 +1,169 @@
+// function: FUN_005eaf5c
+// address: 0x5eaf5c
+// status: ok
+// provider: Ghidra 12.2 via REA (decompiled, not original source)
+
+
+void FUN_005eaf5c(void)
+
+{
+  uint uVar1;
+  uint uVar2;
+  uint uVar3;
+  uint uVar4;
+  long lVar5;
+  uint uVar6;
+  uint uVar7;
+  uint uVar8;
+  uint uVar9;
+  uint uVar10;
+  uint uVar11;
+  uint uVar12;
+  uint uVar13;
+  uint uVar14;
+  uint uVar15;
+  uint uVar16;
+  uint uVar17;
+  uint uVar18;
+  int iVar19;
+  uint uVar20;
+  uint uVar21;
+  uint uVar22;
+  byte local_70;
+  byte local_6f;
+  byte local_6e;
+  byte local_6d;
+  byte bStack_6c;
+  byte bStack_6b;
+  undefined1 uStack_6a;
+  long local_68;
+  
+  lVar5 = tpidr_el0;
+  local_68 = *(long *)(lVar5 + 0x28);
+  uVar15 = 0xbbe22926;
+  uVar16 = 0x4bee3988;
+  uVar17 = 0x1238e50e;
+  uVar18 = 0x93ad20e9;
+  uVar20 = 0xc25665ba;
+  uVar6 = 0x7b03ee4a;
+  uVar7 = 0x754a8186;
+  uVar8 = 0xf4dac623;
+  uStack_6a = 0;
+  uVar14 = 0;
+  uVar9 = 0x34;
+  uVar10 = 0x6b206574;
+  uVar11 = 0xf6d7cb7f;
+  uVar21 = 0x79622d32;
+  uVar12 = 0xe1aaaaae;
+  iVar19 = 10;
+  uVar22 = 0x61707865;
+  uVar13 = 0x3320646e;
+  do {
+    uVar14 = uVar14 ^ uVar22 + uVar15;
+    uVar12 = uVar12 ^ uVar13 + uVar16;
+    uVar11 = uVar11 ^ uVar21 + uVar17;
+    uVar1 = uVar14 >> 0x10 | uVar14 << 0x10;
+    uVar9 = uVar9 ^ uVar10 + uVar18;
+    uVar2 = uVar12 >> 0x10 | uVar12 << 0x10;
+    uVar3 = uVar11 >> 0x10 | uVar11 << 0x10;
+    uVar9 = uVar9 >> 0x10 | uVar9 << 0x10;
+    uVar20 = uVar1 + uVar20;
+    iVar19 = iVar19 + -1;
+    uVar6 = uVar2 + uVar6;
+    uVar7 = uVar3 + uVar7;
+    uVar14 = uVar20 ^ uVar15;
+    uVar12 = uVar6 ^ uVar16;
+    uVar11 = uVar7 ^ uVar17;
+    uVar8 = uVar9 + uVar8;
+    uVar4 = uVar14 >> 0x14 | uVar14 << 0xc;
+    uVar12 = uVar12 >> 0x14 | uVar12 << 0xc;
+    uVar14 = uVar8 ^ uVar18;
+    uVar11 = uVar11 >> 0x14 | uVar11 << 0xc;
+    uVar14 = uVar14 >> 0x14 | uVar14 << 0xc;
+    uVar22 = uVar4 + uVar22 + uVar15;
+    uVar13 = uVar12 + uVar13 + uVar16;
+    uVar21 = uVar11 + uVar21 + uVar17;
+    uVar10 = uVar14 + uVar10 + uVar18;
+    uVar1 = uVar22 ^ uVar1;
+    uVar2 = uVar13 ^ uVar2;
+    uVar3 = uVar21 ^ uVar3;
+    uVar16 = uVar1 >> 0x18 | uVar1 << 8;
+    uVar9 = uVar10 ^ uVar9;
+    uVar17 = uVar2 >> 0x18 | uVar2 << 8;
+    uVar18 = uVar3 >> 0x18 | uVar3 << 8;
+    uVar9 = uVar9 >> 0x18 | uVar9 << 8;
+    uVar20 = uVar16 + uVar20;
+    uVar6 = uVar17 + uVar6;
+    uVar7 = uVar18 + uVar7;
+    uVar4 = uVar20 ^ uVar4;
+    uVar12 = uVar6 ^ uVar12;
+    uVar11 = uVar7 ^ uVar11;
+    uVar8 = uVar9 + uVar8;
+    uVar12 = uVar12 >> 0x19 | uVar12 << 7;
+    uVar11 = uVar11 >> 0x19 | uVar11 << 7;
+    uVar14 = uVar8 ^ uVar14;
+    uVar15 = uVar4 >> 0x19 | uVar4 << 7;
+    uVar14 = uVar14 >> 0x19 | uVar14 << 7;
+    uVar22 = uVar12 + uVar22;
+    uVar13 = uVar11 + uVar13;
+    uVar21 = uVar14 + uVar21;
+    uVar10 = uVar10 + uVar15;
+    uVar9 = uVar9 ^ uVar22;
+    uVar16 = uVar13 ^ uVar16;
+    uVar17 = uVar21 ^ uVar17;
+    uVar9 = uVar9 >> 0x10 | uVar9 << 0x10;
+    uVar18 = uVar10 ^ uVar18;
+    uVar16 = uVar16 >> 0x10 | uVar16 << 0x10;
+    uVar17 = uVar17 >> 0x10 | uVar17 << 0x10;
+    uVar18 = uVar18 >> 0x10 | uVar18 << 0x10;
+    uVar7 = uVar9 + uVar7;
+    uVar8 = uVar16 + uVar8;
+    uVar20 = uVar17 + uVar20;
+    uVar12 = uVar7 ^ uVar12;
+    uVar6 = uVar18 + uVar6;
+    uVar11 = uVar8 ^ uVar11;
+    uVar14 = uVar20 ^ uVar14;
+    uVar1 = uVar12 >> 0x14 | uVar12 << 0xc;
+    uVar15 = uVar6 ^ uVar15;
+    uVar2 = uVar11 >> 0x14 | uVar11 << 0xc;
+    uVar3 = uVar14 >> 0x14 | uVar14 << 0xc;
+    uVar15 = uVar15 >> 0x14 | uVar15 << 0xc;
+    uVar22 = uVar1 + uVar22;
+    uVar13 = uVar2 + uVar13;
+    uVar21 = uVar3 + uVar21;
+    uVar10 = uVar15 + uVar10;
+    uVar9 = uVar22 ^ uVar9;
+    uVar16 = uVar13 ^ uVar16;
+    uVar17 = uVar21 ^ uVar17;
+    uVar9 = uVar9 >> 0x18 | uVar9 << 8;
+    uVar18 = uVar10 ^ uVar18;
+    uVar14 = uVar16 >> 0x18 | uVar16 << 8;
+    uVar12 = uVar17 >> 0x18 | uVar17 << 8;
+    uVar11 = uVar18 >> 0x18 | uVar18 << 8;
+    uVar7 = uVar9 + uVar7;
+    uVar8 = uVar14 + uVar8;
+    uVar20 = uVar12 + uVar20;
+    uVar1 = uVar7 ^ uVar1;
+    uVar6 = uVar11 + uVar6;
+    uVar2 = uVar8 ^ uVar2;
+    uVar3 = uVar20 ^ uVar3;
+    uVar16 = uVar1 >> 0x19 | uVar1 << 7;
+    uVar15 = uVar6 ^ uVar15;
+    uVar17 = uVar2 >> 0x19 | uVar2 << 7;
+    uVar18 = uVar3 >> 0x19 | uVar3 << 7;
+    uVar15 = uVar15 >> 0x19 | uVar15 << 7;
+  } while (iVar19 != 0);
+  iVar19 = uVar22 + 0x61707865;
+  local_6f = (byte)((uint)iVar19 >> 8) ^ 0xef;
+  local_70 = (byte)iVar19 ^ 0x4d;
+  local_6e = (byte)((uint)iVar19 >> 0x10) ^ 0x1d;
+  local_6d = (byte)((uint)iVar19 >> 0x18) ^ 0x2a;
+  bStack_6c = (byte)(uVar13 + 0x646e) ^ 0x86;
+  bStack_6b = (byte)(uVar13 + 0x646e >> 8) ^ 0xa2;
+  if (*(long *)(lVar5 + 0x28) == local_68) {
+    FUN_001f47d0(&local_70);
+  }
+                    /* WARNING: Subroutine does not return */
+  __stack_chk_fail();
+}
+

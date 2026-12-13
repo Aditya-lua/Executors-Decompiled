@@ -1,0 +1,94 @@
+REA evidence package - codex-749.apk
+=====================================
+Analysis date: 2026-12-13
+Toolchain: REA CLI 7.1.0 (jadx-headless-mcp 0.8.0 engine) + apktool 3.0.3 + JADX 1.5.7 bulk export
+
+TARGET IDENTITY
+- File:        codex-749.apk, 224,661,219 bytes
+- SHA-256:     1b094fef309b94d553f158951c11acf13f37e4edce71c73c545238407593ba2e
+- Package:     com.roblox.client (repackaged Roblox Android client)
+- Version:     2.749.1427 (versionCode 24086) - matches Roblox release 749
+- SDK:         minSdk 26 (Android 8.0), targetSdk 36
+- Classes:     14,151 across classes.dex / classes2.dex / classes3.dex (22.1 MB dex)
+- Components:  74 manifest components (36 com.roblox.client.*, rest standard library)
+
+SIGNATURE VERDICT (signature-inspection.json)
+- Signed with an Android DEBUG certificate:
+  CN=Android Debug, O=Android, C=US, serial 01
+  SHA-256 fingerprint: f3c82e410c1e2f93aa2fb3b45f555dd477865326be033b6db985168170d51a4c
+  Valid from 2026-01-07
+- Schemes v1 + v2 + v3 present and self-consistent; no rotation, no source stamp.
+- This is NOT a Roblox Corporation release signature: the app was unpacked,
+  modified, repacked and re-signed with a debug key.
+
+INJECTED NATIVE CODE
+- lib/arm64-v8a/libcodex_android.so   7.8 MB (sha256 33985984878229c325fc5f0b359b6647e885b5136ad702970e79212a0ee1d10e)
+  lib/x86_64/libcodex_android.so      8.0 MB
+  Only export: JNI_OnLoad (all natives registered dynamically at load time).
+  String profile: embeds a full Luau compiler + VM (LVM namespace: BytecodeBuilder,
+  BytecodeEncoder, compile passes), logs "loaded %zu autoexecute script(s)",
+  binds to libroblox.so ("Roblox VM binding %s"), manipulates VM globals
+  ("environment installed for global=%p"), spoofs script thread security
+  context ("thread identity=%d context=%p").
+- lib/arm64-v8a/libtrampoline.so      5 KB - "crashpad_trampoline": a stock
+  crash-handler stub (dlopen(argv[1]) + dlsym("CrashpadHandlerMain")); it is
+  part of Roblox's crashpad architecture, NOT the Codex hook engine. The hook
+  engine is libcodex_android.so alone.
+- libbacktrace-native.so is the legitimate Backtrace crash-reporting library.
+
+JAVA-SIDE INJECTION POINTS (injection-evidence/)
+1. sources/com/roblox/client/startup/a.java, method u():
+       System.loadLibrary(f10362d);          // "roblox"
+       System.loadLibrary("codex_android");  // INJECTED - executor loads right after the engine
+2. sources/com/roblox/client/analytics/CrashpadHandler.java:
+       CRASHPAD_LIBS = {"libroblox.so", "libtrampoline.so"};
+   - libtrampoline.so is registered with the crash handler but skipped by the
+     System.load loop; it is loaded from native code instead.
+No other Codex-branded Java/Kotlin classes exist; the executor is native-only.
+
+FILES
+- package-inspection.json      REA inspect-android-package (full evidence)
+- signature-inspection.json    REA inspect-apk-signature
+- codex-native-exports.json    REA inspect-native-exports on libcodex_android.so
+- resources-metadata.json      REA decode-android-resources metadata
+- AndroidManifest-decoded.xml  Manifest text recovered via REA/apktool
+- injection-evidence/          The two patched classes as decompiled by the engine
+
+CAVEATS
+- Static analysis only; nothing was executed. Runtime behavior (which scripts
+  autoexecute, any network endpoints of the executor) remains unknown from
+  this evidence.
+- Decompiled Java is machine-recovered from bytecode: names of Roblox's own
+  R8-obfuscated classes stay shortened, some bodies fail to decompile
+  (113 partial errors noted by the engine), and generics/comments are lost.
+- Copyright: the decompiled Roblox client code remains (c) Roblox Corporation.
+  Use for research/interoperability analysis only; do not redistribute.
+
+UPDATE - full native recovery (second pass)
+============================================
+Toolchain: REA 7.1.0 MCP session (batch_decompile over streamable HTTP) +
+Ghidra 12.2. Memory-constrained host: analysis ran with
+REA_GHIDRA_DISABLED_ANALYZERS="Decompiler Parameter ID, Decompiler Switch
+Analysis, Non-Returning Functions - Discovered" and REA_AGENT_RESULT_BUDGET_BYTES
+raised to 2 MiB.
+
+Recovered: 4,145 of 4,151 Ghidra functions in libcodex_android.so (arm64) as
+decompiler pseudocode - 99.86% coverage; 6 functions fail in the decompiler
+backend. Output: ../codex-749-native-pseudocode/libcodex_android/
+  functions/<address>.c   one file per function
+  decompile-index.json    address, name, status per function
+
+Key recovered pieces:
+- JNI_OnLoad @ 0x1ea2b4: performs the "Roblox VM binding" - the entry point
+  that wires the executor into libroblox.so.
+- Autoexecute loader @ 0x4042c8: loads startup scripts, logs
+  "loaded %zu autoexecute script(s)".
+- Thread-identity manipulation @ 0x41101c ("thread identity=%d context=%p").
+- 20 functions reference Luau compiler/VM internals (LVM namespace).
+
+Quality caveats: pseudocode is Ghidra output with reduced analyzer coverage -
+many parameters are untyped (uVar/auVar), switch bodies may be truncated
+(known Ghidra defect ghidra-10154), and the binary is compiler-obfuscated
+(XOR-packed constants, control-flow flattening in places). Names FUN_xxxxxx
+mean the binary had no symbol for that function. This is a reconstruction,
+not original source.

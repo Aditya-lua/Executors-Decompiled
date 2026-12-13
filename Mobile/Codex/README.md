@@ -1,0 +1,52 @@
+# Codex — Android 2.749.1427 recovery
+
+Static recovery of the user-supplied `codex-749.apk`: a repacked Roblox Android
+client (`com.roblox.client` 2.749.1427) whose executor lives entirely in one
+injected native library, internally codenamed **Ocean**
+(`SONAME libocean_android.so`, shipped as `libcodex_android.so`).
+
+This folder contains decompiler output and analysis artifacts, not the vendor's
+original buildable project. Android/executor runtime behavior was not tested.
+
+## Start here
+
+- [Recovery report](reports/RECOVERY.md)
+- [Three-pass deep-dive report](reports/deep-dive-2026-12-13.txt)
+- [Input identity and provenance](evidence/input.json)
+- [Native function index](data/functions.tsv)
+
+## Recovered content
+
+| Artifact | Coverage |
+| --- | --- |
+| Native core | 4,145 of 4,151 `libcodex_android.so` (arm64-v8a) functions as Ghidra pseudocode (99.86%) |
+| String layer | Full string dumps, 1,202 string→function cross-references, 83 ChaCha20-encrypted strings decrypted |
+| Injection evidence | 2 patched Java classes documented; 2-line `System.loadLibrary` injection |
+| Embedded Luau | Compiler, VM, buffer library, FastFlag set, and the `wave` bytecode decompiler identified |
+| UI stack | Dear ImGui + Vulkan backend proven from log strings and RTTI |
+
+The stock `libroblox.so` engine and the x86_64 executor variant are inventoried,
+not decompiled.
+
+## Input identity
+
+| Field | Value |
+| --- | --- |
+| Bytes | `224661219` |
+| SHA-256 | `1b094fef309b94d553f158951c11acf13f37e4edce71c73c545238407593ba2e` |
+| ABI | `arm64-v8a` (+ x86_64 variant present) |
+| Android SDK | minimum 26; target 36 |
+| Core native SHA-256 | `33985984878229c325fc5f0b359b6647e885b5136ad702970e79212a0ee1d10e` |
+
+See [input.json](evidence/input.json) for full provenance. The original APK,
+DEX files, native binaries, tool binaries, and caches are excluded.
+
+## Layout
+
+| Directory | Contents |
+| --- | --- |
+| `pseudocode/libcodex_android/` | 4,145 per-function Ghidra pseudocode files + decompile index |
+| `data/` | String dumps, cross-references, decrypted strings, FastFlags, function index |
+| `scripts/` | ChaCha20 decryptors, xref scanners, string-immediate extractors |
+| `reports/` | Recovery and deep-dive reports |
+| `evidence/` | Input identity, REA batch provenance, pass-1 report |
