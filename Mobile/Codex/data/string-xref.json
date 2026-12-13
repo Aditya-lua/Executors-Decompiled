@@ -1,0 +1,5108 @@
+{
+ "0x493a0": {
+  "string": "expand 3",
+  "functions": [
+   "0x426af4"
+  ]
+ },
+ "0x4a527": {
+  "string": "decompiler option '%s' must be a number",
+  "functions": [
+   "0x1f4850"
+  ]
+ },
+ "0x4a654": {
+  "string": "%s%d function=%p isC=%d nups=%u proto=%p native=%p name=%s",
+  "functions": [
+   "0x2fe194"
+  ]
+ },
+ "0x4a6a7": {
+  "string": "stack overflow (%s)",
+  "functions": [
+   "0x315774"
+  ]
+ },
+ "0x4a6bb": {
+  "string": "false",
+  "functions": [
+   "0x31899c",
+   "0x33bf60",
+   "0x365004",
+   "0x72ff80"
+  ]
+ },
+ "0x4a6c5": {
+  "string": "malformed string",
+  "functions": [
+   "0x33bf60"
+  ]
+ },
+ "0x4a6d6": {
+  "string": "LuauDeclarationFixCrashOnBadUnicode",
+  "functions": [
+   "0x34127c"
+  ]
+ },
+ "0x4a6fa": {
+  "string": "Only constants keys 'use' and 'reason' are allowed for @deprecated attribute",
+  "functions": [
+   "0x340588"
+  ]
+ },
+ "0x4a74c": {
+  "string": "break statement must be inside a loop",
+  "functions": [
+   "0x346678"
+  ]
+ },
+ "0x4a772": {
+  "string": "Only literals can be passed as arguments for attributes",
+  "functions": [
+   "0x349394"
+  ]
+ },
+ "0x4a7aa": {
+  "string": "Duplicate class member '%s'",
+  "functions": [
+   "0x349394"
+  ]
+ },
+ "0x4a7c6": {
+  "string": "Expected '->' after '()' when parsing function type; did you mean 'nil'?",
+  "functions": [
+   "0x353a44"
+  ]
+ },
+ "0x4a80f": {
+  "string": "0123456789",
+  "functions": [
+   "0x358304",
+   "0x72f68c",
+   "0x72ff80"
+  ]
+ },
+ "0x4a81f": {
+  "string": "LuauInlinerNamecallSelfFromMove",
+  "functions": [
+   "0x365fc4"
+  ]
+ },
+ "0x4a844": {
+  "string": "clamp",
+  "functions": [
+   "0x365fc4"
+  ]
+ },
+ "0x4a84e": {
+  "string": "readi32",
+  "functions": [
+   "0x36bd28"
+  ]
+ },
+ "0x4a856": {
+  "string": "setfenv",
+  "functions": [
+   "0x36bd28",
+   "0x36f390"
+  ]
+ },
+ "0x4a85e": {
+  "string": "allocation: table template %d",
+  "functions": [
+   "0x37d0c4"
+  ]
+ },
+ "0x4a87c": {
+  "string": "allocation: table array %d",
+  "functions": [
+   "0x37d0c4"
+  ]
+ },
+ "0x4a897": {
+  "string": "inlining failed: too expensive (cost %d, profit %.2fx)",
+  "functions": [
+   "0x38151c"
+  ]
+ },
+ "0x4a8ce": {
+  "string": "loop unroll failed: mutable loop variable",
+  "functions": [
+   "0x38151c"
+  ]
+ },
+ "0x4a8f8": {
+  "string": "LuauCompileConstantRecordFix",
+  "functions": [
+   "0x38151c"
+  ]
+ },
+ "0x4ac53": {
+  "string": "unspecified system_category error",
+  "functions": [
+   "0x71ca3c"
+  ]
+ },
+ "0x4ac7c": {
+  "string": "locale not supported",
+  "functions": [
+   "0x72eb44"
+  ]
+ },
+ "0x4ace4": {
+  "string": "copy_file",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x4acee": {
+  "string": "Pure virtual function called!",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x4ad0c": {
+  "string": "VTT for ",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x4ad20": {
+  "string": "wchar_t",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x4ad28": {
+  "string": "unsigned short",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x4ad37": {
+  "string": "unsigned long long",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x4ad4a": {
+  "string": " decltype(auto)",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x4ae66": {
+  "string": "sethiddenproperty: property '%s' not found",
+  "functions": [
+   "0x1f4850"
+  ]
+ },
+ "0x4af3f": {
+  "string": "fulcrum-buffer api=%u buffer=%p buffer_len=%u offset=%d length=%d pc=%d before=%u after=%u value=%.17g",
+  "functions": [
+   "0x2f8cb8"
+  ]
+ },
+ "0x4afa6": {
+  "string": "attempt to index %s with '%s'",
+  "functions": [
+   "0x31b118"
+  ]
+ },
+ "0x4afc4": {
+  "string": "%s:%d: %s",
+  "functions": [
+   "0x31b118",
+   "0x72ff80",
+   "0x75909c",
+   "0x75af68",
+   "0x75b514"
+  ]
+ },
+ "0x4afce": {
+  "string": "memory allocation error: block too big",
+  "functions": [
+   "0x31fce0"
+  ]
+ },
+ "0x4aff5": {
+  "string": "LuauPromoteProto",
+  "functions": [
+   "0x32ab40"
+  ]
+ },
+ "0x4b006": {
+  "string": "the end of an interpolated string",
+  "functions": [
+   "0x33bf60"
+  ]
+ },
+ "0x4b028": {
+  "string": "until",
+  "functions": [
+   "0x1f4850",
+   "0x239b24",
+   "0x23fc1c",
+   "0x258fe4",
+   "0x308a64",
+   "0x308bc8",
+   "0x30f238",
+   "0x310250",
+   "0x33bf60",
+   "0x38151c",
+   "0x3de9f8",
+   "0x3f62e8",
+   "0x3f6568",
+   "0x4b7da4",
+   "0x4ca390",
+   "0x4d42bc",
+   "0x4d5e94",
+   "0x4d6394",
+   "0x4e1924",
+   "0x4f42e8",
+   "0x4f5614",
+   "0x4f7530",
+   "0x4f8f44",
+   "0x509ccc",
+   "0x50a72c",
+   "0x513fc0",
+   "0x514020",
+   "0x5284a4",
+   "0x534e7c",
+   "0x53e498",
+   "0x67f2c0",
+   "0x680ee0",
+   "0x684604",
+   "0x6848d8",
+   "0x6e65a0"
+  ]
+ },
+ "0x4b02e": {
+  "string": "class name",
+  "functions": [
+   "0x346678"
+  ]
+ },
+ "0x4b039": {
+  "string": "private",
+  "functions": [
+   "0x346678",
+   "0x349394"
+  ]
+ },
+ "0x4b041": {
+  "string": "typeof",
+  "functions": [
+   "0x355ed8",
+   "0x365fc4"
+  ]
+ },
+ "0x4b048": {
+  "string": "Expected %s (to close %s at column %d), got %s%s",
+  "functions": [
+   "0x270af8",
+   "0x357fa8",
+   "0x38151c",
+   "0x4b7da4",
+   "0x4f59dc",
+   "0x4f5e88",
+   "0x4f6628",
+   "0x680ee0",
+   "0x6e65a0"
+  ]
+ },
+ "0x4b079": {
+  "string": "Reached error limit (%d)",
+  "functions": [
+   "0x270af8",
+   "0x35b48c"
+  ]
+ },
+ "0x4b092": {
+  "string": "%.17g, %.17g, %.17g, %.17g",
+  "functions": [
+   "0x365004"
+  ]
+ },
+ "0x4b0ad": {
+  "string": ".%.*s",
+  "functions": [
+   "0x365004"
+  ]
+ },
+ "0x4b0b3": {
+  "string": " (conflict)",
+  "functions": [
+   "0x365c3c",
+   "0x365f28"
+  ]
+ },
+ "0x4b0d5": {
+  "string": "create",
+  "functions": [
+   "0x365fc4",
+   "0x36bd28"
+  ]
+ },
+ "0x4b0dc": {
+  "string": "Exceeded function instruction limit; split the function into parts to compile",
+  "functions": [
+   "0x36d6e4"
+  ]
+ },
+ "0x4b12a": {
+  "string": "pcall",
+  "functions": [
+   "0x36f390"
+  ]
+ },
+ "0x4b130": {
+  "string": "inlining failed: mismatched enclosing classes",
+  "functions": [
+   "0x38151c",
+   "0x6e65a0"
+  ]
+ },
+ "0x4b168": {
+  "string": "o=}aV",
+  "functions": [
+   "0x1f4850",
+   "0x270af8",
+   "0x4c2b18",
+   "0x680ee0",
+   "0x6c8994",
+   "0x6e65a0"
+  ]
+ },
+ "0x4b1c4": {
+  "string": "Mg:vh",
+  "functions": [
+   "0x44cad4"
+  ]
+ },
+ "0x4b36d": {
+  "string": "September",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x4b39c": {
+  "string": "call to getcwd failed",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x4b3b2": {
+  "string": "%s failed to release mutex",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x4b3d2": {
+  "string": "__float128",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x4b3dd": {
+  "string": "decltype(auto)",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x4b3ec": {
+  "string": " imaginary",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x4b3f7": {
+  "string": "libunwind: %s - %s",
+  "functions": [
+   "0x75b814",
+   "0x75d5cc",
+   "0x75d678",
+   "0x75e038",
+   "0x75e0c4",
+   "0x75e404",
+   "0x75efc8",
+   "0x75fad8",
+   "0x7606f8"
+  ]
+ },
+ "0x4b40b": {
+  "string": "DW_EH_PE_funcrel pointer encoding not supported",
+  "functions": [
+   "0x75efc8"
+  ]
+ },
+ "0x4b6bc": {
+  "string": "00010203040506070809101112131415161718192021222324252627282930313233343536373839404142434445464748495051525354555657585960616263646566676869707172737475767778798081828384858687888990919293949596979899",
+  "functions": [
+   "0x321ae4"
+  ]
+ },
+ "0x4b794": {
+  "string": "checked",
+  "functions": [
+   "0x34127c"
+  ]
+ },
+ "0x4b79c": {
+  "string": "index range",
+  "functions": [
+   "0x345370"
+  ]
+ },
+ "0x4b7a8": {
+  "string": "Exporting values is not compatible with top-level return (export/return conflict)",
+  "functions": [
+   "0x346678",
+   "0x349394"
+  ]
+ },
+ "0x4b7fa": {
+  "string": "Expected a method type declaration after attribute, but got %s instead",
+  "functions": [
+   "0x349394"
+  ]
+ },
+ "0x4b841": {
+  "string": "table type",
+  "functions": [
+   "0x35463c"
+  ]
+ },
+ "0x4b84c": {
+  "string": "typeof type",
+  "functions": [
+   "0x355ed8"
+  ]
+ },
+ "0x4b858": {
+  "string": "Expected type pack after '=', got type",
+  "functions": [
+   "0x349394",
+   "0x38151c"
+  ]
+ },
+ "0x4b87f": {
+  "string": "Malformed interpolated string; did you forget to add a '}'?",
+  "functions": [
+   "0x3572ec"
+  ]
+ },
+ "0x4b8bb": {
+  "string": "Exceeded allowed recursion depth; simplify your %s to make the code compile",
+  "functions": [
+   "0x343b70",
+   "0x346678",
+   "0x349394",
+   "0x352938",
+   "0x353a44",
+   "0x35492c",
+   "0x355ed8",
+   "0x358304"
+  ]
+ },
+ "0x4b907": {
+  "string": "byteswap",
+  "functions": [
+   "0x36bd28"
+  ]
+ },
+ "0x4b910": {
+  "string": "LuauCompileLoopUnrollNegativeZero",
+  "functions": [
+   "0x270af8",
+   "0x38151c"
+  ]
+ },
+ "0x4b935": {
+  "string": "Exceeded return count limit; simplify the code to compile",
+  "functions": [
+   "0x36f390"
+  ]
+ },
+ "0x4b96f": {
+  "string": "inlining failed: function is variadic",
+  "functions": [
+   "0x36f390"
+  ]
+ },
+ "0x4ba01": {
+  "string": "[table] - old %d -> new %d \"%s\"",
+  "functions": [
+   "0x3f5668"
+  ]
+ },
+ "0x4bc0c": {
+  "string": "typename ",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x4bc16": {
+  "string": "getSavedFloatRegister",
+  "functions": [
+   "0x75e038"
+  ]
+ },
+ "0x4be33": {
+  "string": "not enough memory",
+  "functions": [
+   "0x31c6e8",
+   "0x32ab40"
+  ]
+ },
+ "0x4be4e": {
+  "string": "__newindex",
+  "functions": [
+   "0x341f50"
+  ]
+ },
+ "0x4be59": {
+  "string": "Expected `with` keyword before listing properties of the external type, but got %s instead",
+  "functions": [
+   "0x349394"
+  ]
+ },
+ "0x4beb4": {
+  "string": "Expected type after ',' but got '>' instead",
+  "functions": [
+   "0x349394"
+  ]
+ },
+ "0x4bee0": {
+  "string": "sqrt2",
+  "functions": [
+   "0x365fc4"
+  ]
+ },
+ "0x4beef": {
+  "string": "LuauExportedTypesParticipateInScc",
+  "functions": [
+   "0x38151c"
+  ]
+ },
+ "0x4bf13": {
+  "string": "[focus] SetNavWindow(\"%s\")",
+  "functions": [
+   "0x3bd33c"
+  ]
+ },
+ "0x4c12b": {
+  "string": "e5!^P",
+  "functions": [
+   "0x5887a0"
+  ]
+ },
+ "0x4c2c6": {
+  "string": "nan(ind)",
+  "functions": [
+   "0x6fea6c"
+  ]
+ },
+ "0x4c2cf": {
+  "string": "condition_variable::timed wait: mutex not locked",
+  "functions": [
+   "0x71db98"
+  ]
+ },
+ "0x4c340": {
+  "string": "operator=",
+  "functions": [
+   "0x5cb508",
+   "0x5e9400"
+  ]
+ },
+ "0x4c35f": {
+  "string": "__int128",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x4c368": {
+  "string": "libunwind: malformed DW_CFA_def_cfa DWARF unwind, reg too big",
+  "functions": [
+   "0x75e404"
+  ]
+ },
+ "0x4c5da": {
+  "string": "actual-write=%u table=%p tableReg=%d key=%d pc=%d",
+  "functions": [
+   "0x2f9ccc"
+  ]
+ },
+ "0x4c63d": {
+  "string": "missing argument #%d",
+  "functions": [
+   "0x315774"
+  ]
+ },
+ "0x4c652": {
+  "string": "%s.__init must be called with an instance of the class as its first argument",
+  "functions": [
+   "0x319f1c"
+  ]
+ },
+ "0x4c6a4": {
+  "string": "interpolated string",
+  "functions": [
+   "0x33bf60"
+  ]
+ },
+ "0x4c6bd": {
+  "string": "Expected type, got %s",
+  "functions": [
+   "0x355ed8"
+  ]
+ },
+ "0x4c6d3": {
+  "string": "Malformed interpolated string, expected expression inside '{}'",
+  "functions": [
+   "0x355ed8"
+  ]
+ },
+ "0x4c716": {
+  "string": "replace",
+  "functions": [
+   "0x36bd28"
+  ]
+ },
+ "0x4c961": {
+  "string": "__thread_specific_ptr construction failed",
+  "functions": [
+   "0x71db98"
+  ]
+ },
+ "0x4c9ba": {
+  "string": "std::exception",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x4c9c9": {
+  "string": "std::bad_cast",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x4c9ea": {
+  "string": " [enable_if:",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x4c9f7": {
+  "string": "libunwind: malformed DW_CFA_val_offset DWARF unwind, reg (%lu) out of range",
+  "functions": [
+   "0x75e404"
+  ]
+ },
+ "0x4ca5d": {
+  "string": "CIE version is not 1 or 3",
+  "functions": [
+   "0x75b814"
+  ]
+ },
+ "0x4cdc3": {
+  "string": "%s%d tag=%d bits=%llx",
+  "functions": [
+   "0x2fe194",
+   "0x30130c"
+  ]
+ },
+ "0x4cddd": {
+  "string": "integer",
+  "functions": [
+   "0x312a28",
+   "0x325c58"
+  ]
+ },
+ "0x4cde5": {
+  "string": "invalid argument #%d (%s)",
+  "functions": [
+   "0x315774"
+  ]
+ },
+ "0x4cdff": {
+  "string": "%s:%d: ",
+  "functions": [
+   "0x315774"
+  ]
+ },
+ "0x4ce07": {
+  "string": "C stack overflow",
+  "functions": [
+   "0x31b118",
+   "0x31c4c8"
+  ]
+ },
+ "0x4ce18": {
+  "string": "'__len' must return a number",
+  "functions": [
+   "0x32ab40"
+  ]
+ },
+ "0x4ce3a": {
+  "string": "'//='",
+  "functions": [
+   "0x33bf60"
+  ]
+ },
+ "0x4ce40": {
+  "string": "local",
+  "functions": [
+   "0x33bf60"
+  ]
+ },
+ "0x4ce46": {
+  "string": "LuauRecursionLimit",
+  "functions": [
+   "0x340588"
+  ]
+ },
+ "0x4ce59": {
+  "string": "Using 'function' as a type annotation is not supported, consider replacing with a function type annotation e.g. '(...any) -> ...any'",
+  "functions": [
+   "0x355ed8"
+  ]
+ },
+ "0x4cede": {
+  "string": "Double braces are not permitted within interpolated strings; did you mean '\\{'?",
+  "functions": [
+   "0x355ed8",
+   "0x358304"
+  ]
+ },
+ "0x4cf2e": {
+  "string": "Expected ',' after table constructor element",
+  "functions": [
+   "0x358304"
+  ]
+ },
+ "0x4cf62": {
+  "string": "Exceeded constant limit; simplify the code to compile",
+  "functions": [
+   "0x36f390",
+   "0x37bd9c",
+   "0x37d0c4",
+   "0x37f09c",
+   "0x38151c"
+  ]
+ },
+ "0x4cf98": {
+  "string": "freeze",
+  "functions": [
+   "0x36f390",
+   "0x38151c"
+  ]
+ },
+ "0x4d01f": {
+  "string": "[selection] %s: Request: SetRange %lld..%lld (0x%llX..0x%llX) = %d (dir %d)",
+  "functions": [
+   "0x406a8c"
+  ]
+ },
+ "0x4d24e": {
+  "string": "clock_gettime(CLOCK_MONOTONIC) failed",
+  "functions": [
+   "0x6fea6c"
+  ]
+ },
+ "0x4d2a8": {
+  "string": "right-brace",
+  "functions": [
+   "0x597158",
+   "0x599d8c",
+   "0x72ff80"
+  ]
+ },
+ "0x4d2ca": {
+  "string": "bad_array_new_length",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x4d2df": {
+  "string": "out/llvm-project/libcxxabi/src/private_typeinfo.cpp",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x4d328": {
+  "string": "operator|",
+  "functions": [
+   "0x270af8",
+   "0x6d57c8"
+  ]
+ },
+ "0x4d33d": {
+  "string": "yptnk",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x4d343": {
+  "string": "::friend ",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x4d34d": {
+  "string": "char8_t",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x4d355": {
+  "string": "std::nullptr_t",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x4d364": {
+  "string": "_Unwind_Resume() can't return",
+  "functions": [
+   "0x75b814"
+  ]
+ },
+ "0x4d382": {
+  "string": "libunwind: malformed DW_CFA_def_cfa_sf DWARF unwind, reg too big",
+  "functions": [
+   "0x75e404"
+  ]
+ },
+ "0x4d3c4": {
+  "string": "Can't binary search on variable length encoded data.",
+  "functions": [
+   "0x7606f8"
+  ]
+ },
+ "0x4d5dc": {
+  "string": "The constructor of %s must be called with 2 arguments.  Got %d",
+  "functions": [
+   "0x319f1c"
+  ]
+ },
+ "0x4d61b": {
+  "string": "__sub",
+  "functions": [
+   "0x34127c"
+  ]
+ },
+ "0x4d626": {
+  "string": "DebugLuauReportReturnTypeVariadicWithTypeSuffix",
+  "functions": [
+   "0x340588"
+  ]
+ },
+ "0x4d656": {
+  "string": "write",
+  "functions": [
+   "0x349394",
+   "0x35488c"
+  ]
+ },
+ "0x4d65c": {
+  "string": "Assigned expression must be a variable or a field",
+  "functions": [
+   "0x343b70",
+   "0x346678",
+   "0x349394"
+  ]
+ },
+ "0x4d68e": {
+  "string": "Expected expression after ',' but got ')' instead",
+  "functions": [
+   "0x349394"
+  ]
+ },
+ "0x4d6c0": {
+  "string": "Function return type annotations are written after ':' instead of '->'",
+  "functions": [
+   "0x349394"
+  ]
+ },
+ "0x4d707": {
+  "string": "Expected a statement, got ','; did you forget to wrap the list of return types in parentheses?",
+  "functions": [
+   "0x349394"
+  ]
+ },
+ "0x4d766": {
+  "string": "Type function cannot reference outer local '%s'",
+  "functions": [
+   "0x349394"
+  ]
+ },
+ "0x4d79a": {
+  "string": "assert",
+  "functions": [
+   "0x365fc4"
+  ]
+ },
+ "0x4d7aa": {
+  "string": "round",
+  "functions": [
+   "0x365fc4"
+  ]
+ },
+ "0x4d7b0": {
+  "string": "builtin %s/%d%s",
+  "functions": [
+   "0x36f390"
+  ]
+ },
+ "0x4d7c0": {
+  "string": "loop unroll failed: invalid iteration count",
+  "functions": [
+   "0x38151c"
+  ]
+ },
+ "0x4d7ec": {
+  "string": "loop unroll succeeded (iterations %d, cost %d, profit %.2fx)",
+  "functions": [
+   "0x38151c"
+  ]
+ },
+ "0x4d829": {
+  "string": "ipairs",
+  "functions": [
+   "0x36f390",
+   "0x38151c"
+  ]
+ },
+ "0x4d830": {
+  "string": "[popup] ClosePopupsOverWindow(\"%s\")",
+  "functions": [
+   "0x38151c"
+  ]
+ },
+ "0x4dab0": {
+  "string": "unspecified generic_category error",
+  "functions": [
+   "0x71ca3c"
+  ]
+ },
+ "0x4db68": {
+  "string": "filesystem error: %s [\"%s\"] [\"%s\"]",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x4db8b": {
+  "string": "%s failed to acquire mutex",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x4dbcd": {
+  "string": "ro.arch",
+  "functions": [
+   "0x75b814"
+  ]
+ },
+ "0x4dbd5": {
+  "string": "getULEB128",
+  "functions": [
+   "0x75efc8"
+  ]
+ },
+ "0x4dca0": {
+  "string": "decompiler option '%s' must be an integer between 0 and %u",
+  "functions": [
+   "0x1f4850"
+  ]
+ },
+ "0x4dd15": {
+  "string": "gethiddenproperty: property '%s' not found",
+  "functions": [
+   "0x1f4850"
+  ]
+ },
+ "0x4de9c": {
+  "string": "__type",
+  "functions": [
+   "0x341f50"
+  ]
+ },
+ "0x4deab": {
+  "string": "declare",
+  "functions": [
+   "0x343b70",
+   "0x346678"
+  ]
+ },
+ "0x4deb3": {
+  "string": "field name",
+  "functions": [
+   "0x349394",
+   "0x355ed8"
+  ]
+ },
+ "0x4debe": {
+  "string": "public",
+  "functions": [
+   "0x346678"
+  ]
+ },
+ "0x4dec5": {
+  "string": "Expected `type` keyword after `extern`, but got %s instead",
+  "functions": [
+   "0x349394"
+  ]
+ },
+ "0x4df00": {
+  "string": "assignment",
+  "functions": [
+   "0x346678"
+  ]
+ },
+ "0x4df0b": {
+  "string": "Expected type after ',' but got ')' instead",
+  "functions": [
+   "0x349394"
+  ]
+ },
+ "0x4df37": {
+  "string": "Malformed interpolated string, got %s",
+  "functions": [
+   "0x355ed8"
+  ]
+ },
+ "0x4df5d": {
+  "string": "Malformed number",
+  "functions": [
+   "0x358304"
+  ]
+ },
+ "0x4df6e": {
+  "string": "Expected identifier when parsing %s, got %s",
+  "functions": [
+   "0x358304"
+  ]
+ },
+ "0x4dfa3": {
+  "string": "insert",
+  "functions": [
+   "0x36bd28"
+  ]
+ },
+ "0x4dfaa": {
+  "string": "LuauCompileLoopUnrollThresholdMaxBoost",
+  "functions": [
+   "0x38151c"
+  ]
+ },
+ "0x4dfd1": {
+  "string": "Exceeded jump distance limit; simplify the code to compile",
+  "functions": [
+   "0x36d6e4",
+   "0x36f390",
+   "0x37a96c",
+   "0x37d0c4",
+   "0x37ecc4",
+   "0x38151c"
+  ]
+ },
+ "0x4e00c": {
+  "string": "unknown",
+  "functions": [
+   "0x2f7160",
+   "0x32ab40",
+   "0x38151c",
+   "0x4e0358",
+   "0x4fb084",
+   "0x54e0e8",
+   "0x54e27c",
+   "0x590830",
+   "0x5909d8",
+   "0x59565c",
+   "0x59d7ec",
+   "0x5aea28",
+   "0x5aecfc",
+   "0x5b0f04",
+   "0x5c7be0",
+   "0x5cb508",
+   "0x5e8014",
+   "0x5ea8cc",
+   "0x5f0594",
+   "0x6627c0",
+   "0x662ba0",
+   "0x67aa00",
+   "0x67ab1c",
+   "0x72ff80"
+  ]
+ },
+ "0x4e0b0": {
+  "string": "pT'}u",
+  "functions": [
+   "0x60c020"
+  ]
+ },
+ "0x4e3a5": {
+  "string": "ios_base::clear",
+  "functions": [
+   "0x71db98"
+  ]
+ },
+ "0x4e3ca": {
+  "string": "long double",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x4e3d6": {
+  "string": " complex",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x4e3df": {
+  "string": "unsigned ",
+  "functions": [
+   "0x75909c"
+  ]
+ },
+ "0x4e3e9": {
+  "string": "libunwind: malformed DW_CFA_offset_extended DWARF unwind, reg too big",
+  "functions": [
+   "0x75e404"
+  ]
+ },
+ "0x4e433": {
+  "string": "FDE has zero length",
+  "functions": [
+   "0x75b814"
+  ]
+ },
+ "0x4e534": {
+  "string": ";yeY( n<",
+  "functions": [
+   "0x270af8",
+   "0x38151c",
+   "0x4042c8"
+  ]
+ },
+ "0x4e5c6": {
+  "string": "LuauCoroutineFinally",
+  "functions": [
+   "0x315774"
+  ]
+ },
+ "0x4e5db": {
+  "string": "invalid argument #%d (%s expected, got %s)",
+  "functions": [
+   "0x315774"
+  ]
+ },
+ "0x4e606": {
+  "string": "missing argument #%d (%s expected)",
+  "functions": [
+   "0x315774"
+  ]
+ },
+ "0x4e629": {
+  "string": "this %s does not have a key named '%s'",
+  "functions": [
+   "0x31b118"
+  ]
+ },
+ "0x4e650": {
+  "string": "error in error handling",
+  "functions": [
+   "0x31c6e8"
+  ]
+ },
+ "0x4e668": {
+  "string": "cannot resume dead coroutine",
+  "functions": [
+   "0x31c4c8"
+  ]
+ },
+ "0x4e685": {
+  "string": "__len",
+  "functions": [
+   "0x34127c"
+  ]
+ },
+ "0x4e690": {
+  "string": "attempt to illegally access private field",
+  "functions": [
+   "0x270af8",
+   "0x32ab40"
+  ]
+ },
+ "0x4e6bf": {
+  "string": "`%.*s{",
+  "functions": [
+   "0x33bf60"
+  ]
+ },
+ "0x4e6c6": {
+  "string": "%error-id%",
+  "functions": [
+   "0x3431a8"
+  ]
+ },
+ "0x4e6d1": {
+  "string": "String literal contains malformed escape sequence or \\0",
+  "functions": [
+   "0x349394",
+   "0x35492c"
+  ]
+ },
+ "0x4e709": {
+  "string": "Expected 'function' after export declaration with attribute, but got %s instead",
+  "functions": [
+   "0x349394"
+  ]
+ },
+ "0x4e759": {
+  "string": "'export' must be followed by an identifier or 'function'; try removing 'local'",
+  "functions": [
+   "0x349394"
+  ]
+ },
+ "0x4e7a8": {
+  "string": "Malformed string; did you forget to finish it?",
+  "functions": [
+   "0x355ed8",
+   "0x358304"
+  ]
+ },
+ "0x4e7d7": {
+  "string": "%.17g, %.17g, %.17g",
+  "functions": [
+   "0x365004"
+  ]
+ },
+ "0x4e7eb": {
+  "string": "rawequal",
+  "functions": [
+   "0x365fc4"
+  ]
+ },
+ "0x4e7f4": {
+  "string": "unpack",
+  "functions": [
+   "0x365fc4",
+   "0x36bd28"
+  ]
+ },
+ "0x4e804": {
+  "string": "btest",
+  "functions": [
+   "0x365fc4"
+  ]
+ },
+ "0x4e80a": {
+  "string": "readu16",
+  "functions": [
+   "0x36bd28",
+   "0x3e6910"
+  ]
+ },
+ "0x4e812": {
+  "string": "readvectorf32x3",
+  "functions": [
+   "0x36bd28"
+  ]
+ },
+ "0x4e822": {
+  "string": "readvectorf32x4",
+  "functions": [
+   "0x36bd28"
+  ]
+ },
+ "0x4e832": {
+  "string": ":%d: %s",
+  "functions": [
+   "0x36f390"
+  ]
+ },
+ "0x4e83c": {
+  "string": "[%05d] ",
+  "functions": [
+   "0x3c7b28"
+  ]
+ },
+ "0x4e868": {
+  "string": "%d %d %d",
+  "functions": [
+   "0x413634"
+  ]
+ },
+ "0x4ea8d": {
+  "string": "recursive_mutex constructor failed",
+  "functions": [
+   "0x71db98"
+  ]
+ },
+ "0x4eb15": {
+  "string": "terminate_handler unexpectedly returned",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x4eb3d": {
+  "string": "catching a class without an object?",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x4eb61": {
+  "string": "non-virtual thunk to ",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x4eb77": {
+  "string": "Invalid access!",
+  "functions": [
+   "0x75af68"
+  ]
+ },
+ "0x4eb9f": {
+  "string": "Popping empty vector!",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x4ebb5": {
+  "string": "noexcept",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x4ebbe": {
+  "string": "truncated uleb128 expression",
+  "functions": [
+   "0x75efc8"
+  ]
+ },
+ "0x4ebdb": {
+  "string": "libunwind: unsupported .eh_frame_hdr version: %u at %lx",
+  "functions": [
+   "0x75fad8"
+  ]
+ },
+ "0x4ecd2": {
+  "string": "getcustomasset: file '%s' does not exist",
+  "functions": [
+   "0x1f4850"
+  ]
+ },
+ "0x4ed22": {
+  "string": "run_on_actor: %s",
+  "functions": [
+   "0x258fe4"
+  ]
+ },
+ "0x4ee63": {
+  "string": "attempt to perform arithmetic (%s) on %s",
+  "functions": [
+   "0x31b118"
+  ]
+ },
+ "0x4ee8c": {
+  "string": "LuauIsYieldableSimplify",
+  "functions": [
+   "0x31c6e8"
+  ]
+ },
+ "0x4eea4": {
+  "string": "LuauGcTraceUdata",
+  "functions": [
+   "0x31fce0"
+  ]
+ },
+ "0x4eeb5": {
+  "string": "invalid key to 'next'",
+  "functions": [
+   "0x323640"
+  ]
+ },
+ "0x4eecb": {
+  "string": "string",
+  "functions": [
+   "0x33bf60",
+   "0x365fc4",
+   "0x36f390",
+   "0x38151c"
+  ]
+ },
+ "0x4eed2": {
+  "string": "%s%.*s",
+  "functions": [
+   "0x32ab40"
+  ]
+ },
+ "0x4eed9": {
+  "string": "'__newindex' chain too long; possible loop",
+  "functions": [
+   "0x32ab40"
+  ]
+ },
+ "0x4ef04": {
+  "string": "<unknown>",
+  "functions": [
+   "0x33bf60"
+  ]
+ },
+ "0x4ef0e": {
+  "string": "function parameter list start",
+  "functions": [
+   "0x349394"
+  ]
+ },
+ "0x4ef2c": {
+  "string": "supertype name",
+  "functions": [
+   "0x349394"
+  ]
+ },
+ "0x4ef3b": {
+  "string": "Composite type was not an intersection or union.",
+  "functions": [
+   "0x353a44"
+  ]
+ },
+ "0x4ef6c": {
+  "string": "generic type pack annotation",
+  "functions": [
+   "0x349394"
+  ]
+ },
+ "0x4ef89": {
+  "string": "if then else expression",
+  "functions": [
+   "0x358304"
+  ]
+ },
+ "0x4efa1": {
+  "string": "class reference expression",
+  "functions": [
+   "0x349394"
+  ]
+ },
+ "0x4efbc": {
+  "string": "Expected %s, got %s",
+  "functions": [
+   "0x343b70"
+  ]
+ },
+ "0x4efd0": {
+  "string": "countrz",
+  "functions": [
+   "0x36bd28",
+   "0x409230"
+  ]
+ },
+ "0x4efd8": {
+  "string": "normalize",
+  "functions": [
+   "0x365fc4",
+   "0x38151c"
+  ]
+ },
+ "0x4efe6": {
+  "string": "[imgui-error] In window '%s': %s",
+  "functions": [
+   "0x38151c"
+  ]
+ },
+ "0x4f030": {
+  "string": "[font] Texture #%03d: resize failed. Will grow.",
+  "functions": [
+   "0x29b91c",
+   "0x2aaa60",
+   "0x30130c",
+   "0x3193d4",
+   "0x3d46d4",
+   "0x426af4",
+   "0x433c10",
+   "0x43dcb0",
+   "0x530984",
+   "0x534e7c",
+   "0x55b984",
+   "0x59f2cc",
+   "0x5ac878",
+   "0x5b0f04",
+   "0x5b8c70",
+   "0x5bc634",
+   "0x5f507c",
+   "0x6151f8",
+   "0x662ba0",
+   "0x67ab1c",
+   "0x67c300",
+   "0x67c950",
+   "0x680ee0",
+   "0x685f84",
+   "0x68ac7c",
+   "0x6a7288",
+   "0x6a76a4",
+   "0x6a7bd4",
+   "0x6a8018",
+   "0x6b18b8",
+   "0x6ce7b0",
+   "0x72ff80",
+   "0x75b294",
+   "0x75b514"
+  ]
+ },
+ "0x4f212": {
+  "string": "condition_variable wait failed",
+  "functions": [
+   "0x71db98"
+  ]
+ },
+ "0x4f241": {
+  "string": "__cxa_guard_release",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x4f25e": {
+  "string": "typeinfo name for ",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x4f299": {
+  "string": "exynos9810",
+  "functions": [
+   "0x75b814"
+  ]
+ },
+ "0x4f2a4": {
+  "string": "unsupported arm64 register",
+  "functions": [
+   "0x75d5cc",
+   "0x75d678",
+   "0x75e038",
+   "0x75e0c4",
+   "0x75e404",
+   "0x75fad8"
+  ]
+ },
+ "0x4f2bf": {
+  "string": "unsupported restore location for register",
+  "functions": [
+   "0x75e404"
+  ]
+ },
+ "0x4f2e9": {
+  "string": "getTableEntrySize",
+  "functions": [
+   "0x7606f8"
+  ]
+ },
+ "0x4f350": {
+  "string": "failed to read '%s'",
+  "functions": [
+   "0x534e7c"
+  ]
+ },
+ "0x4f488": {
+  "string": "HTTP Error %d - %s",
+  "functions": [
+   "0x2e0b8c"
+  ]
+ },
+ "0x4f514": {
+  "string": "decoder-metatable=%p",
+  "functions": [
+   "0x2fad5c"
+  ]
+ },
+ "0x4f529": {
+  "string": "__namecall",
+  "functions": [
+   "0x315774"
+  ]
+ },
+ "0x4f534": {
+  "string": "Class %s must define a constructor because it has private fields",
+  "functions": [
+   "0x319f1c"
+  ]
+ },
+ "0x4f579": {
+  "string": "boolean",
+  "functions": [
+   "0x365fc4",
+   "0x36f390",
+   "0x38151c"
+  ]
+ },
+ "0x4f586": {
+  "string": "Unicode character U+%x (did you mean '%s'?)",
+  "functions": [
+   "0x33bf60"
+  ]
+ },
+ "0x4f5b8": {
+  "string": "Expected '=' after variable name in 'while local', got ','; only a single binding is allowed",
+  "functions": [
+   "0x2aaa60",
+   "0x349394"
+  ]
+ },
+ "0x4f615": {
+  "string": "global function declaration",
+  "functions": [
+   "0x349394"
+  ]
+ },
+ "0x4f636": {
+  "string": "Expected function call arguments after '('",
+  "functions": [
+   "0x358304"
+  ]
+ },
+ "0x4f661": {
+  "string": "Expected %s when parsing %s, got %s",
+  "functions": [
+   "0x343b70"
+  ]
+ },
+ "0x4f687": {
+  "string": "writeu8",
+  "functions": [
+   "0x36bd28"
+  ]
+ },
+ "0x4f68f": {
+  "string": "magnitude",
+  "functions": [
+   "0x365fc4"
+  ]
+ },
+ "0x4f699": {
+  "string": "inlining failed: can't convert fixed returns to multret",
+  "functions": [
+   "0x38151c"
+  ]
+ },
+ "0x4f6d1": {
+  "string": "loop unroll succeeded: empty loop",
+  "functions": [
+   "0x38151c"
+  ]
+ },
+ "0x4f6f3": {
+  "string": "LuauCompileTableFoldConditionLocals",
+  "functions": [
+   "0x38151c"
+  ]
+ },
+ "0x4f717": {
+  "string": "##Popup_%08x",
+  "functions": [
+   "0x3bd33c"
+  ]
+ },
+ "0x4f9d0": {
+  "string": "The expression contained mismatched ( and ).",
+  "functions": [
+   "0x5af984",
+   "0x5b0f04",
+   "0x660a58",
+   "0x662ba0",
+   "0x685f84",
+   "0x68ac7c"
+  ]
+ },
+ "0x4fa25": {
+  "string": "std::bad_alloc",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x4fa6e": {
+  "string": "decimal128",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x4fa79": {
+  "string": "union",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x4fa7f": {
+  "string": "truncated sleb128 expression",
+  "functions": [
+   "0x75b814",
+   "0x75e404",
+   "0x75efc8",
+   "0x75fad8"
+  ]
+ },
+ "0x4fa9c": {
+  "string": "DW_OP_piece not implemented",
+  "functions": [
+   "0x75fad8"
+  ]
+ },
+ "0x4fb0e": {
+  "string": "replicatesignal: failed to convert argument #%d",
+  "functions": [
+   "0x239b24"
+  ]
+ },
+ "0x4fb49": {
+  "string": "3=zr K",
+  "functions": [
+   "0x270af8"
+  ]
+ },
+ "0x4fb7b": {
+  "string": "%s is blocked for security reasons",
+  "functions": [
+   "0x2efc28"
+  ]
+ },
+ "0x4fc87": {
+  "string": "~#ZC>",
+  "functions": [
+   "0x2aaa60"
+  ]
+ },
+ "0x4fcd7": {
+  "string": "recent=%u size=%.17g nargs=%d proto=%p pc=%d",
+  "functions": [
+   "0x2f8cb8"
+  ]
+ },
+ "0x4fd06": {
+  "string": "attempt to modify a readonly table",
+  "functions": [
+   "0x31b118"
+  ]
+ },
+ "0x4fd29": {
+  "string": "LuauCageSplitData",
+  "functions": [
+   "0x321ae4"
+  ]
+ },
+ "0x4fd3b": {
+  "string": "function",
+  "functions": [
+   "0x33bf60",
+   "0x349394",
+   "0x365c3c"
+  ]
+ },
+ "0x4fd44": {
+  "string": "__unm",
+  "functions": [
+   "0x34127c"
+  ]
+ },
+ "0x4fd4a": {
+  "string": "attempt to access private instance field of a class",
+  "functions": [
+   "0x32ab40"
+  ]
+ },
+ "0x4fd83": {
+  "string": "global variable name",
+  "functions": [
+   "0x349394"
+  ]
+ },
+ "0x4fd98": {
+  "string": "Unexpected '!='; did you mean '~='?",
+  "functions": [
+   "0x3572ec"
+  ]
+ },
+ "0x4fdbc": {
+  "string": "Generic types come before generic type packs",
+  "functions": [
+   "0x349394"
+  ]
+ },
+ "0x4fde9": {
+  "string": "\\x%02X",
+  "functions": [
+   "0x365004"
+  ]
+ },
+ "0x4fdf4": {
+  "string": "Local %s used in the repeat..until condition is undefined because continue statement on line %d jumps over it",
+  "functions": [
+   "0x38151c"
+  ]
+ },
+ "0x4ff95": {
+  "string": "random_device got EOF",
+  "functions": [
+   "0x71db98"
+  ]
+ },
+ "0x4ffd6": {
+  "string": "current_path",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x4ffe3": {
+  "string": "weakly_canonical",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x4fff4": {
+  "string": "terminating due to %s exception of type %s",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x50034": {
+  "string": "sizeof...",
+  "functions": [
+   "0x3c7b28",
+   "0x3e0dec",
+   "0x72ff80"
+  ]
+ },
+ "0x5003e": {
+  "string": "out/llvm-project/libcxxabi/src/demangle/Utility.h",
+  "functions": [
+   "0x75909c"
+  ]
+ },
+ "0x50070": {
+  "string": "evaluateExpression",
+  "functions": [
+   "0x29f0f8",
+   "0x315774",
+   "0x349394",
+   "0x3c7b28",
+   "0x3ef148",
+   "0x3f6eb8",
+   "0x455e8c",
+   "0x45a710",
+   "0x692f24",
+   "0x6e65a0",
+   "0x75fad8"
+  ]
+ },
+ "0x50219": {
+  "string": "o\tPRR,<",
+  "functions": [
+   "0x270af8"
+  ]
+ },
+ "0x502ef": {
+  "string": "fulcrum-register-write pc=%d virtualpc=%d opcode=%d key=%d",
+  "functions": [
+   "0x2fad5c"
+  ]
+ },
+ "0x50348": {
+  "string": "table index is nil",
+  "functions": [
+   "0x3247c4"
+  ]
+ },
+ "0x5035b": {
+  "string": "verify object is an instance of",
+  "functions": [
+   "0x32ab40"
+  ]
+ },
+ "0x5037b": {
+  "string": "<eof>",
+  "functions": [
+   "0x33bf60"
+  ]
+ },
+ "0x50381": {
+  "string": "\"%.*s\"",
+  "functions": [
+   "0x33bf60"
+  ]
+ },
+ "0x50388": {
+  "string": "comment",
+  "functions": [
+   "0x33bf60"
+  ]
+ },
+ "0x50393": {
+  "string": "LuauExperimentalWhileLocalSyntax",
+  "functions": [
+   "0x34127c"
+  ]
+ },
+ "0x503b4": {
+  "string": "for loop",
+  "functions": [
+   "0x345370"
+  ]
+ },
+ "0x503bd": {
+  "string": "Expected default type after type name",
+  "functions": [
+   "0x349394"
+  ]
+ },
+ "0x503e3": {
+  "string": "Interpolated string literal contains malformed escape sequence",
+  "functions": [
+   "0x355ed8"
+  ]
+ },
+ "0x50422": {
+  "string": "} sizenode=%u",
+  "functions": [
+   "0x365f28"
+  ]
+ },
+ "0x50430": {
+  "string": "atan2",
+  "functions": [
+   "0x365fc4"
+  ]
+ },
+ "0x5043a": {
+  "string": "isnan",
+  "functions": [
+   "0x365fc4"
+  ]
+ },
+ "0x50440": {
+  "string": "Class nest exceeded the maximum depth of %zu",
+  "functions": [
+   "0x349394",
+   "0x36f390"
+  ]
+ },
+ "0x5046d": {
+  "string": "SetShortcutRouting(%s, flags=%04X, owner_id=0x%08X) -> filtered as potential char input",
+  "functions": [
+   "0x3bd33c"
+  ]
+ },
+ "0x504c6": {
+  "string": "[popup] - Closing PopupID 0x%08X Window \"%s\"",
+  "functions": [
+   "0x3bd33c"
+  ]
+ },
+ "0x50753": {
+  "string": "filesystem error: %s [\"%s\"]",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x5076f": {
+  "string": "sizeof... ",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x5079b": {
+  "string": "short",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x507a1": {
+  "string": "unsigned __int128",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x507b3": {
+  "string": "unwind_phase2",
+  "functions": [
+   "0x75b814"
+  ]
+ },
+ "0x507c1": {
+  "string": "malformed uleb128 expression",
+  "functions": [
+   "0x75efc8"
+  ]
+ },
+ "0x507de": {
+  "string": "unsupported restore location for float register",
+  "functions": [
+   "0x75e038"
+  ]
+ },
+ "0x50a1d": {
+  "string": "insn pc=%d raw=%08x decoded=%08x op=%u A=%u B=%u C=%u D=%d len=%d%s",
+  "functions": [
+   "0x2ffa9c"
+  ]
+ },
+ "0x50a61": {
+  "string": "exec %s status=%d error=%s",
+  "functions": [
+   "0x30ae90"
+  ]
+ },
+ "0x50a7c": {
+  "string": "stack overflow",
+  "functions": [
+   "0x3116f8",
+   "0x3125a8",
+   "0x312894",
+   "0x312a28",
+   "0x315774",
+   "0x31b118"
+  ]
+ },
+ "0x50a8b": {
+  "string": "Cannot override instance member '%s' of parent class '%s' in child class '%s'",
+  "functions": [
+   "0x3193d4"
+  ]
+ },
+ "0x50ad9": {
+  "string": "attempt to assign private field of an object with a different class",
+  "functions": [
+   "0x32ab40"
+  ]
+ },
+ "0x50b1d": {
+  "string": "limit",
+  "functions": [
+   "0x32ab40"
+  ]
+ },
+ "0x50b2c": {
+  "string": "native",
+  "functions": [
+   "0x34127c"
+  ]
+ },
+ "0x50b33": {
+  "string": "Incomplete statement: expected a class definition after 'open'",
+  "functions": [
+   "0x343b70",
+   "0x349394"
+  ]
+ },
+ "0x50b72": {
+  "string": "function name",
+  "functions": [
+   "0x349394"
+  ]
+ },
+ "0x50b80": {
+  "string": "property type annotation",
+  "functions": [
+   "0x349394"
+  ]
+ },
+ "0x50b99": {
+  "string": "%.9g, %.9g, %.9g",
+  "functions": [
+   "0x365004"
+  ]
+ },
+ "0x50baa": {
+  "string": "getmetatable",
+  "functions": [
+   "0x365fc4"
+  ]
+ },
+ "0x50bb7": {
+  "string": "frexp",
+  "functions": [
+   "0x365fc4"
+  ]
+ },
+ "0x50bbd": {
+  "string": "countlz",
+  "functions": [
+   "0x36bd28"
+  ]
+ },
+ "0x50bc5": {
+  "string": "__EXP",
+  "functions": [
+   "0x36d6e4"
+  ]
+ },
+ "0x50bcb": {
+  "string": "inlining failed: can't inline recursive calls",
+  "functions": [
+   "0x36f390",
+   "0x38151c"
+  ]
+ },
+ "0x50bf9": {
+  "string": "##Tooltip_%02d",
+  "functions": [
+   "0x3bd33c"
+  ]
+ },
+ "0x50f89": {
+  "string": "thread::detach failed",
+  "functions": [
+   "0x71db98"
+  ]
+ },
+ "0x50fb7": {
+  "string": "create_directories",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x50fca": {
+  "string": "decltype",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x50fe7": {
+  "string": "operator name does not start with 'operator'",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x51014": {
+  "string": "double",
+  "functions": [
+   "0x2ecb74",
+   "0x321ae4",
+   "0x567ad8",
+   "0x5761b8",
+   "0x582510",
+   "0x582664",
+   "0x583740",
+   "0x72ff80"
+  ]
+ },
+ "0x5101b": {
+  "string": "libunwind: malformed DW_CFA_register DWARF unwind, reg2 too big",
+  "functions": [
+   "0x75e404"
+  ]
+ },
+ "0x5105c": {
+  "string": "DW_EH_PE_aligned pointer encoding not supported",
+  "functions": [
+   "0x270af8",
+   "0x75efc8"
+  ]
+ },
+ "0x5108c": {
+  "string": "getSavedRegister",
+  "functions": [
+   "0x75e404"
+  ]
+ },
+ "0x51268": {
+  "string": "luaR_defaultcreateobject",
+  "functions": [
+   "0x3193d4",
+   "0x534e7c"
+  ]
+ },
+ "0x51281": {
+  "string": "LuauSaltedInterningTable",
+  "functions": [
+   "0x323640"
+  ]
+ },
+ "0x5129a": {
+  "string": "__concat",
+  "functions": [
+   "0x34127c"
+  ]
+ },
+ "0x512a3": {
+  "string": "deprecated",
+  "functions": [
+   "0x34127c"
+  ]
+ },
+ "0x512ae": {
+  "string": "Incomplete statement: expected assignment or a function call",
+  "functions": [
+   "0x343b70"
+  ]
+ },
+ "0x512eb": {
+  "string": "while loop",
+  "functions": [
+   "0x343b70",
+   "0x349394"
+  ]
+ },
+ "0x512f6": {
+  "string": "method name",
+  "functions": [
+   "0x346678",
+   "0x349394",
+   "0x358304"
+  ]
+ },
+ "0x51302": {
+  "string": "Attribute name is missing",
+  "functions": [
+   "0x349394"
+  ]
+ },
+ "0x5131c": {
+  "string": "Missing initializer in const declaration",
+  "functions": [
+   "0x346678"
+  ]
+ },
+ "0x51345": {
+  "string": "Mixing union and intersection types is not allowed; consider wrapping in parentheses.",
+  "functions": [
+   "0x353a44"
+  ]
+ },
+ "0x5139b": {
+  "string": "Malformed interpolated string; did you forget to add a '`'?",
+  "functions": [
+   "0x355ed8",
+   "0x3572ec"
+  ]
+ },
+ "0x513d7": {
+  "string": "; did you forget to close %s at line %d?",
+  "functions": [
+   "0x358304"
+  ]
+ },
+ "0x51400": {
+  "string": "'%.*s'...",
+  "functions": [
+   "0x270af8",
+   "0x365fc4",
+   "0x534e7c"
+  ]
+ },
+ "0x51414": {
+  "string": "tonumber",
+  "functions": [
+   "0x365fc4"
+  ]
+ },
+ "0x51427": {
+  "string": "getfenv",
+  "functions": [
+   "0x36bd28",
+   "0x36f390"
+  ]
+ },
+ "0x5142f": {
+  "string": "expression only compiled for side effects",
+  "functions": [
+   "0x36f390"
+  ]
+ },
+ "0x51459": {
+  "string": "loop unroll failed: too expensive (iterations %d, cost %d, profit %.2fx)",
+  "functions": [
+   "0x38151c"
+  ]
+ },
+ "0x514a2": {
+  "string": "Exceeded closure limit; simplify the code to compile",
+  "functions": [
+   "0x37a2bc"
+  ]
+ },
+ "0x514d7": {
+  "string": "SetActiveID() 0x%08X in \"%s\"%*s(previously 0x%08X in \"%s\")",
+  "functions": [
+   "0x38151c"
+  ]
+ },
+ "0x515a4": {
+  "string": "%d %d %d %d %d %d %d",
+  "functions": [
+   "0x413338"
+  ]
+ },
+ "0x516cf": {
+  "string": "fzK;h",
+  "functions": [
+   "0x524878"
+  ]
+ },
+ "0x5177d": {
+  "string": "string_view::substr",
+  "functions": [
+   "0x6fea6c"
+  ]
+ },
+ "0x51797": {
+  "string": "call to pathconf failed",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x517af": {
+  "string": "remove_all",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x517ba": {
+  "string": "initializer for module ",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x517d2": {
+  "string": "(anonymous namespace)",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x517f8": {
+  "string": "getRegister",
+  "functions": [
+   "0x75d5cc",
+   "0x75e038",
+   "0x75e404",
+   "0x75fad8"
+  ]
+ },
+ "0x5180c": {
+  "string": "FDE is really a CIE",
+  "functions": [
+   "0x75b814"
+  ]
+ },
+ "0x51862": {
+  "string": "decompiler option '%s' must be a boolean",
+  "functions": [
+   "0x1f4850"
+  ]
+ },
+ "0x51a3b": {
+  "string": "no value",
+  "functions": [
+   "0x312a28",
+   "0x315774"
+  ]
+ },
+ "0x51a44": {
+  "string": "Overriding comparison metamethods is not allowed ('%s' in class '%s')",
+  "functions": [
+   "0x319f1c"
+  ]
+ },
+ "0x51a8a": {
+  "string": "LuauInlineHitsThreshold",
+  "functions": [
+   "0x31c6e8"
+  ]
+ },
+ "0x51aa2": {
+  "string": "LuauBufferSweep",
+  "functions": [
+   "0x321ae4"
+  ]
+ },
+ "0x51ab2": {
+  "string": "extend",
+  "functions": [
+   "0x32ab40"
+  ]
+ },
+ "0x51ab9": {
+  "string": "%s: bytecode type version mismatch (expected [%d..%d], got %d)",
+  "functions": [
+   "0x32ab40"
+  ]
+ },
+ "0x51af8": {
+  "string": "get length of",
+  "functions": [
+   "0x32ab40",
+   "0x534e7c"
+  ]
+ },
+ "0x51b06": {
+  "string": "`%.*s`",
+  "functions": [
+   "0x33bf60"
+  ]
+ },
+ "0x51b10": {
+  "string": "return",
+  "functions": [
+   "0x270af8",
+   "0x33bf60"
+  ]
+ },
+ "0x51b17": {
+  "string": "LuauExportValueSyntax",
+  "functions": [
+   "0x340588"
+  ]
+ },
+ "0x51b2d": {
+  "string": "DebugLuauUserDefinedClasses",
+  "functions": [
+   "0x340588"
+  ]
+ },
+ "0x51b49": {
+  "string": "Only constant string allowed as value for '%s'",
+  "functions": [
+   "0x340588"
+  ]
+ },
+ "0x51b78": {
+  "string": "Expected 'function', 'local function', 'const function', 'declare function' or a function type declaration after attribute, but got %s instead",
+  "functions": [
+   "0x346678"
+  ]
+ },
+ "0x51c07": {
+  "string": "property name",
+  "functions": [
+   "0x349394"
+  ]
+ },
+ "0x51c15": {
+  "string": "global variable declaration",
+  "functions": [
+   "0x349394"
+  ]
+ },
+ "0x51c31": {
+  "string": "table field",
+  "functions": [
+   "0x349394",
+   "0x35488c",
+   "0x35492c",
+   "0x358304"
+  ]
+ },
+ "0x51c3d": {
+  "string": "Unexpected '&&'; did you mean 'and'?",
+  "functions": [
+   "0x3572ec"
+  ]
+ },
+ "0x51c62": {
+  "string": "; did you mean to use '{' when defining a table?",
+  "functions": [
+   "0x357fa8"
+  ]
+ },
+ "0x51ca1": {
+  "string": "writei8",
+  "functions": [
+   "0x36bd28"
+  ]
+ },
+ "0x51ca9": {
+  "string": "writevectorf32x3",
+  "functions": [
+   "0x36bd28"
+  ]
+ },
+ "0x51cba": {
+  "string": "writevectorf32x4",
+  "functions": [
+   "0x36bd28"
+  ]
+ },
+ "0x51ccb": {
+  "string": "Exceeded result count limit; simplify the code to compile",
+  "functions": [
+   "0x38151c"
+  ]
+ },
+ "0x51d05": {
+  "string": "[imgui-error] (current settings: Assert=%d, Log=%d, Tooltip=%d)",
+  "functions": [
+   "0x38151c"
+  ]
+ },
+ "0x51d48": {
+  "string": "0x%08X [override]",
+  "functions": [
+   "0x3bd33c"
+  ]
+ },
+ "0x520a5": {
+  "string": "directory_iterator::directory_iterator(...)",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x520d1": {
+  "string": "filesystem error: %s",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x520e6": {
+  "string": "terminating due to %s foreign exception",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x5210e": {
+  "string": "thread-local initialization routine for ",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x52137": {
+  "string": "guard variable for ",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x5215e": {
+  "string": "unsigned char",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x5216c": {
+  "string": "> typename ",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x52245": {
+  "string": "y:_~P",
+  "functions": [
+   "0x268e4c"
+  ]
+ },
+ "0x523dd": {
+  "string": "frame=%d isC=%d source=%s line=%d name=%s proto=%p",
+  "functions": [
+   "0x2f8cb8",
+   "0x2fad5c"
+  ]
+ },
+ "0x52421": {
+  "string": "cannot index %s with a %s",
+  "functions": [
+   "0x31b118"
+  ]
+ },
+ "0x5243b": {
+  "string": "LuauGcHeapShrinkFix",
+  "functions": [
+   "0x31fce0"
+  ]
+ },
+ "0x5244f": {
+  "string": "LuauRuntimeFeedback",
+  "functions": [
+   "0x31fce0"
+  ]
+ },
+ "0x52463": {
+  "string": "number",
+  "functions": [
+   "0x33bf60",
+   "0x3431a8",
+   "0x365fc4",
+   "0x36f390",
+   "0x38151c"
+  ]
+ },
+ "0x52471": {
+  "string": "__mode",
+  "functions": [
+   "0x341f50"
+  ]
+ },
+ "0x5247d": {
+  "string": "*error*",
+  "functions": [
+   "0x32ab40"
+  ]
+ },
+ "0x5248a": {
+  "string": "reason",
+  "functions": [
+   "0x340588"
+  ]
+ },
+ "0x52491": {
+  "string": "Expected a function type declaration after attribute, but got %s instead",
+  "functions": [
+   "0x349394"
+  ]
+ },
+ "0x524da": {
+  "string": "Variable '%s' is constant and may not be reassigned",
+  "functions": [
+   "0x343b70",
+   "0x346678",
+   "0x349394"
+  ]
+ },
+ "0x5250e": {
+  "string": "'export' must be followed by an identifier, 'function', or a class declaration; try removing 'local'",
+  "functions": [
+   "0x349394"
+  ]
+ },
+ "0x52576": {
+  "string": "tostring",
+  "functions": [
+   "0x365fc4"
+  ]
+ },
+ "0x52584": {
+  "string": "cross",
+  "functions": [
+   "0x365fc4"
+  ]
+ },
+ "0x5258c": {
+  "string": "[popup] OpenPopupEx(0x%08X)",
+  "functions": [
+   "0x3bd33c"
+  ]
+ },
+ "0x5263b": {
+  "string": "##Combo_%02d",
+  "functions": [
+   "0x4042c8"
+  ]
+ },
+ "0x5279a": {
+  "string": "nan(snan)",
+  "functions": [
+   "0x6fea6c"
+  ]
+ },
+ "0x527a4": {
+  "string": "mutex lock failed",
+  "functions": [
+   "0x71db98"
+  ]
+ },
+ "0x527b6": {
+  "string": "%.0Lf",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x52828": {
+  "string": "posix_stat",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x52833": {
+  "string": "terminate_handler unexpectedly threw an exception",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x52865": {
+  "string": "unexpected",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x52870": {
+  "string": "vtable for ",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x52887": {
+  "string": " noexcept",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x52891": {
+  "string": "string literal",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x528a4": {
+  "string": "char32_t",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x528ad": {
+  "string": "libunwind: malformed DW_CFA_expression DWARF unwind, reg too big",
+  "functions": [
+   "0x75e404"
+  ]
+ },
+ "0x5295b": {
+  "string": "actor observed %p global=%p",
+  "functions": [
+   "0x251474"
+  ]
+ },
+ "0x52a43": {
+  "string": "Non-open class '%s' cannot be extended",
+  "functions": [
+   "0x319f1c"
+  ]
+ },
+ "0x52a6e": {
+  "string": "libroblox.so",
+  "functions": [
+   "0x31b118"
+  ]
+ },
+ "0x52a7b": {
+  "string": "[string \"",
+  "functions": [
+   "0x321ae4"
+  ]
+ },
+ "0x52a85": {
+  "string": "'__index' chain too long; possible loop",
+  "functions": [
+   "0x32ab40"
+  ]
+ },
+ "0x52ab7": {
+  "string": "LuauSolverV2",
+  "functions": [
+   "0x340588"
+  ]
+ },
+ "0x52ac4": {
+  "string": "LuauTypeGroupInTypeArgumentsLocation",
+  "functions": [
+   "0x34127c"
+  ]
+ },
+ "0x52ae9": {
+  "string": "Expected '=' after variable name in 'if local', got ','; only a single binding is allowed",
+  "functions": [
+   "0x349394",
+   "0x358304"
+  ]
+ },
+ "0x52b43": {
+  "string": "declare must be followed by an identifier, 'function', or 'extern type'",
+  "functions": [
+   "0x349394"
+  ]
+ },
+ "0x52b8b": {
+  "string": "Cannot use '...' outside of a vararg function",
+  "functions": [
+   "0x358304"
+  ]
+ },
+ "0x52bbd": {
+  "string": "rawset",
+  "functions": [
+   "0x365fc4"
+  ]
+ },
+ "0x52bc4": {
+  "string": "isfinite",
+  "functions": [
+   "0x365fc4"
+  ]
+ },
+ "0x52bcd": {
+  "string": "clear",
+  "functions": [
+   "0x36bd28"
+  ]
+ },
+ "0x52bd3": {
+  "string": "readf64",
+  "functions": [
+   "0x36bd28"
+  ]
+ },
+ "0x52bdb": {
+  "string": "allocation: table hash %d array %d",
+  "functions": [
+   "0x37d0c4"
+  ]
+ },
+ "0x52bfe": {
+  "string": "Attempt to assign static field of a class",
+  "functions": [
+   "0x38151c"
+  ]
+ },
+ "0x52c28": {
+  "string": "inlining failed: high register pressure",
+  "functions": [
+   "0x38151c"
+  ]
+ },
+ "0x52c52": {
+  "string": "%*s%.*s",
+  "functions": [
+   "0x38151c"
+  ]
+ },
+ "0x52c63": {
+  "string": "[font] Failed packing %dx%d rectangle. Returning fallback.",
+  "functions": [
+   "0x3d46d4"
+  ]
+ },
+ "0x52fd5": {
+  "string": "Unknown error type",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x52fee": {
+  "string": "typeinfo for ",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x52ffc": {
+  "string": "out/llvm-project/libcxxabi/src/demangle/ItaniumDemangle.h",
+  "functions": [
+   "0x72ff80",
+   "0x75af68"
+  ]
+ },
+ "0x53036": {
+  "string": "shrinkToSize() can't expand!",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x53053": {
+  "string": "libunwind: malformed DW_CFA_offset_extended_sf DWARF unwind, reg too big",
+  "functions": [
+   "0x75e404"
+  ]
+ },
+ "0x5329b": {
+  "string": "__init",
+  "functions": [
+   "0x3193d4",
+   "0x319f1c",
+   "0x34127c",
+   "0x38151c"
+  ]
+ },
+ "0x532a2": {
+  "string": "}%.*s{",
+  "functions": [
+   "0x33bf60"
+  ]
+ },
+ "0x532a9": {
+  "string": "'%.*s'",
+  "functions": [
+   "0x33bf60",
+   "0x365fc4"
+  ]
+ },
+ "0x532b0": {
+  "string": "identifier",
+  "functions": [
+   "0x33bf60"
+  ]
+ },
+ "0x532bb": {
+  "string": "break",
+  "functions": [
+   "0x33bf60"
+  ]
+ },
+ "0x532c1": {
+  "string": "LuauParseErrorLimit",
+  "functions": [
+   "0x340588"
+  ]
+ },
+ "0x532d5": {
+  "string": "Cannot duplicate attribute '@%s'",
+  "functions": [
+   "0x349394"
+  ]
+ },
+ "0x532f6": {
+  "string": "Expected 'function' after local declaration with attribute, but got %s instead",
+  "functions": [
+   "0x345370"
+  ]
+ },
+ "0x53345": {
+  "string": "class property name",
+  "functions": [
+   "0x349394"
+  ]
+ },
+ "0x5336f": {
+  "string": "lshift",
+  "functions": [
+   "0x365fc4"
+  ]
+ },
+ "0x53376": {
+  "string": "readi16",
+  "functions": [
+   "0x36bd28"
+  ]
+ },
+ "0x5337e": {
+  "string": "LuauCompileLoopUnrollThreshold",
+  "functions": [
+   "0x38151c"
+  ]
+ },
+ "0x5339d": {
+  "string": "SetShortcutRouting(%s, flags=%04X, owner_id=0x%08X) -> always, no register",
+  "functions": [
+   "0x3bd33c"
+  ]
+ },
+ "0x533e9": {
+  "string": "SetShortcutRouting(%s, flags=%04X, owner_id=0x%08X) -> score %d",
+  "functions": [
+   "0x3bd33c",
+   "0x5ecda0"
+  ]
+ },
+ "0x5342a": {
+  "string": "In window '%s': %s",
+  "functions": [
+   "0x38151c"
+  ]
+ },
+ "0x5343d": {
+  "string": "[%s] [%05d] ",
+  "functions": [
+   "0x3c7b28"
+  ]
+ },
+ "0x5344d": {
+  "string": "[font] Texture #%03d: resize+repack %dx%d => Texture #%03d: %dx%d",
+  "functions": [
+   "0x3d46d4"
+  ]
+ },
+ "0x534af": {
+  "string": "%d %d %d %d %d %d %d %d %d",
+  "functions": [
+   "0x413338"
+  ]
+ },
+ "0x5376a": {
+  "string": "out/llvm-project/libcxxabi/src/fallback_malloc.cpp",
+  "functions": [
+   "0x75b514"
+  ]
+ },
+ "0x5379d": {
+  "string": "unknown pointer encoding",
+  "functions": [
+   "0x75efc8"
+  ]
+ },
+ "0x537b6": {
+  "string": "getSLEB128",
+  "functions": [
+   "0x75b814",
+   "0x75e404",
+   "0x75efc8",
+   "0x75fad8"
+  ]
+ },
+ "0x537c1": {
+  "string": "DW_OP_deref_size with bad size",
+  "functions": [
+   "0x75fad8"
+  ]
+ },
+ "0x538a2": {
+  "string": "'%s' is not a callback member",
+  "functions": [
+   "0x1f4850"
+  ]
+ },
+ "0x538c0": {
+  "string": "replicatesignal: Out of range value for Argument #%d ('%s')",
+  "functions": [
+   "0x239b24"
+  ]
+ },
+ "0x539c4": {
+  "string": "Class %s must define a constructor because it or a class it inherits from has private fields",
+  "functions": [
+   "0x319f1c"
+  ]
+ },
+ "0x53a21": {
+  "string": "attempt to compare %s %s %s",
+  "functions": [
+   "0x31b118"
+  ]
+ },
+ "0x53a42": {
+  "string": "Unknown argument '%s' for @deprecated. Only string constants for 'use' and 'reason' are allowed",
+  "functions": [
+   "0x340588"
+  ]
+ },
+ "0x53aa2": {
+  "string": "variable name",
+  "functions": [
+   "0x345370",
+   "0x349394"
+  ]
+ },
+ "0x53ab0": {
+  "string": "Class properties cannot start with '__'",
+  "functions": [
+   "0x349394"
+  ]
+ },
+ "0x53ad8": {
+  "string": "The 'self' parameter cannot have a type annotation",
+  "functions": [
+   "0x346678"
+  ]
+ },
+ "0x53b0e": {
+  "string": "readi8",
+  "functions": [
+   "0x36bd28"
+  ]
+ },
+ "0x53b15": {
+  "string": "writef32",
+  "functions": [
+   "0x36bd28"
+  ]
+ },
+ "0x53b1e": {
+  "string": "loop unroll failed: too many iterations (%d)",
+  "functions": [
+   "0x38151c"
+  ]
+ },
+ "0x53b4b": {
+  "string": "[popup] CloseCurrentPopup %d -> %d",
+  "functions": [
+   "0x3bd33c"
+  ]
+ },
+ "0x53b6f": {
+  "string": "[nav] NavInitRequest: from NavInitWindow(), init_for_nav=%d, window=\"%s\", layer=%d",
+  "functions": [
+   "0x38151c"
+  ]
+ },
+ "0x53bcb": {
+  "string": "[table] Reconcile columns for table 0x%08X",
+  "functions": [
+   "0x3f522c"
+  ]
+ },
+ "0x53bf7": {
+  "string": "%02x ",
+  "functions": [
+   "0x413c64"
+  ]
+ },
+ "0x53e87": {
+  "string": "clock_gettime(CLOCK_REALTIME) failed",
+  "functions": [
+   "0x6fea6c"
+  ]
+ },
+ "0x53eac": {
+  "string": "random_device failed to open ",
+  "functions": [
+   "0x71db98"
+  ]
+ },
+ "0x53f20": {
+  "string": "<char, std::char_traits<char>",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x53f3e": {
+  "string": "during phase1 personality function said it would stop here, but now in phase2 it did not stop here",
+  "functions": [
+   "0x75b814"
+  ]
+ },
+ "0x53fa1": {
+  "string": "libunwind: unsupported .eh_frame_hdr at %lx: need at least 4 bytes of data but only got %zd",
+  "functions": [
+   "0x75fad8"
+  ]
+ },
+ "0x54014": {
+  "string": "decryption failed: %s",
+  "functions": [
+   "0x33bf60",
+   "0x33e87c",
+   "0x3bd33c",
+   "0x4c99d8",
+   "0x5b0f04",
+   "0x5eaf5c",
+   "0x662ba0",
+   "0x67c950"
+  ]
+ },
+ "0x5409b": {
+  "string": "%.17g",
+  "functions": [
+   "0x1f4850",
+   "0x365004",
+   "0x4c1724"
+  ]
+ },
+ "0x5420a": {
+  "string": "attempt to index %s with %s",
+  "functions": [
+   "0x31b118"
+  ]
+ },
+ "0x54226": {
+  "string": "class",
+  "functions": [
+   "0x343b70",
+   "0x349394"
+  ]
+ },
+ "0x5422c": {
+  "string": "iterate over",
+  "functions": [
+   "0x32ab40"
+  ]
+ },
+ "0x54239": {
+  "string": "LuauLoadExplicitGcDisable",
+  "functions": [
+   "0x32ab40"
+  ]
+ },
+ "0x54257": {
+  "string": "while",
+  "functions": [
+   "0x33bf60"
+  ]
+ },
+ "0x5425d": {
+  "string": "export",
+  "functions": [
+   "0x343b70",
+   "0x346678"
+  ]
+ },
+ "0x54264": {
+  "string": "while local declaration",
+  "functions": [
+   "0x349394"
+  ]
+ },
+ "0x5427c": {
+  "string": "Attributes are not supported on class declarations",
+  "functions": [
+   "0x345370"
+  ]
+ },
+ "0x542af": {
+  "string": "'export' must be followed by an identifier, 'function', or a class declaration; try removing 'const'",
+  "functions": [
+   "0x349394"
+  ]
+ },
+ "0x54314": {
+  "string": "Return types in function type annotations are written after '->' instead of ':'",
+  "functions": [
+   "0x353a44"
+  ]
+ },
+ "0x54364": {
+  "string": "Unexpected '...' after type annotation",
+  "functions": [
+   "0x352938"
+  ]
+ },
+ "0x5438b": {
+  "string": "select",
+  "functions": [
+   "0x365fc4"
+  ]
+ },
+ "0x54397": {
+  "string": "rrotate",
+  "functions": [
+   "0x36bd28"
+  ]
+ },
+ "0x5439f": {
+  "string": "writef64",
+  "functions": [
+   "0x36bd28"
+  ]
+ },
+ "0x543a8": {
+  "string": "LuauCompileRequireNoInline",
+  "functions": [
+   "0x38151c"
+  ]
+ },
+ "0x543c3": {
+  "string": "Out of upvalue registers when trying to allocate %s: exceeded limit %d",
+  "functions": [
+   "0x37a2bc",
+   "0x37bd9c"
+  ]
+ },
+ "0x5440a": {
+  "string": "inlining failed: module uses getfenv/setfenv",
+  "functions": [
+   "0x36f390"
+  ]
+ },
+ "0x5443c": {
+  "string": "[popup] ClosePopupToLevel(%d), restore_under=%d",
+  "functions": [
+   "0x3bd33c"
+  ]
+ },
+ "0x544a3": {
+  "string": "[selection] %s: Request: SetAll %d (= %s)",
+  "functions": [
+   "0x406a8c"
+  ]
+ },
+ "0x5481c": {
+  "string": "__cxa_guard_abort",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x54832": {
+  "string": "decimal32",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x5483c": {
+  "string": "setRegister",
+  "functions": [
+   "0x75d678",
+   "0x75e0c4"
+  ]
+ },
+ "0x54a8a": {
+  "string": "%s%d buffer=%p len=%u prefix=%s",
+  "functions": [
+   "0x2fe194"
+  ]
+ },
+ "0x54ab5": {
+  "string": "thread identity=%d context=%p",
+  "functions": [
+   "0x3116f8"
+  ]
+ },
+ "0x54ad3": {
+  "string": "Class %s must define a constructor because it is derived from a class that defines one",
+  "functions": [
+   "0x319f1c"
+  ]
+ },
+ "0x54b2a": {
+  "string": "attempt to concatenate %s with %s",
+  "functions": [
+   "0x31b118"
+  ]
+ },
+ "0x54b4c": {
+  "string": "attempt to call missing method '%s' of %s",
+  "functions": [
+   "0x31b118"
+  ]
+ },
+ "0x54b7d": {
+  "string": "table",
+  "functions": [
+   "0x365fc4",
+   "0x36f390"
+  ]
+ },
+ "0x54b83": {
+  "string": "buffer",
+  "functions": [
+   "0x365fc4",
+   "0x38151c"
+  ]
+ },
+ "0x54b8a": {
+  "string": "__call",
+  "functions": [
+   "0x34127c"
+  ]
+ },
+ "0x54b91": {
+  "string": "__div",
+  "functions": [
+   "0x34127c"
+  ]
+ },
+ "0x54b97": {
+  "string": "DebugLuauUserDefinedClassesRuntime",
+  "functions": [
+   "0x32ab40"
+  ]
+ },
+ "0x54bbf": {
+  "string": "the middle of an interpolated string",
+  "functions": [
+   "0x33bf60"
+  ]
+ },
+ "0x54be4": {
+  "string": "attribute",
+  "functions": [
+   "0x33bf60"
+  ]
+ },
+ "0x54bee": {
+  "string": "Unicode character U+%x",
+  "functions": [
+   "0x33bf60"
+  ]
+ },
+ "0x54c0d": {
+  "string": "continue",
+  "functions": [
+   "0x343b70"
+  ]
+ },
+ "0x54c16": {
+  "string": "function type",
+  "functions": [
+   "0x353a44"
+  ]
+ },
+ "0x54c24": {
+  "string": "Unexpected '...' after type name; type pack is not allowed in this context",
+  "functions": [
+   "0x355ed8"
+  ]
+ },
+ "0x54c6f": {
+  "string": "DebugLuauTimeTracing",
+  "functions": [
+   "0x365fc4"
+  ]
+ },
+ "0x54c84": {
+  "string": "rawget",
+  "functions": [
+   "0x365fc4"
+  ]
+ },
+ "0x54c90": {
+  "string": "allocation: table hash %d",
+  "functions": [
+   "0x37d0c4"
+  ]
+ },
+ "0x54caa": {
+  "string": "pairs",
+  "functions": [
+   "0x36f390",
+   "0x38151c"
+  ]
+ },
+ "0x54e7c": {
+  "string": "condition_variable timed_wait failed",
+  "functions": [
+   "0x71db98"
+  ]
+ },
+ "0x54ec1": {
+  "string": "remove",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x54ec8": {
+  "string": "thread-local wrapper routine for ",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x54ef5": {
+  "string": "libunwind: malformed DW_CFA_restore_extended DWARF unwind, reg too big",
+  "functions": [
+   "0x75e404"
+  ]
+ },
+ "0x54f3d": {
+  "string": "DW_EH_PE_textrel pointer encoding not supported",
+  "functions": [
+   "0x75efc8"
+  ]
+ },
+ "0x54f6d": {
+  "string": "DWARF opcode not implemented",
+  "functions": [
+   "0x75fad8"
+  ]
+ },
+ "0x55181": {
+  "string": "LuauSkipDebugLocked",
+  "functions": [
+   "0x31b118"
+  ]
+ },
+ "0x55195": {
+  "string": "table index is NaN",
+  "functions": [
+   "0x3247c4"
+  ]
+ },
+ "0x551a8": {
+  "string": "__pow",
+  "functions": [
+   "0x34127c",
+   "0x4260f4"
+  ]
+ },
+ "0x551b3": {
+  "string": "assign private field of",
+  "functions": [
+   "0x32ab40"
+  ]
+ },
+ "0x551d0": {
+  "string": "Type function cannot assign to outer local '%s'",
+  "functions": [
+   "0x349394",
+   "0x38151c",
+   "0x425fbc",
+   "0x4260f4"
+  ]
+ },
+ "0x55200": {
+  "string": "Classes cannot define '%s' as a metamethod",
+  "functions": [
+   "0x346678"
+  ]
+ },
+ "0x5522b": {
+  "string": "type function name",
+  "functions": [
+   "0x349394"
+  ]
+ },
+ "0x5523e": {
+  "string": "All declaration parameters must be annotated",
+  "functions": [
+   "0x349394"
+  ]
+ },
+ "0x55270": {
+  "string": "String literal contains malformed escape sequence",
+  "functions": [
+   "0x355ed8",
+   "0x358304",
+   "0x425fbc"
+  ]
+ },
+ "0x552a2": {
+  "string": "generic name",
+  "functions": [
+   "0x349394"
+  ]
+ },
+ "0x552af": {
+  "string": "Expected 'function' declaration after attribute, but got %s instead",
+  "functions": [
+   "0x358304"
+  ]
+ },
+ "0x552f3": {
+  "string": "Expected default type pack after type pack name",
+  "functions": [
+   "0x349394"
+  ]
+ },
+ "0x55323": {
+  "string": "LuauCompileInlineDepth",
+  "functions": [
+   "0x38151c"
+  ]
+ },
+ "0x5533a": {
+  "string": "format",
+  "functions": [
+   "0x37f09c"
+  ]
+ },
+ "0x55341": {
+  "string": "xpcall",
+  "functions": [
+   "0x36f390"
+  ]
+ },
+ "0x55348": {
+  "string": "inlining failed: too many inlined frames",
+  "functions": [
+   "0x38151c",
+   "0x41f214",
+   "0x425e78",
+   "0x43dcb0"
+  ]
+ },
+ "0x5537e": {
+  "string": "##Tooltip_DragDrop_%02d",
+  "functions": [
+   "0x3bd33c"
+  ]
+ },
+ "0x55396": {
+  "string": "(void*)0x%p",
+  "functions": [
+   "0x3bd33c"
+  ]
+ },
+ "0x553c7": {
+  "string": "[font] Created baked %.2fpx",
+  "functions": [
+   "0x3d46d4"
+  ]
+ },
+ "0x55412": {
+  "string": "3 %d %d %d %d %d %d %d %d %d %d %d %d %d %d %d %d %d %d",
+  "functions": [
+   "0x413788"
+  ]
+ },
+ "0x55681": {
+  "string": "Unknown error %d",
+  "functions": [
+   "0x71ca3c"
+  ]
+ },
+ "0x55698": {
+  "string": "three",
+  "functions": [
+   "0x36f390"
+  ]
+ },
+ "0x5569e": {
+  "string": "__cxa_guard_acquire",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x556b2": {
+  "string": "noexcept ",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x556cc": {
+  "string": " at offset ",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x556d8": {
+  "string": "allocator",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x556e2": {
+  "string": "unsigned int",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x556ef": {
+  "string": "libunwind: malformed DW_CFA_val_expression DWARF unwind, reg too big",
+  "functions": [
+   "0x75e404"
+  ]
+ },
+ "0x55956": {
+  "string": "LuauCustomYieldablePcalls",
+  "functions": [
+   "0x315774",
+   "0x3e8078"
+  ]
+ },
+ "0x55970": {
+  "string": "LuauSandboxFreezesVectorMetatable",
+  "functions": [
+   "0x31fce0"
+  ]
+ },
+ "0x55992": {
+  "string": "table index contains NaN",
+  "functions": [
+   "0x3247c4"
+  ]
+ },
+ "0x559ab": {
+  "string": "vector",
+  "functions": [
+   "0x33f73c",
+   "0x35b48c",
+   "0x35ce2c",
+   "0x365fc4",
+   "0x36f390",
+   "0x380d88",
+   "0x38151c",
+   "0x6fea6c",
+   "0x72ff80"
+  ]
+ },
+ "0x559b2": {
+  "string": "%s: bytecode version mismatch (expected [%d..%d], got %d)",
+  "functions": [
+   "0x32ab40"
+  ]
+ },
+ "0x559ec": {
+  "string": "type name",
+  "functions": [
+   "0x346678",
+   "0x349394"
+  ]
+ },
+ "0x559f6": {
+  "string": "'export' must be followed by an identifier or 'function'",
+  "functions": [
+   "0x349394"
+  ]
+ },
+ "0x55a2f": {
+  "string": "attributes are not allowed in declaration context",
+  "functions": [
+   "0x355ed8"
+  ]
+ },
+ "0x55a61": {
+  "string": "class %.*s (public fields: %zu, public methods: %zu, private fields: %u, private methods: %u)",
+  "functions": [
+   "0x365004"
+  ]
+ },
+ "0x55abf": {
+  "string": "LuauBytecodeLoadbSkip",
+  "functions": [
+   "0x365fc4"
+  ]
+ },
+ "0x55ad9": {
+  "string": "isinf",
+  "functions": [
+   "0x365fc4"
+  ]
+ },
+ "0x55adf": {
+  "string": "writei16",
+  "functions": [
+   "0x36bd28"
+  ]
+ },
+ "0x55ae8": {
+  "string": "LuauOptimizeExportTable",
+  "functions": [
+   "0x38151c"
+  ]
+ },
+ "0x55b00": {
+  "string": "Exceeded userdata type limit in the compilation options",
+  "functions": [
+   "0x36d6e4"
+  ]
+ },
+ "0x55b38": {
+  "string": "Attempt to access undefined private field",
+  "functions": [
+   "0x37ff6c"
+  ]
+ },
+ "0x55b62": {
+  "string": "builtin %s.%s/%d%s",
+  "functions": [
+   "0x36f390"
+  ]
+ },
+ "0x55b75": {
+  "string": "inlining succeeded (cost %d, profit %.2fx, depth %d)",
+  "functions": [
+   "0x38151c"
+  ]
+ },
+ "0x55baf": {
+  "string": "%s%s%s%s%s",
+  "functions": [
+   "0x38151c"
+  ]
+ },
+ "0x55bba": {
+  "string": "[popup] OpenPopup(\"%s\" -> 0x%08X)",
+  "functions": [
+   "0x3bd33c"
+  ]
+ },
+ "0x55e74": {
+  "string": "random_device got an unexpected error",
+  "functions": [
+   "0x71db98"
+  ]
+ },
+ "0x55e9e": {
+  "string": "w+bxe",
+  "functions": [
+   "0x71fb04"
+  ]
+ },
+ "0x55ea4": {
+  "string": "Wednesday",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x55eb2": {
+  "string": "canonical",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x55ec4": {
+  "string": "'block-literal'",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x55ed4": {
+  "string": "basic_iostream",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x55eed": {
+  "string": "unknown register",
+  "functions": [
+   "0x7606f8"
+  ]
+ },
+ "0x55f44": {
+  "string": "unsupported decompiler option '%s'",
+  "functions": [
+   "0x1f4850"
+  ]
+ },
+ "0x561a1": {
+  "string": "resume state=%p global=%p ci=%p nargs=%d",
+  "functions": [
+   "0x2fe194"
+  ]
+ },
+ "0x561d4": {
+  "string": "session ready place=%lld job=%s global=%p",
+  "functions": [
+   "0x307cc4"
+  ]
+ },
+ "0x561fe": {
+  "string": "invalid argument #%d to '%s' (%s expected, got %s)",
+  "functions": [
+   "0x315774"
+  ]
+ },
+ "0x56231": {
+  "string": "attempt to perform arithmetic (%s) on %s and %s",
+  "functions": [
+   "0x31b118"
+  ]
+ },
+ "0x56261": {
+  "string": "__iter",
+  "functions": [
+   "0x34127c"
+  ]
+ },
+ "0x56268": {
+  "string": "__mul",
+  "functions": [
+   "0x34127c"
+  ]
+ },
+ "0x5626e": {
+  "string": "__idiv",
+  "functions": [
+   "0x34127c"
+  ]
+ },
+ "0x56275": {
+  "string": "string length overflow",
+  "functions": [
+   "0x32ab40"
+  ]
+ },
+ "0x5628c": {
+  "string": "initial value",
+  "functions": [
+   "0x32ab40"
+  ]
+ },
+ "0x5629f": {
+  "string": "elseif",
+  "functions": [
+   "0x33bf60",
+   "0x349394"
+  ]
+ },
+ "0x562a6": {
+  "string": "LuauSingleTypeOptionalPackReturnsAttributeParens",
+  "functions": [
+   "0x3411ec"
+  ]
+ },
+ "0x562d7": {
+  "string": "Cannot have more than one indexer on an extern type",
+  "functions": [
+   "0x349394"
+  ]
+ },
+ "0x5630b": {
+  "string": "Duplicate exported identifier '%s'",
+  "functions": [
+   "0x349394"
+  ]
+ },
+ "0x5632e": {
+  "string": "{...}",
+  "functions": [
+   "0x365004"
+  ]
+ },
+ "0x56334": {
+  "string": "log10",
+  "functions": [
+   "0x365fc4"
+  ]
+ },
+ "0x5633f": {
+  "string": "bit32",
+  "functions": [
+   "0x365fc4"
+  ]
+ },
+ "0x56345": {
+  "string": "readf32",
+  "functions": [
+   "0x36bd28"
+  ]
+ },
+ "0x5634d": {
+  "string": "LuauCompileInlineThresholdMaxBoost",
+  "functions": [
+   "0x38151c"
+  ]
+ },
+ "0x56370": {
+  "string": "optimize ",
+  "functions": [
+   "0x36bd28"
+  ]
+ },
+ "0x565ca": {
+  "string": "iostream",
+  "functions": [
+   "0x71db98"
+  ]
+ },
+ "0x56614": {
+  "string": "terminating due to %s exception of type %s: %s",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x56648": {
+  "string": "invocation function for block in ",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x5666a": {
+  "string": "covariant return thunk to ",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x56688": {
+  "string": "operator%",
+  "functions": [
+   "0x36d6e4"
+  ]
+ },
+ "0x56692": {
+  "string": "signed char",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x5669e": {
+  "string": "long long",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x566a8": {
+  "string": "decimal64",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x566b7": {
+  "string": "DW_EH_PE_datarel is invalid with a datarelBase of 0",
+  "functions": [
+   "0x75efc8"
+  ]
+ },
+ "0x566eb": {
+  "string": "Unknown DWARF encoding for search table.",
+  "functions": [
+   "0x7606f8"
+  ]
+ },
+ "0x56947": {
+  "string": "%s%d number=%.17g",
+  "functions": [
+   "0x2fe194",
+   "0x30130c"
+  ]
+ },
+ "0x56959": {
+  "string": "%s%d string[%u]=%.*s",
+  "functions": [
+   "0x2fe194"
+  ]
+ },
+ "0x5696e": {
+  "string": "missing argument #%d to '%s' (%s expected)",
+  "functions": [
+   "0x315774"
+  ]
+ },
+ "0x56999": {
+  "string": "LuauPcallErrorContinuationReentry",
+  "functions": [
+   "0x31c6e8"
+  ]
+ },
+ "0x569c0": {
+  "string": "'..='",
+  "functions": [
+   "0x33bf60"
+  ]
+ },
+ "0x569c6": {
+  "string": "}%.*s`",
+  "functions": [
+   "0x33bf60"
+  ]
+ },
+ "0x569cd": {
+  "string": "repeat",
+  "functions": [
+   "0x33bf60"
+  ]
+ },
+ "0x569d4": {
+  "string": "LuauTypeLengthLimit",
+  "functions": [
+   "0x340588"
+  ]
+ },
+ "0x569e8": {
+  "string": "LuauAllowGlobalDeclarationToBeCalledClass",
+  "functions": [
+   "0x340588"
+  ]
+ },
+ "0x56a23": {
+  "string": "'export' may only be applied to top-level statements",
+  "functions": [
+   "0x349394",
+   "0x36f390",
+   "0x37a96c"
+  ]
+ },
+ "0x56a58": {
+  "string": "'export' must be followed by an identifier, 'function', or a class declaration",
+  "functions": [
+   "0x349394"
+  ]
+ },
+ "0x56aa7": {
+  "string": "Interpolated string literals cannot be used as types",
+  "functions": [
+   "0x355ed8"
+  ]
+ },
+ "0x56adc": {
+  "string": "Unexpected '!'; did you mean 'not'?",
+  "functions": [
+   "0x349394"
+  ]
+ },
+ "0x56b00": {
+  "string": "%.9g, %.9g, %.9g, %.9g",
+  "functions": [
+   "0x365004"
+  ]
+ },
+ "0x56b17": {
+  "string": "ldexp",
+  "functions": [
+   "0x365fc4"
+  ]
+ },
+ "0x56b21": {
+  "string": "rshift",
+  "functions": [
+   "0x36bd28"
+  ]
+ },
+ "0x56b28": {
+  "string": "readu32",
+  "functions": [
+   "0x36bd28"
+  ]
+ },
+ "0x56b30": {
+  "string": "[focus] FocusWindow(\"%s\", UnlessBelowModal): prevented by \"%s\".",
+  "functions": [
+   "0x38151c"
+  ]
+ },
+ "0x56b75": {
+  "string": "[font] Discard baked %.2f for \"%s\"",
+  "functions": [
+   "0x3d46d4"
+  ]
+ },
+ "0x56e88": {
+  "string": "basic_string",
+  "functions": [
+   "0x71ca3c",
+   "0x72ff80"
+  ]
+ },
+ "0x56eb8": {
+  "string": "template parameter object for ",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x56ed7": {
+  "string": "construction vtable for ",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x56f11": {
+  "string": ", std::allocator<char>",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x56f28": {
+  "string": "libunwind: malformed DW_CFA_GNU_negative_offset_extended DWARF unwind, reg too big",
+  "functions": [
+   "0x75e404"
+  ]
+ },
+ "0x571a9": {
+  "string": "native observer installed entry=%p rva=0x44f9423",
+  "functions": [
+   "0x2f7160"
+  ]
+ },
+ "0x571e1": {
+  "string": "unfinished comment",
+  "functions": [
+   "0x33bf60"
+  ]
+ },
+ "0x571f8": {
+  "string": "LuauExperimentalIfLocalSyntax",
+  "functions": [
+   "0x2a60f8",
+   "0x340588",
+   "0x3411ec"
+  ]
+ },
+ "0x57216": {
+  "string": "Unknown argument type for @deprecated",
+  "functions": [
+   "0x340588"
+  ]
+ },
+ "0x5723c": {
+  "string": "block",
+  "functions": [
+   "0x343b70"
+  ]
+ },
+ "0x57242": {
+  "string": "attribute name",
+  "functions": [
+   "0x349394"
+  ]
+ },
+ "0x57251": {
+  "string": "extends",
+  "functions": [
+   "0x346678",
+   "0x349394"
+  ]
+ },
+ "0x57259": {
+  "string": "Exceeded the maximum of %zu private methods in a class",
+  "functions": [
+   "0x349394"
+  ]
+ },
+ "0x57290": {
+  "string": "readvectorf32x2",
+  "functions": [
+   "0x36bd28",
+   "0x5eddd4",
+   "0x5ee924"
+  ]
+ },
+ "0x572a0": {
+  "string": "Out of registers when trying to allocate %d registers: exceeded limit %d",
+  "functions": [
+   "0x36d6e4",
+   "0x36f390",
+   "0x37a2bc",
+   "0x37a5ac",
+   "0x37a96c",
+   "0x37bd9c",
+   "0x37d0c4",
+   "0x37f09c",
+   "0x3809c4",
+   "0x38151c"
+  ]
+ },
+ "0x572e9": {
+  "string": "Out of local registers when trying to allocate %s: exceeded limit %d",
+  "functions": [
+   "0x36f390"
+  ]
+ },
+ "0x5732e": {
+  "string": "Attempt to access private field of a global",
+  "functions": [
+   "0x37bd9c"
+  ]
+ },
+ "0x5735a": {
+  "string": "allocation: closure with %d upvalues",
+  "functions": [
+   "0x379780"
+  ]
+ },
+ "0x57398": {
+  "string": "[table] 0x%08X RefScale %.3f -> %.3f, scaling width by %.3f",
+  "functions": [
+   "0x3f2e14",
+   "0x43dcb0"
+  ]
+ },
+ "0x57736": {
+  "string": "__next_prime overflow",
+  "functions": [
+   "0x719d94"
+  ]
+ },
+ "0x57778": {
+  "string": "throw",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x5779e": {
+  "string": "nullptr",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x577a6": {
+  "string": " typename ",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x577b1": {
+  "string": "operator\"\" ",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x577bd": {
+  "string": "float",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x577c3": {
+  "string": "libunwind: malformed DW_CFA_register DWARF unwind, reg too big",
+  "functions": [
+   "0x75e404"
+  ]
+ },
+ "0x57803": {
+  "string": "libunwind: malformed DW_CFA_def_cfa_register DWARF unwind, reg too big",
+  "functions": [
+   "0x75e404"
+  ]
+ },
+ "0x579c8": {
+  "string": "%s%d table=%p array=%d hashlog=%u",
+  "functions": [
+   "0x2fe194"
+  ]
+ },
+ "0x579ed": {
+  "string": "cannot resume non-suspended coroutine",
+  "functions": [
+   "0x31c424"
+  ]
+ },
+ "0x57a13": {
+  "string": "table overflow",
+  "functions": [
+   "0x323640"
+  ]
+ },
+ "0x57a22": {
+  "string": "__mod",
+  "functions": [
+   "0x34127c"
+  ]
+ },
+ "0x57a28": {
+  "string": "LuauNoInline",
+  "functions": [
+   "0x340588"
+  ]
+ },
+ "0x57a35": {
+  "string": "@deprecated can be parametrized only by 1 argument",
+  "functions": [
+   "0x340588"
+  ]
+ },
+ "0x57a68": {
+  "string": "noinline",
+  "functions": [
+   "0x34127c"
+  ]
+ },
+ "0x57a71": {
+  "string": "const",
+  "functions": [
+   "0x343b70",
+   "0x346678",
+   "0x349394",
+   "0x358304"
+  ]
+ },
+ "0x57a77": {
+  "string": "type alias",
+  "functions": [
+   "0x346678"
+  ]
+ },
+ "0x57a82": {
+  "string": "Ambiguous syntax: this looks like an argument list for a function call, but could also be a start of new statement; use ';' to separate statements",
+  "functions": [
+   "0x358304"
+  ]
+ },
+ "0x57b15": {
+  "string": "Private class properties cannot start with '__'",
+  "functions": [
+   "0x346678",
+   "0x349394"
+  ]
+ },
+ "0x57b4a": {
+  "string": "function %s",
+  "functions": [
+   "0x365004"
+  ]
+ },
+ "0x57b5f": {
+  "string": "arshift",
+  "functions": [
+   "0x365fc4"
+  ]
+ },
+ "0x57b67": {
+  "string": "extract",
+  "functions": [
+   "0x365fc4"
+  ]
+ },
+ "0x57b6f": {
+  "string": "writeu32",
+  "functions": [
+   "0x36bd28"
+  ]
+ },
+ "0x57b78": {
+  "string": "LuauCompileInlineThreshold",
+  "functions": [
+   "0x38151c"
+  ]
+ },
+ "0x57b93": {
+  "string": "Local does not have corresponding variable",
+  "functions": [
+   "0x36f390"
+  ]
+ },
+ "0x57bbe": {
+  "string": "LuauCompileConstantModelIife",
+  "functions": [
+   "0x38151c"
+  ]
+ },
+ "0x57bdb": {
+  "string": "%s###Menu_%02d",
+  "functions": [
+   "0x3c7b28"
+  ]
+ },
+ "0x57ef3": {
+  "string": "system",
+  "functions": [
+   "0x71ca3c"
+  ]
+ },
+ "0x57f34": {
+  "string": "create_directory",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x57f45": {
+  "string": "__cxa_guard_acquire detected recursive initialization: do you have a function-local static variable whose initialization depends on that function?",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x57fef": {
+  "string": "operator ",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x57ff9": {
+  "string": "basic_ostream",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x58007": {
+  "string": " volatile",
+  "functions": [
+   "0x72ff80",
+   "0x75909c"
+  ]
+ },
+ "0x58011": {
+  "string": " auto",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x58017": {
+  "string": "_Unwind_Resume",
+  "functions": [
+   "0x75b814"
+  ]
+ },
+ "0x58026": {
+  "string": "libunwind: malformed DW_CFA_undefined DWARF unwind, reg too big",
+  "functions": [
+   "0x75e404"
+  ]
+ },
+ "0x5806a": {
+  "string": "CIE ID is not zero",
+  "functions": [
+   "0x75b814"
+  ]
+ },
+ "0x5828e": {
+  "string": "NEGATIVE size=%.17g nargs=%d state=%p global=%p caller=%p pc=%d",
+  "functions": [
+   "0x2f8cb8"
+  ]
+ },
+ "0x582ce": {
+  "string": "loaded %zu autoexecute script(s)",
+  "functions": [
+   "0x306218"
+  ]
+ },
+ "0x582ef": {
+  "string": "invalid 'for' %s (number expected, got %s)",
+  "functions": [
+   "0x31b118"
+  ]
+ },
+ "0x5831a": {
+  "string": "__index",
+  "functions": [
+   "0x31fce0",
+   "0x34127c",
+   "0x341f50"
+  ]
+ },
+ "0x58322": {
+  "string": "__add",
+  "functions": [
+   "0x34127c"
+  ]
+ },
+ "0x58328": {
+  "string": "__metatable",
+  "functions": [
+   "0x270af8",
+   "0x341f50"
+  ]
+ },
+ "0x58334": {
+  "string": "attempt to illegally access private field of a class",
+  "functions": [
+   "0x32ab40"
+  ]
+ },
+ "0x58372": {
+  "string": "Only class properties and functions can be declared within a class",
+  "functions": [
+   "0x346678"
+  ]
+ },
+ "0x583b5": {
+  "string": "global function name",
+  "functions": [
+   "0x349394"
+  ]
+ },
+ "0x583ca": {
+  "string": "Cannot have more than one table indexer",
+  "functions": [
+   "0x3546ac"
+  ]
+ },
+ "0x583f2": {
+  "string": "Unexpected '||'; did you mean 'or'?",
+  "functions": [
+   "0x3572ec"
+  ]
+ },
+ "0x58416": {
+  "string": "expression",
+  "functions": [
+   "0x346678",
+   "0x349394",
+   "0x357fa8",
+   "0x358304"
+  ]
+ },
+ "0x58421": {
+  "string": "Private class properties must begin with '_'",
+  "functions": [
+   "0x346678",
+   "0x349394"
+  ]
+ },
+ "0x5844e": {
+  "string": "DebugLuauBufferVectorFastcalls",
+  "functions": [
+   "0x36bd28"
+  ]
+ },
+ "0x5846d": {
+  "string": "setmetatable",
+  "functions": [
+   "0x365fc4",
+   "0x38151c"
+  ]
+ },
+ "0x5847f": {
+  "string": "floor",
+  "functions": [
+   "0x365fc4"
+  ]
+ },
+ "0x58485": {
+  "string": "writei32",
+  "functions": [
+   "0x36bd28"
+  ]
+ },
+ "0x5848e": {
+  "string": "require",
+  "functions": [
+   "0x36f390"
+  ]
+ },
+ "0x58728": {
+  "string": "condition_variable::wait: mutex not locked",
+  "functions": [
+   "0x71db98"
+  ]
+ },
+ "0x58753": {
+  "string": "unspecified iostream_category error",
+  "functions": [
+   "0x71db98"
+  ]
+ },
+ "0x587da": {
+  "string": "at root \"%s\"",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x587e7": {
+  "string": "%s failed to broadcast",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x58816": {
+  "string": " restrict",
+  "functions": [
+   "0x72ff80",
+   "0x75909c"
+  ]
+ },
+ "0x58825": {
+  "string": "unsigned long",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x58833": {
+  "string": "CIE start does not match",
+  "functions": [
+   "0x75b814"
+  ]
+ },
+ "0x588ba": {
+  "string": "\\u%04x",
+  "functions": [
+   "0x1f4850"
+  ]
+ },
+ "0x589a6": {
+  "string": "__tostring",
+  "functions": [
+   "0x319f1c",
+   "0x34127c"
+  ]
+ },
+ "0x589b1": {
+  "string": "LuauBufferCage",
+  "functions": [
+   "0x322cfc"
+  ]
+ },
+ "0x589c0": {
+  "string": "'...'",
+  "functions": [
+   "0x33bf60"
+  ]
+ },
+ "0x589c6": {
+  "string": "the beginning of an interpolated string",
+  "functions": [
+   "0x33bf60"
+  ]
+ },
+ "0x589ee": {
+  "string": "'{{', which is invalid (did you mean '\\{'?)",
+  "functions": [
+   "0x33bf60"
+  ]
+ },
+ "0x58a24": {
+  "string": "if local declaration",
+  "functions": [
+   "0x349394",
+   "0x358304"
+  ]
+ },
+ "0x58a39": {
+  "string": "continue statement must be inside a loop",
+  "functions": [
+   "0x349394"
+  ]
+ },
+ "0x58a62": {
+  "string": "Invalid attribute '@%s'",
+  "functions": [
+   "0x349394"
+  ]
+ },
+ "0x58a7a": {
+  "string": "Attribute list cannot be empty",
+  "functions": [
+   "0x349394"
+  ]
+ },
+ "0x58a99": {
+  "string": "'self' must be present as the unannotated first parameter",
+  "functions": [
+   "0x349394"
+  ]
+ },
+ "0x58ad3": {
+  "string": "extern",
+  "functions": [
+   "0x349394"
+  ]
+ },
+ "0x58ada": {
+  "string": "Exceeded allowed type length; simplify your type annotation to make the code compile",
+  "functions": [
+   "0x353a44"
+  ]
+ },
+ "0x58b2f": {
+  "string": "Expected '(', '{' or <string> when parsing function call, got %s",
+  "functions": [
+   "0x358304"
+  ]
+ },
+ "0x58b80": {
+  "string": "LuauCompileTableBuiltinsCreateClear",
+  "functions": [
+   "0x36bd28"
+  ]
+ },
+ "0x58ba4": {
+  "string": "writeu16",
+  "functions": [
+   "0x36bd28"
+  ]
+ },
+ "0x58d31": {
+  "string": "failed to determine attributes for the specified path",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x58d67": {
+  "string": "libc++abi",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x58d7b": {
+  "string": "template<",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x58d85": {
+  "string": "basic_istream",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x58d93": {
+  "string": "pixel vector[",
+  "functions": [
+   "0x75909c"
+  ]
+ },
+ "0x58f6a": {
+  "string": "Expected blank or 'read' or 'write' attribute, got '%s'",
+  "functions": [
+   "0x349394"
+  ]
+ },
+ "0x58fa2": {
+  "string": "function parameters",
+  "functions": [
+   "0x35492c"
+  ]
+ },
+ "0x58fb6": {
+  "string": "Public class properties cannot begin with '_'",
+  "functions": [
+   "0x346678",
+   "0x349394"
+  ]
+ },
+ "0x58feb": {
+  "string": "readu8",
+  "functions": [
+   "0x36bd28"
+  ]
+ },
+ "0x58ff2": {
+  "string": "writevectorf32x2",
+  "functions": [
+   "0x36bd28"
+  ]
+ },
+ "0x59003": {
+  "string": "LuauCompileCapturedCallTarget",
+  "functions": [
+   "0x38151c",
+   "0x510768",
+   "0x517238",
+   "0x72ff80"
+  ]
+ },
+ "0x59021": {
+  "string": "LuauCompileTableFoldFix",
+  "functions": [
+   "0x38151c"
+  ]
+ },
+ "0x591a8": {
+  "string": "Hc|z?u",
+  "functions": [
+   "0x29b91c",
+   "0x29cbb0"
+  ]
+ },
+ "0x59264": {
+  "string": "directory_iterator::operator++()",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x59285": {
+  "string": "libc++abi: ",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x59291": {
+  "string": "virtual thunk to ",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x592b0": {
+  "string": "operator||",
+  "functions": [
+   "0x29b91c"
+  ]
+ },
+ "0x592cd": {
+  "string": " requires ",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x592dd": {
+  "string": "char16_t",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x592e6": {
+  "string": "libunwind: malformed DW_CFA_val_offset_sf DWARF unwind, reg too big",
+  "functions": [
+   "0x75e404"
+  ]
+ },
+ "0x5932b": {
+  "string": "getEncodedP",
+  "functions": [
+   "0x75efc8"
+  ]
+ },
+ "0x59337": {
+  "string": "DW_OP_fbreg not implemented",
+  "functions": [
+   "0x75fad8"
+  ]
+ },
+ "0x5958f": {
+  "string": "invalid argument #%d to '%s' (%s)",
+  "functions": [
+   "0x315774"
+  ]
+ },
+ "0x595b1": {
+  "string": "luaR_constructobject",
+  "functions": [
+   "0x3193d4"
+  ]
+ },
+ "0x595c6": {
+  "string": "thread",
+  "functions": [
+   "0x38151c"
+  ]
+ },
+ "0x595cd": {
+  "string": "access private field of",
+  "functions": [
+   "0x32ab40"
+  ]
+ },
+ "0x595e5": {
+  "string": "invalid UTF-8 sequence",
+  "functions": [
+   "0x33bf60"
+  ]
+ },
+ "0x595fc": {
+  "string": "if statement",
+  "functions": [
+   "0x343b70",
+   "0x349394"
+  ]
+ },
+ "0x5960c": {
+  "string": "Cannot use '%s' as a method name: names starting with '__' are reserved",
+  "functions": [
+   "0x349394"
+  ]
+ },
+ "0x59654": {
+  "string": "Exceeded the maximum of %zu private fields in a class",
+  "functions": [
+   "0x349394"
+  ]
+ },
+ "0x5968a": {
+  "string": "All declaration parameters aside from 'self' must be annotated",
+  "functions": [
+   "0x349394"
+  ]
+ },
+ "0x596c9": {
+  "string": "type annotation",
+  "functions": [
+   "0x352938",
+   "0x353a44",
+   "0x35492c",
+   "0x355ed8"
+  ]
+ },
+ "0x596d9": {
+  "string": "table literal",
+  "functions": [
+   "0x358304"
+  ]
+ },
+ "0x596e7": {
+  "string": "Expected %s (to close %s at line %d), got %s%s",
+  "functions": [
+   "0x357fa8"
+  ]
+ },
+ "0x59716": {
+  "string": "Expected identifier, got %s",
+  "functions": [
+   "0x358304"
+  ]
+ },
+ "0x59732": {
+  "string": "rawlen",
+  "functions": [
+   "0x365fc4"
+  ]
+ },
+ "0x59741": {
+  "string": "lrotate",
+  "functions": [
+   "0x365fc4"
+  ]
+ },
+ "0x599f7": {
+  "string": "generic",
+  "functions": [
+   "0x71ca3c"
+  ]
+ },
+ "0x599ff": {
+  "string": "money_get error",
+  "functions": [
+   "0x72f998",
+   "0x72ff80"
+  ]
+ },
+ "0x59aa9": {
+  "string": "terminating",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x59ab5": {
+  "string": "out/llvm-project/libcxxabi/src/cxa_demangle.cpp",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x59ae5": {
+  "string": "reference temporary for ",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x59b1f": {
+  "string": "struct",
+  "functions": [
+   "0x72ff80"
+  ]
+ },
+ "0x59b26": {
+  "string": "libunwind: malformed DW_CFA_same_value DWARF unwind, reg too big",
+  "functions": [
+   "0x75e404"
+  ]
+ },
+ "0x68f30": {
+  "string": "`Y:Jm",
+  "functions": [
+   "0x1f4850"
+  ]
+ },
+ "0x744b4": {
+  "string": "A4Phw",
+  "functions": [
+   "0x3bd33c"
+  ]
+ },
+ "0x74790": {
+  "string": "9NSt6__ndk110__function6__baseIFbvEEE",
+  "functions": [
+   "0x3fd794"
+  ]
+ },
+ "0x74998": {
+  "string": "jte\\Q",
+  "functions": [
+   "0x4acd50"
+  ]
+ },
+ "0x74b40": {
+  "string": "vvvv{vvvvvv",
+  "functions": [
+   "0x4c2b18"
+  ]
+ },
+ "0x75029": {
+  "string": "BBBBBB",
+  "functions": [
+   "0x534e7c",
+   "0x5f5d60"
+  ]
+ },
+ "0x7503a": {
+  "string": "BBBBBBBBBBBBBBB",
+  "functions": [
+   "0x613f94"
+  ]
+ },
+ "0x75410": {
+  "string": "6qKRh",
+  "functions": [
+   "0x50cd50",
+   "0x598884"
+  ]
+ },
+ "0x755a0": {
+  "string": "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t",
+  "functions": [
+   "0x6022cc"
+  ]
+ },
+ "0x756a9": {
+  "string": "gggggggggggggggMMMMMM",
+  "functions": [
+   "0x534e7c"
+  ]
+ },
+ "0x76a5c": {
+  "string": "TYYYYYYYYYYYYYYY",
+  "functions": [
+   "0x68e584"
+  ]
+ },
+ "0x77b32": {
+  "string": "000102030405060708091011121314151617181920212223242526272829303132333435363738394041424344454647484950515253545556575859606162636465666768697071727374757677787980818283848586878889909192939495969798990123456789abcdefghijklmnopqrstuvwxyz",
+  "functions": [
+   "0x6fea6c",
+   "0x71a494",
+   "0x71a930",
+   "0x71ab04",
+   "0x71ca3c"
+  ]
+ },
+ "0x945ef": {
+  "string": "%I:%M:%S %p",
+  "functions": [
+   "0x72d114"
+  ]
+ },
+ "0x3274e8": {
+  "string": "t'@)x#",
+  "functions": [
+   "0x32ab40"
+  ]
+ },
+ "0x777282": {
+  "string": "qXrE2J",
+  "functions": [
+   "0x3e31ec"
+  ]
+ },
+ "0x77775e": {
+  "string": "*c(24p",
+  "functions": [
+   "0x3e6910"
+  ]
+ }
+}
