@@ -35,7 +35,7 @@ import urllib.request
 
 PKG = "com.roblox.client"
 ACTIVITY = PKG + "/com.roblox.client.ActivityMain"
-APK_URL = "https://cdn.robloxscripts.gg/android/codex-749.apk"
+APK_URL = "https://cdn.robloxscripts.gg/android/codex-1.0.1.apk"
 OUT_BASE = "/sdcard/Download"
 CHUNK_MIN = 256
 CHUNK_CAP = 4 * 1024 * 1024
