@@ -1,0 +1,48 @@
+CODEX 1.0.1 BUILD TRIAGE (codex-1.0.1.apk)
+===========================================
+
+Provenance
+----------
+URL            https://cdn.robloxscripts.gg/android/codex-1.0.1.apk
+Bytes          229,445,347
+SHA-256        1c87148a7c0f503b313614f2c4994ed37bc342d3bbca0b442c44bea3bdf822b3
+CDN mtime      2026-12-13T17:49:06Z (etag "9df9b60cfc179c0d154548188d832f1f-4")
+Uncompressed   386,889,890 bytes across 2,280 entries
+Previous build codex-749.apk: 224,661,219 bytes,
+               1b094fef309b94d553f158951c11acf13f37e4edce71c73c545238407593ba2e
+
+Native libraries (arm64-v8a)
+----------------------------
+libcodex_android.so   11,056,464 bytes
+                      sha256 da7db0bc53fe8d435feb9b151e6266c2b17a6e59d190ea0634a81f0ca791c7a3
+                      CHANGED vs 2.749 build (old: 33985984878229c325fc5f0b359b6647e885b5136ad702970e79212a0ee1d10e)
+libroblox.so          109,901,824 bytes, sha256 dbd77e956aaf39550c0554d49ae1a0ad242e6510f40cf7154863abf59d3be828 (engine updated)
+libzstd-jni-1.5.7-6.so 603,960 bytes, sha256 e5ebc383da2f10794b1ca23964fb7e202fcb351e83942f0c8fe5d082a119b2c6
+                      NEW in this build - zstd dependency matching the new zstd API surface
+libtrampoline.so      5,104 bytes, sha256 50506346d08f40a483df80025b62246298816ebf344ec3ccdb854a14582bdd35
+x86_64 variants       present; libcodex_android.so x86_64 11,286,896 bytes,
+                      sha256 ae312453e8023854c1c66c16e783185e81d98eaaa36190456e1ece072b400591
+
+String-level observations (arm64 core, 13,755 plaintext strings)
+----------------------------------------------------------------
+- Plaintext hits for changelog APIs: zstdcompress, zstddecompress, run_on_actor
+- No plaintext hits for: hookmetamethod, cloneref, filtergc, lz4decompress,
+  base64decode, GCM/AES, TextCentered, Drawing.Image - consistent with the
+  established design: most executor API names are ChaCha-encrypted at rest and
+  only exist in memory after the init/runtime passes decrypt them
+- wave_decompiler RTTI namespace still present (10 hits) - the Lua decompiler
+  subsystem carries over
+- ELF dynamic structure parses normally (PT_DYNAMIC walk clean)
+
+Conclusions
+-----------
+1. The 1.0.1 changelog is genuine: the executor core binary actually changed,
+   and zstd support appears both as a shipped library and as plaintext API
+   strings.
+2. The prelude-gate architecture is unchanged: API names still encrypted at
+   rest, decrypted only on the lifecycle-gated runtime path, so the live
+   device dump (tools/wave-dump.py) remains the recovery path for the 1.0.1
+   prelude and its new bindings.
+3. Deep Ghidra re-decompilation of the 1.0.1 core is pending; the 2.749
+   corpus (pseudocode/libcodex_android/) remains the reference for all
+   structure that carries over.

@@ -14,6 +14,8 @@ original buildable project. Android/executor runtime behavior was not tested.
 - [Three-pass deep-dive report](reports/deep-dive-2026-12-13.txt)
 - [Fourth-pass runtime emulation report](reports/runtime-emulation-fourth-pass.txt)
 - [Live device dump toolkit (rooted device)](tools/wave-dump.py)
+- [Upstream changelog 1.0.1](data/upstream-changelog-1.0.1.md)
+- [1.0.1 build triage](evidence/codex-1.0.1-triage.txt)
 - [Runtime-decrypted string dictionary](data/decrypted-runtime-dictionary.txt)
 - [Input identity and provenance](evidence/input.json)
 - [Native function index](data/functions.tsv)
@@ -43,13 +45,18 @@ running app's memory and captures the prelude plaintext at load time.
 
 ## Input identity
 
-| Field | Value |
-| --- | --- |
-| Bytes | `224661219` |
-| SHA-256 | `1b094fef309b94d553f158951c11acf13f37e4edce71c73c545238407593ba2e` |
-| ABI | `arm64-v8a` (+ x86_64 variant present) |
-| Android SDK | minimum 26; target 36 |
-| Core native SHA-256 | `33985984878229c325fc5f0b359b6647e885b5136ad702970e79212a0ee1d10e` |
+| Field | 2.749 build | 1.0.1 build |
+| --- | --- | --- |
+| File | `codex-749.apk` | `codex-1.0.1.apk` |
+| Bytes | `224661219` | `229445347` |
+| SHA-256 | `1b094fef309b94d553f158951c11acf13f37e4edce71c73c545238407593ba2e` | `1c87148a7c0f503b313614f2c4994ed37bc342d3bbca0b442c44bea3bdf822b3` |
+| Core native SHA-256 | `33985984878229c325fc5f0b359b6647e885b5136ad702970e79212a0ee1d10e` | `da7db0bc53fe8d435feb9b151e6266c2b17a6e59d190ea0634a81f0ca791c7a3` |
+| ABI | `arm64-v8a` (+ x86_64 variant present) | `arm64-v8a` (+ x86_64 variant present) |
+| Android SDK | minimum 26; target 36 | pending full triage |
+
+The 1.0.1 core adds zstd support (`libzstd-jni-1.5.7-6.so`, plaintext
+`zstdcompress`/`zstddecompress`/`run_on_actor` strings); most API names remain
+ChaCha-encrypted at rest. See the [1.0.1 triage](evidence/codex-1.0.1-triage.txt).
 
 See [input.json](evidence/input.json) for full provenance. The original APK,
 DEX files, native binaries, tool binaries, and caches are excluded.
