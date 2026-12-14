@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-wave-dump.py - Codex/Wave (codex-749) live runtime dump for rooted Android.
+wave-dump.py - Codex/Wave (749 / 1.0.1) live runtime dump for rooted Android.
 
 Runs ON the Android device (Termux + su). Scans the com.roblox.client process
 memory while the app boots, extracts decrypted Luau plaintext (the executor
@@ -47,7 +47,9 @@ SCORERS = [b"getgenv", b"game:", b"game.", b"workspace", b"Workspace", b"Wave",
            b"hookmetamethod", b"queue_on_teleport", b"identifyexecutor",
            b"setclipboard", b"loadstring", b"Instance.new", b"roblox",
            b"Roblox", b"cloneref", b"firesignal", b"request(",
-           b"Drawing.new", b"codex", b"Codex", b"gethui", b"writefile"]
+           b"Drawing.new", b"codex", b"Codex", b"gethui", b"writefile",
+           b"zstdcompress", b"zstddecompress", b"run_on_actor",
+           b"MouseActionReplicated", b"Luraph"]
 OBS_PATTERNS = [rb"[A-Za-z0-9_./:+-]*cdn\.robloxscripts\.gg[A-Za-z0-9_./:?=-]*",
                 rb"OceanAndroid[ -~]{0,180}",
                 rb"luaL_loadbufferx[ -~]{0,120}",
@@ -83,7 +85,7 @@ def ensure_app():
     if not run("pm path %s" % PKG):
         log("app not installed - downloading %s" % APK_URL)
         os.makedirs(OUT_BASE, exist_ok=True)
-        apk = os.path.join(OUT_BASE, "codex-749.apk")
+        apk = os.path.join(OUT_BASE, "codex-1.0.1.apk")
         rc = os.system("curl -L --progress-bar -o '%s' '%s'" % (apk, APK_URL))
         size = os.path.getsize(apk) if os.path.exists(apk) else 0
         if rc != 0 or size < 1000000:
