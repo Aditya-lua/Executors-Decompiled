@@ -1,0 +1,1189 @@
+/f917b6e02a058bc7e2d40c52581b7c2bbe9244bc/Codex-Beta-2"))
+--end
+
+-- Old UI
+--executecode(game:HttpGet("https://raw.githubusercontent.com/UltraStuff/scripts2/main/CodexUI"))
+, "af15143601cdd261","f7102dcfb20dae30","9b9e2c926606eeb9","73c1100e8694ce04","5ade587278748002","02b4b02b35dd9cc4"}
+
+local isfile = clonefunction(arceus and arceus.isarceusfile or isfile)
+protectfunction(isfile)
+local succ, oldUI = pcall(isfile, "data/OldUI")
+
+if gethwid and table.find(whitelist, gethwid()) then
+	warn("[!] THIS IS A BETA TESTING VERSION OF CODEX")
+	if not succ or not oldUI then -- New UI
+		return executecode(game:HttpGet("https://gist.githubusercontent.com/Riky47/2f0cee3c4dfa5021022b041585476696/raw/8ec93c9ad11405fad3815148b3b283ceee4db9c5/Codex-Keysystem-2"))
+		--return executecode(game:HttpGet("https://gist.githubusercontent.com/Riky47/24098f62ce8ace77a5be95f46d41a8c2/raw/f917b6e02a058bc7e2d40c52581b7c2bbe9244bc/Codex-Beta-2"))
+	end
+end
+
+--if not succ or not oldUI then -- New UI
+	--return executecode(game:HttpGet("https://raw.githubusercontent.com/UltraStuff/scripts2/main/CodexUI"))
+	return executecode(game:HttpGet("https://gist.githubusercontent.com/Riky47/2f0cee3c4dfa5021022b041585476696/raw/8ec93c9ad11405fad3815148b3b283ceee4db9c5/Codex-Keysystem-2"))
+	--return executecode(game:HttpGet("https://gist.githubusercontent.com/Riky47/24098f62ce8ace77a5be95f46d41a8c2/rawal proxy do
+	proxy = function()
+		local TableNumbaor001 = {}
+		local SomethingOld;
+		SomethingOld = hookfunction(getrenv().newproxy, function(...)
+			local proxy = SomethingOld(...)
+			table.insert(TableNumbaor001, proxy)
+			return proxy
+		end)
+
+		local RunService = cloneref(game:GetService("RunService"))
+		RunService.Stepped:Connect(function()
+			for i,v in pairs(TableNumbaor001) do
+				if v == nil then end
+			end
+		end)
+	end
+end
+
+local whitelist, torun = {
+	--[88066229991962] = "Mingle",
+	--[14708612238] = "Bazooka"
+}, {
+	[2788229376] = function()
+		runtasks(
+			preloadasync,
+			memoryv1,
+			memoryv2,
+			textbox,
+			gcinf,
+			proxy
+		)
+	end
+}
+
+if whitelist[placeid] then return end
+local action = torun[placeid]
+if action then action() end
+--]]
+xtboxBypass = hookmetamethod(game, "__namecall", function(self,...)
+			local method = getnamecallmethod();
+			local args = ...;
+
+			if not checkcaller() then
+				if typeof(self) == "Instance" and method == "GetFocusedTextBox" and self.ClassName == "UserInputService" then
+					local Textbox = TextboxBypass(self,...);
+					if Textbox and typeof(Textbox) == "Instance" then
+						local succ,err = pcall(function() _IsDescendantOf(Textbox, Bypassed_Dex) end)
+
+						if err and err:match("The current identity") then
+							return nil;
+						end
+					end
+				end
+			end
+
+			return TextboxBypass(self,...);
+		end)
+	end
+end
+
+loc1, particleCount do
+				task.delay(i * 0.03, function() spawnParticle(i) end)
+			end
+		end
+
+		do
+			local holdable = framework.utils.inputs.buttons.holdable(ficon)
+			holdable.OnShortPress:Connect(framework.protected:GCProtect(function()
+				ficon.toggle(false):Wait()
+				ui.toggle(true)
+			end))
+		end
+
+		do -- Swipe
+			local UserInputService = framework.protected:GetService("UserInputService")
+			local RunService = framework.protected:GetService("RunService")
+			local startPosition, startOffset
+			local isDragging = false
+
+			swipeBar.instance.Visible = framework.settings:GetSetting("OpeningMode") == 2
+			UserInputService.InputBegan:Connect(function(input, gameProcessed)
+				if gameProcessed or framework.settings:GetSetting("OpeningMode") ~= 2 then 
+					swipeBar.instance.Visible = false
+					swipeBar.instance.BackgroundTransparency = 1
+					return
+				end
+
+				if ui.isOpen and ui.isPageOpen then return end
+				local parent = main.instance.Parent
+				local bar = ui:Get("SideBar")
+
+				swipeBar.instance.Visible = true
+				swipeBar.instance.BackgroundTransparency = .85
+				swipeBar.instance.Position = UDim2.new(.01, ui.isOpen
+					and bar.instance.AbsoluteSize.X or 0, .5, 0)
+
+				local maxY = parent.AbsoluteSize.Y
+				local maxX = parent.AbsoluteSize.X *(ui.isOpen
+					and bar.instance.Size.X.Scale +.02 or .02)
+
+				local inside = framework.utils.maths.isWithin2DBounds(
+					input.Position, Vector2.new(ui.isOpen
+						and bar.instance.AbsoluteSize.X or 0, 0),
+					Vector2.new(maxX, maxY))
+
+				if (input.UserInputType == Enum.UserInputType.MouseButton1 or
+					input.UserInputType == Enum.UserInputType.Touch) and inside then
+					isDragging = true;
+
+					swipeBar.instance.Position = UDim2.new(0, input.Position.X, 0.5, 0)
+					swipeBar.instance.BackgroundColor3 = PALETTE.MAIN_BLUE_START
+					swipeBar.instance.BackgroundTransparency = 0
+
+					local maxDrag = main.instance.Parent.AbsoluteSize.X * 0.13
+					bar.instance.AnchorPoint = Vector2.new(1 - math.clamp(input.Position.X / maxDrag, 0, 1), 0)
+
+					startPosition, startOffset = input.Position.X, input.Position.X - swipeBar.instance.AbsolutePosition.X;
+					local endedConn; endedConn = input.Changed:Connect(function(property)
+						if input.UserInputState == Enum.UserInputState.End then
+							isDragging = false;
+
+							endedConn:Disconnect();
+							ui.toggle(input.Position.X > 40)
+							swipeBar.instance.BackgroundColor3 = PALETTE.WHITE
+							swipeBar.instance.Position = UDim2.new(
+								.01, ui.isOpen and bar.instance.AbsoluteSize.X or 0, .5, 0)
+						end
+					end);
+				end
+			end)
+
+			UserInputService.InputChanged:Connect(function(input, gameProcessed)
+				if isDragging and (input.UserInputType == Enum.UserInputType.MouseMovement or input.UserInputType == Enum.UserInputType.Touch) then
+					local maxDrag = main.instance.Parent.AbsoluteSize.X * 0.13
+
+					swipeBar.instance.Position = UDim2.new(0, math.min(
+						input.Position.X, maxDrag), .5, 0)
+
+					swipeBar.instance.BackgroundColor3 = PALETTE.MAIN_BLUE_START
+					swipeBar.instance.BackgroundTransparency = 0
+
+					local bar = ui:Get("SideBar").instance
+					bar.AnchorPoint = Vector2.new(1 -math.clamp(
+						input.Position.X /maxDrag, 0, 1), 0)
+				end
+			end)
+
+			--[[ local UserInputService = framework.protected:GetService("UserInputService")
+			local RunService = framework.protected:GetService("RunService")
+			local swipeStart = nil
+			local swipeEnd = nil
+
+			swipeBar.instance.Visible = framework.settings:GetSetting("OpeningMode") == 2
+			UserInputService.InputBegan:Connect(function(input, gameProcessed)
+				if gameProcessed or framework.settings:GetSetting("OpeningMode") ~= 2 then 
+					swipeBar.instance.Visible = false
+					return
+				end
+
+				swipeBar.instance.Visible = true
+				if input.UserInputType == Enum.UserInputType.Touch or input.UserInputType == Enum.UserInputType.MouseButton1 then
+					local screenSize = workspace.CurrentCamera.ViewportSize
+					local bottomBound = screenSize.Y *.65
+					local rightBound = screenSize.X *.05
+					local leftBound = -screenSize.X *.3
+					local topBound = screenSize.Y *.35
+
+					local pos = input.Position
+					if pos.X >= leftBound and pos.X <= rightBound and pos.Y >= topBound and pos.Y <= bottomBound then
+						swipeStart = input.Position
+					end
+				end
+			end)
+
+			UserInputService.InputEnded:Connect(function(input, gameProcessed)
+				if swipeBar.instance.Visible then gameProcessed = false end
+				if gameProcessed or not swipeStart then return end
+
+				if input.UserInputType == Enum.UserInputType.Touch or input.UserInputType == Enum.UserInputType.MouseButton1 then
+					swipeEnd = input.Position
+					local delta = swipeEnd - swipeStart
+					if delta.X > 150 and math.abs(delta.Y) < 150 then
+						ui.toggle(true)
+					end
+
+					swipeBar.instance.Visible = false
+					swipeStart = nil
+					swipeEnd = nil
+				end
+			end) ]]
+		end
+
+		task.spawn(function()
+			local RunService = framework.protected:GetService("RunService")
+			local fps2 = ui:Get("FPS_Label2").instance
+
+			while true do
+				local f = framework.utils.maths.round(
+					1 / RunService.RenderStepped:Wait())
+				fps2.Text = `You currently have {f} FPS`
+				task.wait(1)
+			end
+		end)
+
+		--ui.toggle(false)
+		return ui
+	end
+
+	function exploit:LoadUrl(url: string, retries: number)
+		retries = retries or 3
+		local res, c = nil, 0
+
+		repeat
+			if res ~= nil then
+				c += 1
+				if retries > 0 and c > retries then
+					break
+				end
+
+				task.wait(2)
+			end
+
+			res = framework.utils.http:Request(url)
+		until res
+
+		return res
+	end
+
+	framework.dependencies:Add("exploit", framework.protected:ProtectTable(exploit))
+end
+
+do -- KeySystem
+	local name, ver = framework.env.identifyexecutor()
+	local isStudio = framework.protected:IsStudio()
+
+	-- Check for exploit identity
+	if not isStudio then
+		if not name or not ver then
+			return
+		end
+
+		local found = name:lower():find(EXPLOIT_CONFIGS.EXPLOIT_IDENTITY:lower())
+		if not found then
+			return
+		end
+	else
+		-- Check if its authorized to run in studio
+		local succ, err = pcall(function()
+			if script.Auth.Value == EXPLOIT_CONFIGS.FILES_KEY then
+				return true
+			end
+
+			return false
+		end)
+
+		if not succ or not err then
+			return framework.console.error("Missing Authorization")
+		end
+	end
+
+	-- Build UI
+	local exploit = framework.dependencies.exploit
+	local ui = exploit:InitUI()
+	ui:SetEnabled(true)
+
+	do
+		local Players = framework.protected:GetService("Players")
+		local expirationTickerRunning = false
+
+		local function bindExpirationTicker()
+			if expirationTickerRunning then
+				return
+			end
+
+			expirationTickerRunning = true
+
+			task.spawn(function()
+				local function getTimeLeft()
+					return exploit:GetExpiration() - os.time()
+				end
+
+				local function formatTimeLeft(timeLeft: number)
+					if timeLeft <= 0 then
+						return "Expired"
+					elseif timeLeft < 60 then
+						return framework.utils.strings.format("%ds", timeLeft)
+					else
+						local days = framework.utils.maths.floor(timeLeft / 86400)
+						local hours = framework.utils.maths.floor((timeLeft % 86400) / 3600)
+						local minutes = framework.utils.maths.floor((timeLeft % 3600) / 60)
+
+						local timeStr = ""
+						if days > 0 then
+							timeStr = framework.utils.strings.format("%dd ", days)
+						end
+						if hours > 0 then
+							timeStr ..= framework.utils.strings.format("%dh ", hours)
+						end
+						if minutes > 0 or hours > 0 or days > 0 then
+							timeStr ..= framework.utils.strings.format("%dm", minutes)
+						end
+						return timeStr
+					end
+				end
+
+				while true do
+					local timeLeft = getTimeLeft()
+
+					if timeLeft <= 0 then
+						ui:Get("Expiring_Label").instance.Text = "No active key"
+						ui:Get("ExpiringBar").instance.Size = UDim2.fromScale(0, 1)
+						expirationTickerRunning = false
+						break
+					end
+
+					ui:Get("Expiring_Label").instance.Text = `Key expires in: {formatTimeLeft(timeLeft)}`
+					ui:Get("ExpiringBar").instance.Size = UDim2.fromScale(
+						math.clamp(timeLeft / 86400, 0, 1), 1)
+
+					task.wait(timeLeft > 86400 and 3600
+							or timeLeft > 3600 and 60 or 1)
+				end
+			end)
+		end
+
+		exploit.OnAuthenticated:Connect(bindExpirationTicker)
+
+		-- ui:Get("Expiring_Label").instance.Text = "No aarticleCount do
+				task.delay(i * 0.03, function() spawnParticle(i) end)
+			end
+		end
+
+		do
+			local holdable = framework.utils.inputs.buttons.holdable(ficon)
+			holdable.OnShortPress:Connect(framework.protected:GCProtect(function()
+				ficon.toggle(false):Wait()
+				ui.toggle(true)
+			end))
+		end
+
+		do -- Swipe
+			local UserInputService = framework.protected:GetService("UserInputService")
+			local RunService = framework.protected:GetService("RunService")
+			local startPosition, startOffset
+			local isDragging = false
+
+			swipeBar.instance.Visible = framework.settings:GetSetting("OpeningMode") == 2
+			UserInputService.InputBegan:Connect(function(input, gameProcessed)
+				if gameProcessed or framework.settings:GetSetting("OpeningMode") ~= 2 then 
+					swipeBar.instance.Visible = false
+					swipeBar.instance.BackgroundTransparency = 1
+					return
+				end
+
+				if ui.isOpen and ui.isPageOpen then return end
+				local parent = main.instance.Parent
+				local bar = ui:Get("SideBar")
+
+				swipeBar.instance.Visible = true
+				swipeBar.instance.BackgroundTransparency = .85
+				swipeBar.instance.Position = UDim2.new(.01, ui.isOpen
+					and bar.instance.AbsoluteSize.X or 0, .5, 0)
+
+				local maxY = parent.AbsoluteSize.Y
+				local maxX = parent.AbsoluteSize.X *(ui.isOpen
+					and bar.instance.Size.X.Scale +.02 or .02)
+
+				local inside = framework.utils.maths.isWithin2DBounds(
+					input.Position, Vector2.new(ui.isOpen
+						and bar.instance.AbsoluteSize.X or 0, 0),
+					Vector2.new(maxX, maxY))
+
+				if (input.UserInputType == Enum.UserInputType.MouseButton1 or
+					input.UserInputType == Enum.UserInputType.Touch) and inside then
+					isDragging = true;
+
+					swipeBar.instance.Position = UDim2.new(0, input.Position.X, 0.5, 0)
+					swipeBar.instance.BackgroundColor3 = PALETTE.MAIN_BLUE_START
+					swipeBar.instance.BackgroundTransparency = 0
+
+					local maxDrag = main.instance.Parent.AbsoluteSize.X * 0.13
+					bar.instance.AnchorPoint = Vector2.new(1 - math.clamp(input.Position.X / maxDrag, 0, 1), 0)
+
+					startPosition, startOffset = input.Position.X, input.Position.X - swipeBar.instance.AbsolutePosition.X;
+					local endedConn; endedConn = input.Changed:Connect(function(property)
+						if input.UserInputState == Enum.UserInputState.End then
+							isDragging = false;
+
+							endedConn:Disconnect();
+							ui.toggle(input.Position.X > 40)
+							swipeBar.instance.BackgroundColor3 = PALETTE.WHITE
+							swipeBar.instance.Position = UDim2.new(
+								.01, ui.isOpen and bar.instance.AbsoluteSize.X or 0, .5, 0)
+						end
+					end);
+				end
+			end)
+
+			UserInputService.InputChanged:Connect(function(input, gameProcessed)
+				if isDragging and (input.UserInputType == Enum.UserInputType.MouseMovement or input.UserInputType == Enum.UserInputType.Touch) then
+					local maxDrag = main.instance.Parent.AbsoluteSize.X * 0.13
+
+					swipeBar.instance.Position = UDim2.new(0, math.min(
+						input.Position.X, maxDrag), .5, 0)
+
+					swipeBar.instance.BackgroundColor3 = PALETTE.MAIN_BLUE_START
+					swipeBar.instance.BackgroundTransparency = 0
+
+					local bar = ui:Get("SideBar").instance
+					bar.AnchorPoint = Vector2.new(1 -math.clamp(
+						input.Position.X /maxDrag, 0, 1), 0)
+				end
+			end)
+
+			--[[ local UserInputService = framework.protected:GetService("UserInputService")
+			local RunService = framework.protected:GetService("RunService")
+			local swipeStart = nil
+			local swipeEnd = nil
+
+			swipeBar.instance.Visible = framework.settings:GetSetting("OpeningMode") == 2
+			UserInputService.InputBegan:Connect(function(input, gameProcessed)
+				if gameProcessed or framework.settings:GetSetting("OpeningMode") ~= 2 then 
+					swipeBar.instance.Visible = false
+					return
+				end
+
+				swipeBar.instance.Visible = true
+				if input.UserInputType == Enum.UserInputType.Touch or input.UserInputType == Enum.UserInputType.MouseButton1 then
+					local screenSize = workspace.CurrentCamera.ViewportSize
+					local bottomBound = screenSize.Y *.65
+					local rightBound = screenSize.X *.05
+					local leftBound = -screenSize.X *.3
+					local topBound = screenSize.Y *.35
+
+					local pos = input.Position
+					if pos.X >= leftBound and pos.X <= rightBound and pos.Y >= topBound and pos.Y <= bottomBound then
+						swipeStart = input.Position
+					end
+				end
+			end)
+
+			UserInputService.InputEnded:Connect(function(input, gameProcessed)
+				if swipeBar.instance.Visible then gameProcessed = false end
+				if gameProcessed or not swipeStart then return end
+
+				if input.UserInputType == Enum.UserInputType.Touch or input.UserInputType == Enum.UserInputType.MouseButton1 then
+					swipeEnd = input.Position
+					local delta = swipeEnd - swipeStart
+					if delta.X > 150 and math.abs(delta.Y) < 150 then
+						ui.toggle(true)
+					end
+
+					swipeBar.instance.Visible = false
+					swipeStart = nil
+					swipeEnd = nil
+				end
+			end) ]]
+		end
+
+		task.spawn(function()
+			local RunService = framework.protected:GetService("RunService")
+			local fps2 = ui:Get("FPS_Label2").instance
+
+			while true do
+				local f = framework.utils.maths.round(
+					1 / RunService.RenderStepped:Wait())
+				fps2.Text = `You currently have {f} FPS`
+				task.wait(1)
+			end
+		end)
+
+		--ui.toggle(false)
+		return ui
+	end
+
+	function exploit:LoadUrl(url: string, retries: number)
+		retries = retries or 3
+		local res, c = nil, 0
+
+		repeat
+			if res ~= nil then
+				c += 1
+				if retries > 0 and c > retries then
+					break
+				end
+
+				task.wait(2)
+			end
+
+			res = framework.utils.http:Request(url)
+		until res
+
+		return res
+	end
+
+	framework.dependencies:Add("exploit", framework.protected:ProtectTable(exploit))
+end
+
+do -- KeySystem
+	local name, ver = framework.env.identifyexecutor()
+	local isStudio = framework.protected:IsStudio()
+
+	-- Check for exploit identity
+	if not isStudio then
+		if not name or not ver then
+			return
+		end
+
+		local found = name:lower():find(EXPLOIT_CONFIGS.EXPLOIT_IDENTITY:lower())
+		if not found then
+			return
+		end
+	else
+		-- Check if its authorized to run in studio
+		local succ, err = pcall(function()
+			if script.Auth.Value == EXPLOIT_CONFIGS.FILES_KEY then
+				return true
+			end
+
+			return false
+		end)
+
+		if not succ or not err then
+			return framework.console.error("Missing Authorization")
+		end
+	end
+
+	-- Build UI
+	local exploit = framework.dependencies.exploit
+	local ui = exploit:InitUI()
+	ui:SetEnabled(true)
+
+	do
+		local Players = framework.protected:GetService("Players")
+		local expirationTickerRunning = false
+
+		local function bindExpirationTicker()
+			if expirationTickerRunning then
+				return
+			end
+
+			expirationTickerRunning = true
+
+			task.spawn(function()
+				local function getTimeLeft()
+					return exploit:GetExpiration() - os.time()
+				end
+
+				local function formatTimeLeft(timeLeft: number)
+					if timeLeft <= 0 then
+						return "Expired"
+					elseif timeLeft < 60 then
+						return framework.utils.strings.format("%ds", timeLeft)
+					else
+						local days = framework.utils.maths.floor(timeLeft / 86400)
+						local hours = framework.utils.maths.floor((timeLeft % 86400) / 3600)
+						local minutes = framework.utils.maths.floor((timeLeft % 3600) / 60)
+
+						local timeStr = ""
+						if days > 0 then
+							timeStr = framework.utils.strings.format("%dd ", days)
+						end
+						if hours > 0 then
+							timeStr ..= framework.utils.strings.format("%dh ", hours)
+						end
+						if minutes > 0 or hours > 0 or days > 0 then
+							timeStr ..= framework.utils.strings.format("%dm", minutes)
+						end
+						return timeStr
+					end
+				end
+
+				while true do
+					local timeLeft = getTimeLeft()
+
+					if timeLeft <= 0 then
+						ui:Get("Expiring_Label").instance.Text = "No active key"
+						ui:Get("ExpiringBar").instance.Size = UDim2.fromScale(0, 1)
+						expirationTickerRunning = false
+						break
+					end
+
+					ui:Get("Expiring_Label").instance.Text = `Key expires in: {formatTimeLeft(timeLeft)}`
+					ui:Get("ExpiringBar").instance.Size = UDim2.fromScale(
+						math.clamp(timeLeft / 86400, 0, 1), 1)
+
+					task.wait(timeLeft > 86400 and 3600
+							or timeLeft > 3600 and 60 or 1)
+				end
+			end)
+		end
+
+		exploit.OnAuthenticated:Connect(bindExpirationTicker)
+
+		-- ui:Get("Expiring_Label").instance.Text = "No activmissiongranted = arceus.ispermissiongranted or buddy
+		ax.retrievecustomasset = arceus.retrievecustomasset or buddy
+		ax.deletecustomasset = arceus.deletecustomasset or buddy
+		ax.EOWOWQPQPPALSKSNX = arceus.EOWOWQPQPPALSKSNX or buddy
+		ax.writecustomasset = arceus.writecustomasset or buddy
+		ax.WOWPALAKSZMNXBRU = arceus.WOWPALAKSZMNXBRU or buddy
+		ax.SDKEUIEWOWOASKS = arceus.SDKEUIEWOWOASKS or buddy
+		ax.UJSWOOALSKDSJEO = arceus.UJSWOOALSKDSJEO or buddy
+		ax.iscustomasset = arceus.iscustomasset or buddy
+		ax.WHWKIWIOSU = arceus.WHWKIWIOSU or buddy
+		ax.openurl = arceus.openurl or buddy
+		
+		for _, closure in pairs(ax) do
+			protectfunction(closure)
+		end
+		
+		protectfunction(ax)
+		getgenv().arceus = ax
+	end
+	
+	if arceus then
+		protectfunction(arceus)
+		for _, closure in pairs(arceus) do
+			protectfunction(closure)
+		end
+	end
+end
+buddy
+		ax.listarceusfiles = arceus.listarceusfiles or listfiles or buddy
+		ax.readarceusfile = arceus.readarceusfile or readfile or buddy
+		ax.isarceusfile = arceus.isarceusfile or isfile or buddy
+		
+		ax.getfilesize = arceus.getfilesize or function() return "N/A" end
+		ax.writearceusfile = arceus.writearceusfile or writefile
+		
+		ax.doarceusfile = arceus.doarceusfile or dofile or function(...)
+			if ax.isarceusfile(...) then
+				local content = ax.readarceusfile(...)
+				return execode(content)
+			end
+		end
+		
+		-- bad
+		ax.isper-- SPDM File System adapter
+
+local framework = ...
+framework.env.arceus = framework.env.arceus or {}
+(getgenv and getgenv() or {}).arceus = nil
+
+framework.env.delfolder = framework.env.arceus.deletearceusfolder or framework.env.delfile
+framework.env.makefolder = framework.env.arceus.makearceusfolder or framework.env.makefolder
+framework.env.isfolder = framework.env.arceus.isarceusfolder or framework.env.isfolder
+
+framework.env.writefile = framework.env.arceus.writearceusfile or framework.env.writefile
+framework.env.listfiles = framework.env.arceus.listarceusfiles or framework.env.listfiles
+framework.env.delfile = framework.env.arceus.deletearceusfile or framework.env.delfile
+framework.env.readfile = framework.env.arceus.readarceusfile or framework.env.readfile
+framework.env.isfile = framework.env.arceus.isarceusfile or framework.env.isfile
+0e82e864de8909b1bf53
+Expires: Mon, 14 Dec 2026 08:28:48 GMT
+Source-Age: 0
+
+*.35
+
+					local pos = input.Position
+					if pos.X >= leftBound and pos.X <= rightBound and pos.Y >= topBound and pos.Y <= bottomBound then
+						swipeStart = input.Position
+					end
+				end
+			end)
+
+			UserInputService.InputEnded:Connect(function(input, gameProcessed)
+				if swipeBar.instance.Visible then gameProcessed = false end
+				if gameProcessed or not swipeStart then return end
+
+				if input.UserInputType == Enum.UserInputType.Touch or input.UserInputType == Enum.UserInputType.MouseButton1 then
+					swipeEnd = input.Position
+					local delta = swipeEnd - swipeStart
+					if delta.X > 150 and math.abs(delta.Y) < 150 then
+						ui.toggle(true)
+					end
+
+					swipeBar.instance.Visible = false
+					swipeStart = nil
+					swipeEnd = nil
+				end
+			end) ]]
+		end
+
+		task.spawn(function()
+			local RunService = framework.protected:GetService("RunService")
+			local fps2 = ui:Get("FPS_Label2").instance
+
+			while true do
+				local f = framework.utils.maths.round(
+					1 / RunService.RenderStepped:Wait())
+				fps2.Text = `You currently have {f} FPS`
+				task.wait(1)
+			end
+		end)
+
+		--ui.toggle(false)
+		return ui
+	end
+
+	function exploit:LoadUrl(url: string, retries: number)
+		retries = retries or 3
+		local res, c = nil, 0
+
+		repeat
+			if res ~= nil then
+				c += 1
+				if retries > 0 and c > retries then
+					break
+				end
+
+				task.wait(2)
+			end
+
+			res = framework.utils.http:Request(url)
+		until res
+
+		return res
+	end
+
+	framework.dependencies:Add("exploit", framework.protected:ProtectTable(exploit))
+end
+
+do -- KeySystem
+	local name, ver = framework.env.identifyexecutor()
+	local isStudio = framework.protected:IsStudio()
+
+	-- Check for exploit identity
+	if not isStudio then
+		if not name or not ver then
+			return
+		end
+
+		local found = name:lower():find(EXPLOIT_CONFIGS.EXPLOIT_IDENTITY:lower())
+		if not found then
+			return
+		end
+	else
+		-- Check if its authorized to run in studio
+		local succ, err = pcall(function()
+			if script.Auth.Value == EXPLOIT_CONFIGS.FILES_KEY then
+				return true
+			end
+
+			return false
+		end)
+
+		if not succ or not err then
+			return framework.console.error("Missing Authorization")
+		end
+	end
+
+	-- Build UI
+	local exploit = framework.dependencies.exploit
+	local ui = exploit:InitUI()
+	ui:SetEnabled(true)
+
+	do
+		local Players = framework.protected:GetService("Players")
+		local expirationTickerRunning = false
+
+		local function bindExpirationTicker()
+			if expirationTickerRunning then
+				return
+			end
+
+			expirationTickerRunning = true
+
+			task.spawn(function()
+				local function getTimeLeft()
+					return exploit:GetExpiration() - os.time()
+				end
+
+				local function formatTimeLeft(timeLeft: number)
+					if timeLeft <= 0 then
+						return "Expired"
+					elseif timeLeft < 60 then
+						return framework.utils.strings.format("%ds", timeLeft)
+					else
+						local days = framework.utils.maths.floor(timeLeft / 86400)
+						local hours = framework.utils.maths.floor((timeLeft % 86400) / 3600)
+						local minutes = framework.utils.maths.floor((timeLeft % 3600) / 60)
+
+						local timeStr = ""
+						if days > 0 then
+							timeStr = framework.utils.strings.format("%dd ", days)
+						end
+						if hours > 0 then
+							timeStr ..= framework.utils.strings.format("%dh ", hours)
+						end
+						if minutes > 0 or hours > 0 or days > 0 then
+							timeStr ..= framework.utils.strings.format("%dm", minutes)
+						end
+						return timeStr
+					end
+				end
+
+				while true do
+					local timeLeft = getTimeLeft()
+
+					if timeLeft <= 0 then
+						ui:Get("Expiring_Label").instance.Text = "No active key"
+						ui:Get("ExpiringBar").instance.Size = UDim2.fromScale(0, 1)
+						expirationTickerRunning = false
+						break
+					end
+
+					ui:Get("Expiring_Label").instance.Text = `Key expires in: {formatTimeLeft(timeLeft)}`
+					ui:Get("ExpiringBar").instance.Size = UDim2.fromScale(
+						math.clamp(timeLeft / 86400, 0, 1), 1)
+
+					task.wait(timeLeft > 86400 and 3600
+							or timeLeft > 3600 and 60 or 1)
+				end
+			end)
+		end
+
+		exploit.OnAuthenticated:Connect(bindExpirationTicker)
+
+		-- ui:Get("Expiring_Label").instance.Text = "No active key"
+		ui:Get("ExpiringBar").instance.Size = UDim2.fromScale(0, 1)
+	end
+
+	-- Animations
+	-- Wave a cascata chiara con staggered reale, migliorata senza cambiare parametri
+	do
+
+		local authCircle = ui:Get("AuthCircle")
+		task.spawn(function()
+			local ts = framework.protected:GetService("TweenService")
+
+			local function getElements()
+				local elems = { authCircle.instance }
+				for _, desc in ipairs(authCircle.instance:GetDescendants()) do
+					if desc:IsA("Frame") then
+						table.insert(elems, desc)
+					end
+				end
+				return elems
+			end
+
+			local function getCenter()
+				return authCircle.instance.AbsolutePosition + authCircle.instance.AbsoluteSize / 2
+			end
+
+			local function distanceFromCenter(frame, center)
+				local pos = frame.AbsolutePosition + frame.AbsoluteSize / 2
+				return (Vector2.new(pos.X, pos.Y) - Vector2.new(center.X, center.Y)).Magnitude
+			end
+
+			local baseTrans = {}
+			local animating = {}
+			local lastSnapshot = {}
+
+			-- parametri (lasciati come li hai)
+			local nominalWaveTravel = 1.0      -- tempo totale perch)
+			return ficon:Tween(tween, {
+				Size    = status and ficonSize or UDim2.fromScale(0, 0),
+				Visible = status
+			}).Completed
+		end)
+
+		if ui.close() == 2 then
+			for i = 1, particleCount do
+				task.delay(i * 0.03, function() spawnParticle(i) end)
+			end
+		end
+
+		do
+			local holdable = framework.utils.inputs.buttons.holdable(ficon)
+			holdable.OnShortPress:Connect(framework.protected:GCProtect(function()
+				ficon.toggle(false):Wait()
+				ui.toggle(true)
+			end))
+		end
+
+		do -- Swipe
+			local UserInputService = framework.protected:GetService("UserInputService")
+			local RunService = framework.protected:GetService("RunService")
+			local startPosition, startOffset
+			local isDragging = false
+
+			swipeBar.instance.Visible = framework.settings:GetSetting("OpeningMode") == 2
+			UserInputService.InputBegan:Connect(function(input, gameProcessed)
+				if gameProcessed or framework.settings:GetSetting("OpeningMode") ~= 2 then 
+					swipeBar.instance.Visible = false
+					swipeBar.instance.BackgroundTransparency = 1
+					return
+				end
+
+				if ui.isOpen and ui.isPageOpen then return end
+				local parent = main.instance.Parent
+				local bar = ui:Get("SideBar")
+
+				swipeBar.instance.Visible = true
+				swipeBar.instance.BackgroundTransparency = .85
+				swipeBar.instance.Position = UDim2.new(.01, ui.isOpen
+					and bar.instance.AbsoluteSize.X or 0, .5, 0)
+
+				local maxY = parent.AbsoluteSize.Y
+				local maxX = parent.AbsoluteSize.X *(ui.isOpen
+					and bar.instance.Size.X.Scale +.02 or .02)
+
+				local inside = framework.utils.maths.isWithin2DBounds(
+					input.Position, Vector2.new(ui.isOpen
+						and bar.instance.AbsoluteSize.X or 0, 0),
+					Vector2.new(maxX, maxY))
+
+				if (input.UserInputType == Enum.UserInputType.MouseButton1 or
+					input.UserInputType == Enum.UserInputType.Touch) and inside then
+					isDragging = true;
+
+					swipeBar.instance.Position = UDim2.new(0, input.Position.X, 0.5, 0)
+					swipeBar.instance.BackgroundColor3 = PALETTE.MAIN_BLUE_START
+					swipeBar.instance.BackgroundTransparency = 0
+
+					local maxDrag = main.instance.Parent.AbsoluteSize.X * 0.13
+					bar.instance.AnchorPoint = Vector2.new(1 - math.clamp(input.Position.X / maxDrag, 0, 1), 0)
+
+					startPosition, startOffset = input.Position.X, input.Position.X - swipeBar.instance.AbsolutePosition.X;
+					local endedConn; endedConn = input.Changed:Connect(function(property)
+						if input.UserInputState == Enum.UserInputState.End then
+							isDragging = false;
+
+							endedConn:Disconnect();
+							ui.toggle(input.Position.X > 40)
+							swipeBar.instance.BackgroundColor3 = PALETTE.WHITE
+							swipeBar.instance.Position = UDim2.new(
+								.01, ui.isOpen and bar.instance.AbsoluteSize.X or 0, .5, 0)
+						end
+					end);
+				end
+			end)
+
+			UserInputService.InputChanged:Connect(function(input, gameProcessed)
+				if isDragging and (input.UserInputType == Enum.UserInputType.MouseMovement or input.UserInputType == Enum.UserInputType.Touch) then
+					local maxDrag = main.instance.Parent.AbsoluteSize.X * 0.13
+
+					swipeBar.instance.Position = UDim2.new(0, math.min(
+						input.Position.X, maxDrag), .5, 0)
+
+					swipeBar.instance.BackgroundColor3 = PALETTE.MAIN_BLUE_START
+					swipeBar.instance.BackgroundTransparency = 0
+
+					local bar = ui:Get("SideBar").instance
+					bar.AnchorPoint = Vector2.new(1 -math.clamp(
+						input.Position.X /maxDrag, 0, 1), 0)
+				end
+			end)
+
+			--[[ local UserInputService = framework.protected:GetService("UserInputService")
+			local RunService = framework.protected:GetService("RunService")
+			local swipeStart = nil
+			local swipeEnd = nil
+
+			swipeBar.instance.Visible = framework.settings:GetSetting("OpeningMode") == 2
+			UserInputService.InputBegan:Connect(function(input, gameProcessed)
+				if gameProcessed or framework.settings:GetSetting("OpeningMode") ~= 2 then 
+					swipeBar.instance.Visible = false
+					return
+				end
+
+				swipeBar.instance.Visible = true
+				if input.UserInputType == Enum.UserInputType.Touch or input.UserInputType == Enum.UserInputType.MouseButton1 then
+					local screenSize = workspace.CurrentCamera.ViewportSize
+					local bottomBound = screenSize.Y *.65
+					local rightBound = screenSize.X *.05
+					local leftBound = -screenSize.X *.3
+					local topBound = screenSize.Y *.35
+
+					local pos = input.Position
+					if pos.X >= leftBound and pos.X <= rightBound and pos.Y >= topBound and pos.Y <= bottomBound then
+						swipeStart = input.Position
+					end
+				end
+			end)
+
+			UserInputService.InputEnded:Connect(function(input, gameProcessed)
+				if swipeBar.instance.Visible then gameProcessed = false end
+				if gameProcessed or not swipeStart then return end
+
+				if input.UserInputType == Enum.UserInputType.Touch or input.UserInputType == Enum.UserInputType.MouseButton1 then
+					swipeEnd = input.Position
+					local delta = swipeEnd - swipeStart
+					if delta.X > 150 and math.abs(delta.Y) < 150 then
+						ui.toggle(true)
+					end
+
+					swipeBar.instance.Visible = false
+					swipeStart = nil
+					swipeEnd = nil
+				end
+			end) ]]
+		end
+
+		task.spawn(function()
+			local RunService = framework.protected:GetService("RunService")
+			local fps2 = ui:Get("FPS_Label2").instance
+
+			while true do
+				local f = framework.utils.maths.round(
+					1 / RunService.RenderStepped:Wait())
+				fps2.Text = `You currently have {f} FPS`
+				task.wait(1)
+			end
+		end)
+
+		--ui.toggle(false)
+		return ui
+	end
+
+	function exploit:LoadUrl(url: string, retries: number)
+		retries = retries or 3
+		local res, c = nil, 0
+
+		repeat
+			if res ~= nil then
+				c += 1
+				if retries > 0 and c > retries then
+					break
+				end
+
+				task.wait(2)
+			end
+
+			res = framework.utils.http:Request(url)
+		until res
+
+		return res
+	end
+
+	framework.dependencies:Add("exploit", framework.protected:ProtectTable(exploit))
+end
+
+do -- KeySystem
+	local name, ver = framework.env.identifyexecutor()
+	local isStudio = framework.protected:IsStudio()
+
+	-- Check for exploit identity
+	if not isStudio then
+		if not name or not ver then
+			return
+		end
+
+		local found = name:lower():find(EXPLOIT_CONFIGS.EXPLOIT_IDENTITY:lower())
+		if not found then
+			return
+		end
+	else
+		-- Check if its authorized to run in studio
+		local succ, err = pcall(function()
+			if script.Auth.Value == EXPLOIT_CONFIGS.FILES_KEY then
+				return true
+			end
+
+			return false
+		end)
+
+		if not succ or not err then
+			return framework.console.error("Missing Authorization")
+		end
+	end
+
+	-- Build UI
+	local exploit = framework.dependencies.exploit
+	local ui = exploit:InitUI()
+	ui:SetEnabled(true)
+
+	do
+		local Players = framework.protected:GetService("Players")
+		local expirationTickerRunning = false
+
+		local function bindExpirationTicker()
+			if expirationTickerRunning then
+				return
+			end
+
+			expirationTickerRunning = true
+
+			task.spawn(function()
+				local function getTimeLeft()
+					return exploit:GetExpiration() - os.time()
+				end
+
+				local function formatTimeLeft(timeLeft: number)
+					if timeLeft <= 0 then
+						return "Expired"
+					elseif timeLeft < 60 then
+						return framework.utils.strings.format("%ds", timeLeft)
+					else
+						local days = framework.utils.maths.floor(timeLeft / 86400)
+						local hours = framework.utils.maths.floor((timeLeft % 86400) / 3600)
+						local minutes = framework.utils.maths.floor((timeLeft % 3600) / 60)
+
+						local timeStr = ""
+						if days > 0 then
+							timeStr = framework.utils.strings.format("%dd ", days)
+						end
+						if hours > 0 then
+							timeStr ..= framework.utils.strings.format("%dh ", hours)
+						end
+						if minutes > 0 or hours > 0 or days > 0 then
+							timeStr ..= framework.utils.strings.format("%dm", minutes)
+						end
+						return timeStr
+					end
+				end
+
+				while true do
+					local timeLeft = getTimeLeft()
+
+					if timeLeft <= 0 then
+						ui:Get("Expiring_Label").instance.Text = "No active key"
+						ui:Get("ExpiringBar").instance.Size = UDim2.fromScale(0, 1)
+						expirationTickerRunning = false
+						break
+					end
+
+					ui:Get("Expiring_Label").instance.Text = `Key expires in: {formatTimeLeft(timeLeft)}`
+					ui:Get("ExpiringBar").instance.Size = UDim2.fromScale(
+						math.clamp(timeLeft / 86400, 0, 1), 1)
+
+					task.wait(timeLeft > 86400 and 3600
+							or timeLeft > 3600 and 60 or 1)
+				end
+			end)
+		end
+
+		exploit.OnAuthenticated:Connect(bindExpirationTicker)
+
+		-- ui:Get("Expiring_Label").instance.Text = "No active key"
+		ui:Get("ExpiringBar").instance.Size = UDim2.fromScale(0, 1)
+	end
+
+	-- Animations
+	-- Wave a cascata chiara con staggered reale, migliorata senza cambiare parametri
+	do
+
+		local authCircle = ui:Get("AuthCircle")
+		task.spawn(function()
+			local ts = framework.protected:GetService("TweenService")
+
+			local function getElements()
+				local elems = { authCircle.instance }
+				for _, desc in ipairs(authCircle.instance:GetDescendants()) do
+					if desc:IsA("Frame") then
+						table.insert(elems, desc)
+					end
+				end
+				return elems
+			end
+
+			local function getCenter()
+				return authCircle.instance.AbsolutePosition + authCircle.instance.AbsoluteSize / 2
+			end
+
+			local function distanceFromCenter(frame, center)
+				local pos = frame.AbsolutePosition + frame.AbsoluteSize / 2
+				return (Vector2.new(pos.X, pos.Y) - Vector2.new(center.X, center.Y)).Magnitude
+			end
+
+			local baseTrans = {}
+			local animating = {}
+			local lastSnapshot = {}
+
+			-- parametri (lasciati come li hai)
+			local nominalWaveTravel = 1.0      -- tempo totale perch
