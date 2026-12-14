@@ -23,7 +23,11 @@ Options:  --seconds N   total scan window (default 900)
           --no-launch   do not start the app; scan an already-running one
 
 Output:   /sdcard/Download/wave-dump-<ts>/chunkNNN-<hash>.lua + observations.txt
-          + summary.txt, and a paste URL printed at the end (send it back).
+          + summary.txt + bundle.txt (always written locally), and a paste URL
+          printed at the end (send it back).
+
+Note: run `termux-wake-lock` and keep Termux in the foreground - Android
+freezes backgrounded Termux processes, which looks like a silent stall.
 """
 import hashlib
 import os
@@ -31,7 +35,6 @@ import re
 import subprocess
 import sys
 import time
-import urllib.request
 
 PKG = "com.roblox.client"
 ACTIVITY = PKG + "/com.roblox.client.ActivityMain"
@@ -63,10 +66,10 @@ saved = 0
 OUTDIR = None
 
 
-def run(cmd):
+def run(cmd, timeout=90):
     try:
         return subprocess.run(cmd, shell=True, capture_output=True, text=True,
-                              timeout=90).stdout.strip()
+                              timeout=timeout).stdout.strip()
     except Exception:
         return ""
 
@@ -137,15 +140,27 @@ def score(low):
     return len(hits), hits[:6]
 
 
-def carver(mem, pid):
+def carver(mem, pid, deadline):
     global saved
+    nregions = 0
+    last_log = time.time()
     for start, end in iter_regions(pid):
+        nregions += 1
+        if time.time() - last_log >= 60:
+            log("pass progress: %d regions scanned, %d chunks so far"
+                % (nregions, saved))
+            last_log = time.time()
+        if time.time() > deadline:
+            log("scan window reached mid-pass - stopping this pass")
+            break
         try:
             mem.seek(start)
         except Exception:
             continue
         pos = start
         while pos < end:
+            if time.time() > deadline:
+                break
             step = min(READ_STEP, end - pos)
             try:
                 data = mem.read(step)
@@ -205,42 +220,32 @@ def paste_bundle():
         with open(os.path.join(OUTDIR, name), "rb") as f:
             blob += b"\n-- ==== %s ====\n" % name.encode()
             blob += f.read()
-        if len(blob) > 5 * 1024 * 1024:
-            break
     meta = ("-- wave-dump %s | %d chunks | live scan of %s\n\n"
             % (time.strftime("%Y-%m-%d %H:%M"), saved, PKG)).encode()
-    # 1st choice: paste.rs (plain POST body)
-    try:
-        req = urllib.request.Request("https://paste.rs", data=meta + bytes(blob),
-                                     method="POST")
-        with urllib.request.urlopen(req, timeout=120) as r:
-            out = r.read().decode("utf-8", "replace").strip()
-            if out.startswith("http"):
-                return out
-    except Exception as e:
-        log("paste.rs failed: %s" % e)
-    # fallback: 0x0.st (multipart)
-    try:
-        boundary = "----wave%012d" % int(time.time() * 1000)
-        body = bytearray()
-        body += b"--%s\r\nContent-Disposition: form-data; name=\"file\"; filename=\"bundle.txt\"\r\nContent-Type: text/plain\r\n\r\n" % boundary.encode()
-        body += (meta + bytes(blob))[:4 * 1024 * 1024] + b"\r\n"
-        body += b"--%s--\r\n" % boundary.encode()
-        req = urllib.request.Request("https://0x0.st", data=bytes(body), method="POST")
-        req.add_header("Content-Type", "multipart/form-data; boundary=%s" % boundary)
-        req.add_header("User-Agent", "wave-dump/1.0")
-        with urllib.request.urlopen(req, timeout=120) as r:
-            out = r.read().decode("utf-8", "replace").strip()
-            if out.startswith("http"):
-                return out
-    except Exception as e:
-        log("0x0.st failed: %s" % e)
+    local = os.path.join(OUTDIR, "bundle.txt")
+    with open(local, "wb") as f:
+        f.write(meta + bytes(blob))
+    log("bundle written locally: %s (%d bytes)" % (local, len(blob) + len(meta)))
+    # curl-based uploads: catbox -> 0x0.st -> paste.rs (curl survives flaky
+    # DNS/proxy conditions better than python urllib on-device)
+    for cmd in (
+        "curl -sS --max-time 180 -F 'reqtype=fileupload' "
+        "-F 'fileToUpload=@%s' https://catbox.moe/user/api.php" % local,
+        "curl -sS --max-time 180 -F 'file=@%s' https://0x0.st" % local,
+        "curl -sS --max-time 120 --data-binary '@%s' "
+        "-H 'Content-Type: text/plain' https://paste.rs" % local,
+    ):
+        out = run(cmd, timeout=200)
+        if out.startswith("http"):
+            return out
+        log("upload attempt failed: %s" % out[:120])
     return None
 
 
 def main():
     global OUTDIR, saved
     ensure_root()
+    run("termux-wake-lock")  # best effort; keeps Termux from being frozen
     seconds, interval, launch = 900, 6.0, True
     argv, i = sys.argv[1:], 0
     while i < len(argv):
@@ -284,7 +289,7 @@ def main():
                 time.sleep(2)
                 continue
             try:
-                carver(mem, pid)
+                carver(mem, pid, deadline)
             finally:
                 mem.close()
             dt = time.time() - t0
