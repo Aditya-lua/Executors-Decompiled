@@ -226,18 +226,24 @@ def paste_bundle():
     with open(local, "wb") as f:
         f.write(meta + bytes(blob))
     log("bundle written locally: %s (%d bytes)" % (local, len(blob) + len(meta)))
-    # curl-based uploads: catbox -> 0x0.st -> paste.rs (curl survives flaky
-    # DNS/proxy conditions better than python urllib on-device)
-    for cmd in (
+    # curl-based uploads, most-reliable-first (curl survives flaky DNS/proxy
+    # conditions better than python urllib on-device)
+    cmds = (
+        "curl -sS --max-time 120 -F 'file=@%s' "
+        "https://tmpfiles.org/api/v1/upload" % local,
+        "curl -sS --max-time 120 --data-binary '@%s' https://paste.rs" % local,
         "curl -sS --max-time 180 -F 'reqtype=fileupload' "
         "-F 'fileToUpload=@%s' https://catbox.moe/user/api.php" % local,
         "curl -sS --max-time 180 -F 'file=@%s' https://0x0.st" % local,
-        "curl -sS --max-time 120 --data-binary '@%s' "
-        "-H 'Content-Type: text/plain' https://paste.rs" % local,
-    ):
+    )
+    for cmd in cmds:
         out = run(cmd, timeout=200)
+        # tmpfiles replies as JSON; the others reply with a bare URL
+        m = re.search(r"https://tmpfiles\.org/[A-Za-z0-9/._-]+", out)
+        if m:
+            return m.group(0)
         if out.startswith("http"):
-            return out
+            return out.strip()
         log("upload attempt failed: %s" % out[:120])
     return None
 
