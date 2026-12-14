@@ -1,0 +1,51 @@
+CODEX-749 — FOURTH PASS SUMMARY (runtime emulation push)
+=========================================================
+
+What was attempted
+------------------
+Recovery of the ChaCha20-encrypted prelude script (the executor's Lua API
+surface) by emulating libcodex_android.so (arm64) under Unicorn.
+
+What was recovered (new this pass)
+----------------------------------
+1. The full post-init plaintext string dictionary (692 strings):
+   decrypted-runtime-dictionary.txt
+   - complete wave_decompiler RTTI architecture (LVM Ast layer,
+     FunctionDecompiler, StructuredEmitter, TransformerSet, ...)
+   - executor internals: SetFpsCap, EnsureDrawingHook, DrawingObject,
+     AsyncHttpJob, RequestHandler/OnRequest/OnServerRequest
+   - Roblox globals list bound by the environment: game, Game, Workspace,
+     plugin, script, shared, Vector2/3, CFrame, RaycastResult, UDim2, UDim,
+     Rect, Color3, NumberRange
+   - writefile extension blocklist: .exe .scr .bat .com .csh .msi .vbs .vbe
+     .wsf .wsh .ps1 .dll .apk .dex .pif .cmd .lnk .reg .hta .jar .jse .msc
+     .msp .cpl
+2. Product identity: the UI codename is "Wave" (Welcome to Wave UI strings,
+   /sdcard/Wave/workspace, /sdcard/Wave/autoexecute, ui_preferences.txt).
+   Library codename remains Ocean (SONAME libocean_android.so); log tag
+   "OceanAndroid".
+3. VM binding verified live: the binder's dl_iterate_phdr walk matches
+   "libroblox.so" and logs "Roblox VM binding" (tag OceanAndroid).
+4. Environment descriptor tables (Ghidra 0x866358/0x866398/0x8663e8) decoded:
+   iterator snapshots of the (name, value) list the prelude loader registers.
+5. A reusable emulation harness: prelude-emu.py (boot .so, run 156 static
+   constructors, drive JNI_OnLoad, replay worker threads, invoke the prelude
+   loader directly, dump post-init memory).
+
+Prelude plaintext status: NOT recovered (yet)
+---------------------------------------------
+The gate is now precise: the prelude loader (FUN_00251474) needs the executor
+script-context object, created only on the task-driven worker path
+(FUN_00308bc8 -> init cluster -> loader call site 0x30a5b4) when the Roblox
+client lifecycle fires events. Static hosts cannot produce that context; the
+worker's pthread arg and the global registry do not contain it
+(ctx+0x48 == NULL). The expansion engine itself (FUN_0046d420 + lexer
+FUN_00442b18 + coroutine worker FUN_0024d21c) also requires that context.
+
+Files
+-----
+- decrypted-dictionary.txt    692 runtime-decrypted strings (Ghidra addr + text)
+- postinit-rw1.bin / rw2.bin  raw post-init .data segment dumps (ELF vaddr
+                              0x765530/0x77bbd0 bases)
+- prelude-emu.py              the Unicorn harness (pip install unicorn capstone)
+- emulation-trace.log         last run trace

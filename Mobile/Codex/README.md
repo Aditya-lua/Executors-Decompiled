@@ -12,6 +12,8 @@ original buildable project. Android/executor runtime behavior was not tested.
 
 - [Recovery report](reports/RECOVERY.md)
 - [Three-pass deep-dive report](reports/deep-dive-2026-12-13.txt)
+- [Fourth-pass runtime emulation report](reports/runtime-emulation-fourth-pass.txt)
+- [Live device dump toolkit (rooted device)](tools/wave-dump.py)
 - [Runtime-decrypted string dictionary](data/decrypted-runtime-dictionary.txt)
 - [Input identity and provenance](evidence/input.json)
 - [Native function index](data/functions.tsv)
@@ -28,6 +30,16 @@ original buildable project. Android/executor runtime behavior was not tested.
 
 The stock `libroblox.so` engine and the x86_64 executor variant are inventoried,
 not decompiled.
+
+## Prelude gate (current frontier)
+
+The prelude loader (`FUN_00251474`) decrypts the executor's Luau API surface
+only after the executor script-context object exists, and that object is
+created on the task-driven worker path (`FUN_00308bc8` -> init cluster ->
+call site `0x30a5b4`) when the real Roblox client lifecycle fires. Static
+emulation cannot synthesize that context (worker ctx+0x48 == NULL), so
+recovery moves to a rooted live device: `tools/wave-dump.py` scans the
+running app's memory and captures the prelude plaintext at load time.
 
 ## Input identity
 
@@ -49,5 +61,6 @@ DEX files, native binaries, tool binaries, and caches are excluded.
 | `pseudocode/libcodex_android/` | 4,145 per-function Ghidra pseudocode files + decompile index |
 | `data/` | String dumps, cross-references, decrypted strings, FastFlags, function index |
 | `scripts/` | ChaCha20 decryptors, xref scanners, string-immediate extractors |
-| `reports/` | Recovery and deep-dive reports |
-| `evidence/` | Input identity, REA batch provenance, pass-1 report |
+| `reports/` | Recovery, deep-dive and runtime-emulation reports |
+| `evidence/` | Input identity, REA batch provenance, pass-1 report, post-init memory dumps |
+| `tools/` | `wave-dump.py` - on-device live memory dump toolkit (rooted device, Termux) |
