@@ -1,0 +1,114 @@
+mapped, 172 symbol relocs, 169 stubs
+[call] syscall no=178 (from FUN_00840f6c+0xb0)
+[call] malloc size=0x4c -> 0x602000000 (from FUN_00860984+0x20)
+[call] syscall no=178 (from FUN_00840f6c+0xb0)
+[call] malloc size=0x1 -> 0x602000070 (from FUN_00860984+0x20)
+[call] malloc size=0x19 -> 0x6020000a0 (from FUN_00860984+0x20)
+[strcmp] b'LuauGcTraceUdata' vs b'LuauGcTraceUdata' -> EQ
+[strcmp] b'LuauIsYieldableSimplify' vs b'LuauGcTraceUdata' -> NE
+[strcmp] b'LuauPcallErrorContinuationReentry' vs b'LuauGcTraceUdata' -> NE
+[strcmp] b'LuauSkipDebugLocked' vs b'LuauGcTraceUdata' -> NE
+[strcmp] b'LuauInlineHitsThreshold' vs b'LuauGcTraceUdata' -> NE
+[strcmp] b'LuauRuntimeFeedback' vs b'LuauRuntimeFeedback' -> EQ
+[strcmp] b'LuauGcHeapShrinkFix' vs b'LuauRuntimeFeedback' -> NE
+[strcmp] b'LuauGcTraceUdata' vs b'LuauRuntimeFeedback' -> NE
+[strcmp] b'LuauIsYieldableSimplify' vs b'LuauRuntimeFeedback' -> NE
+[strcmp] b'LuauPcallErrorContinuationReentry' vs b'LuauRuntimeFeedback' -> NE
+[strcmp] b'LuauSkipDebugLocked' vs b'LuauRuntimeFeedback' -> NE
+[strcmp] b'LuauInlineHitsThreshold' vs b'LuauRuntimeFeedback' -> NE
+[strcmp] b'LuauExportValueSyntax' vs b'LuauExportValueSyntax' -> EQ
+[strcmp] b'DebugLuauReportReturnTypeVariadicWithTypeSuffix' vs b'LuauExportValueSyntax' -> NE
+[strcmp] b'LuauSolverV2' vs b'LuauExportValueSyntax' -> NE
+[strcmp] b'LuauLoadExplicitGcDisable' vs b'LuauExportValueSyntax' -> NE
+[strcmp] b'LuauPromoteProto' vs b'LuauExportValueSyntax' -> NE
+[strcmp] b'DebugLuauUserDefinedClassesRuntime' vs b'LuauExportValueSyntax' -> NE
+[strcmp] b'LuauSaltedInterningTable' vs b'LuauExportValueSyntax' -> NE
+[strcmp] b'LuauBufferCage' vs b'LuauExportValueSyntax' -> NE
+[strcmp] b'LuauCageSplitData' vs b'LuauExportValueSyntax' -> NE
+[strcmp] b'LuauBufferSweep' vs b'LuauExportValueSyntax' -> NE
+[strcmp] b'LuauSandboxFreezesVectorMetatable' vs b'LuauExportValueSyntax' -> NE
+[strcmp] b'LuauRuntimeFeedback' vs b'LuauExportValueSyntax' -> NE
+[strcmp] b'LuauGcHeapShrinkFix' vs b'LuauExportValueSyntax' -> NE
+[strcmp] b'LuauGcTraceUdata' vs b'LuauExportValueSyntax' -> NE
+[strcmp] b'LuauIsYieldableSimplify' vs b'LuauExportValueSyntax' -> NE
+[strcmp] b'LuauPcallErrorContinuationReentry' vs b'LuauExportValueSyntax' -> NE
+[strcmp] b'LuauSkipDebugLocked' vs b'LuauExportValueSyntax' -> NE
+[strcmp] b'LuauParseErrorLimit' vs b'LuauExportValueSyntax' -> NE
+[strcmp] b'LuauTypeLengthLimit' vs b'LuauExportValueSyntax' -> NE
+[strcmp] b'LuauRecursionLimit' vs b'LuauExportValueSyntax' -> NE
+[strcmp] b'LuauInlineHitsThreshold' vs b'LuauExportValueSyntax' -> NE
+[strcmp] b'LuauExperimentalIfLocalSyntax' vs b'LuauExperimentalIfLocalSyntax' -> EQ
+[strcmp] b'LuauSingleTypeOptionalPackReturnsAttributeParens' vs b'LuauExperimentalIfLocalSyntax' -> NE
+[strcmp] b'LuauAllowGlobalDeclarationToBeCalledClass' vs b'LuauExperimentalIfLocalSyntax' -> NE
+[strcmp] b'DebugLuauUserDefinedClasses' vs b'LuauExperimentalIfLocalSyntax' -> NE
+[strcmp] b'LuauNoInline' vs b'LuauExperimentalIfLocalSyntax' -> NE
+[strcmp] b'LuauExportValueSyntax' vs b'LuauExperimentalIfLocalSyntax' -> NE
+[strcmp] b'DebugLuauReportReturnTypeVariadicWithTypeSuffix' vs b'LuauExperimentalIfLocalSyntax' -> NE
+[strcmp] b'LuauSolverV2' vs b'LuauExperimentalIfLocalSyntax' -> NE
+[strcmp] b'LuauLoadExplicitGcDisable' vs b'LuauExperimentalIfLocalSyntax' -> NE
+[strcmp] b'LuauPromoteProto' vs b'LuauExperimentalIfLocalSyntax' -> NE
+[strcmp] b'DebugLuauUserDefinedClassesRuntime' vs b'LuauExperimentalIfLocalSyntax' -> NE
+[strcmp] b'LuauSaltedInterningTable' vs b'LuauExperimentalIfLocalSyntax' -> NE
+[strcmp] b'LuauBufferCage' vs b'LuauExperimentalIfLocalSyntax' -> NE
+[strcmp] b'LuauCageSplitData' vs b'LuauExperimentalIfLocalSyntax' -> NE
+[strcmp] b'LuauBufferSweep' vs b'LuauExperimentalIfLocalSyntax' -> NE
+[strcmp] b'LuauSandboxFreezesVectorMetatable' vs b'LuauExperimentalIfLocalSyntax' -> NE
+[strcmp] b'LuauRuntimeFeedback' vs b'LuauExperimentalIfLocalSyntax' -> NE
+[strcmp] b'LuauGcHeapShrinkFix' vs b'LuauExperimentalIfLocalSyntax' -> NE
+[strcmp] b'LuauGcTraceUdata' vs b'LuauExperimentalIfLocalSyntax' -> NE
+[strcmp] b'LuauIsYieldableSimplify' vs b'LuauExperimentalIfLocalSyntax' -> NE
+[strcmp] b'LuauPcallErrorContinuationReentry' vs b'LuauExperimentalIfLocalSyntax' -> NE
+[strcmp] b'LuauSkipDebugLocked' vs b'LuauExperimentalIfLocalSyntax' -> NE
+[strcmp] b'LuauParseErrorLimit' vs b'LuauExperimentalIfLocalSyntax' -> NE
+[strcmp] b'LuauTypeLengthLimit' vs b'LuauExperimentalIfLocalSyntax' -> NE
+[strcmp] b'LuauRecursionLimit' vs b'LuauExperimentalIfLocalSyntax' -> NE
+[strcmp] b'LuauInlineHitsThreshold' vs b'LuauExperimentalIfLocalSyntax' -> NE
+[strcmp] b'LuauExportedTypesParticipateInScc' vs b'LuauExportedTypesParticipateInScc' -> EQ
+[strcmp] b'LuauOptimizeExportTable' vs b'LuauExportedTypesParticipateInScc' -> NE
+[strcmp] b'LuauCompileTableBuiltinsCreateClear' vs b'LuauExportedTypesParticipateInScc' -> NE
+[strcmp] b'DebugLuauBufferVectorFastcalls' vs b'LuauExportedTypesParticipateInScc' -> NE
+[strcmp] b'DebugLuauTimeTracing' vs b'LuauExportedTypesParticipateInScc' -> NE
+[strcmp] b'LuauBytecodeLoadbSkip' vs b'LuauExportedTypesParticipateInScc' -> NE
+[strcmp] b'LuauInlinerNamecallSelfFromMove' vs b'LuauExportedTypesParticipateInScc' -> NE
+[strcmp] b'LuauTypeGroupInTypeArgumentsLocation' vs b'LuauExportedTypesParticipateInScc' -> NE
+[strcmp] b'LuauDeclarationFixCrashOnBadUnicode' vs b'LuauExportedTypesParticipateInScc' -> NE
+[strcmp] b'LuauExperimentalWhileLocalSyntax' vs b'LuauExportedTypesParticipateInScc' -> NE
+[strcmp] b'LuauExperimentalIfLocalSyntax' vs b'LuauExportedTypesParticipateInScc' -> NE
+[strcmp] b'LuauSingleTypeOptionalPackReturnsAttributeParens' vs b'LuauExportedTypesParticipateInScc' -> NE
+[strcmp] b'LuauAllowGlobalDeclarationToBeCalledClass' vs b'LuauExportedTypesParticipateInScc' -> NE
+[strcmp] b'DebugLuauUserDefinedClasses' vs b'LuauExportedTypesParticipateInScc' -> NE
+[strcmp] b'LuauNoInline' vs b'LuauExportedTypesParticipateInScc' -> NE
+[strcmp] b'LuauExportValueSyntax' vs b'LuauExportedTypesParticipateInScc' -> NE
+[strcmp] b'DebugLuauReportReturnTypeVariadicWithTypeSuffix' vs b'LuauExportedTypesParticipateInScc' -> NE
+[strcmp] b'LuauSolverV2' vs b'LuauExportedTypesParticipateInScc' -> NE
+[strcmp] b'LuauLoadExplicitGcDisable' vs b'LuauExportedTypesParticipateInScc' -> NE
+[strcmp] b'LuauPromoteProto' vs b'LuauExportedTypesParticipateInScc' -> NE
+[strcmp] b'DebugLuauUserDefinedClassesRuntime' vs b'LuauExportedTypesParticipateInScc' -> NE
+[strcmp] b'LuauSaltedInterningTable' vs b'LuauExportedTypesParticipateInScc' -> NE
+[strcmp] b'LuauBufferCage' vs b'LuauExportedTypesParticipateInScc' -> NE
+[strcmp] b'LuauCageSplitData' vs b'LuauExportedTypesParticipateInScc' -> NE
+[strcmp] b'LuauBufferSweep' vs b'LuauExportedTypesParticipateInScc' -> NE
+[strcmp] b'LuauSandboxFreezesVectorMetatable' vs b'LuauExportedTypesParticipateInScc' -> NE
+[strcmp] b'LuauRuntimeFeedback' vs b'LuauExportedTypesParticipateInScc' -> NE
+[strcmp] b'LuauGcHeapShrinkFix' vs b'LuauExportedTypesParticipateInScc' -> NE
+[strcmp] b'LuauGcTraceUdata' vs b'LuauExportedTypesParticipateInScc' -> NE
+[strcmp] b'LuauIsYieldableSimplify' vs b'LuauExportedTypesParticipateInScc' -> NE
+[strcmp] b'LuauPcallErrorContinuationReentry' vs b'LuauExportedTypesParticipateInScc' -> NE
+[strcmp] b'LuauSkipDebugLocked' vs b'LuauExportedTypesParticipateInScc' -> NE
+[strcmp] b'LuauCompileInlineDepth' vs b'LuauExportedTypesParticipateInScc' -> NE
+[strcmp] b'LuauCompileInlineThresholdMaxBoost' vs b'LuauExportedTypesParticipateInScc' -> NE
+[strcmp] b'LuauCompileInlineThreshold' vs b'LuauExportedTypesParticipateInScc' -> NE
+[strcmp] b'LuauCompileLoopUnrollThresholdMaxBoost' vs b'LuauExportedTypesParticipateInScc' -> NE
+[strcmp] b'LuauCompileLoopUnrollThreshold' vs b'LuauExportedTypesParticipateInScc' -> NE
+[strcmp] b'LuauParseErrorLimit' vs b'LuauExportedTypesParticipateInScc' -> NE
+[strcmp] b'LuauTypeLengthLimit' vs b'LuauExportedTypesParticipateInScc' -> NE
+[strcmp] b'LuauRecursionLimit' vs b'LuauExportedTypesParticipateInScc' -> NE
+[strcmp] b'LuauInlineHitsThreshold' vs b'LuauExportedTypesParticipateInScc' -> NE
+[call] syscall no=178 (from FUN_00840f6c+0xb0)
+[fopen] '/sdcard/Wave/ui_preferences.txt' -> NULL (missing)
+[fopen] '/data/user/0/com.roblox.client/files/wave_desktop_mobile_ui.txt' -> NULL (missing)
+[call] pthread_create start=0x1ed9a4 (JNI_OnLoad+0x36f0) SKIPPED (from JNI_OnLoad+0x86c)
+[call] pthread_create start=0x1edb18 (FUN_001edb18) SKIPPED (from JNI_OnLoad+0xd04)
+[call] dl_iterate_phdr cb=0x499b78 (FUN_00499b1c+0x5c) (from FUN_00499b1c+0x30)
+[strcmp] b'libroblox.so' vs b'libroblox.so' -> EQ
+[log:OceanAndroid] Roblox VM binding À_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_ÖÀ_Ö

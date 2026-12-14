@@ -23,3 +23,10 @@ work/
 
 # Quark run log
 *.quark.log
+
+# Local sandbox working scratch (recovery tree lives under Mobile/, PC/, etc.)
+download/
+upload/
+targets/
+tool-results/
+skills/
