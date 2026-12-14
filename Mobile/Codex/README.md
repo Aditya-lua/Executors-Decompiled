@@ -14,6 +14,10 @@ original buildable project. Android/executor runtime behavior was not tested.
 - [Three-pass deep-dive report](reports/deep-dive-2026-12-13.txt)
 - [Fourth-pass runtime emulation report](reports/runtime-emulation-fourth-pass.txt)
 - [Live device dump toolkit (rooted device)](tools/wave-dump.py)
+- [Live dump first recovery report (2026-12-14)](reports/runtime-dump-first-recovery.md)
+- [Raw live-dump bundle](evidence/runtime-dumps/live-dump-2026-12-14-bundle.txt)
+- [Runtime UI source: Codex-Keysystem-2](data/runtime-scripts/Codex-Keysystem-2.lua)
+- [Runtime UI source: Codex-Beta-2](data/runtime-scripts/Codex-Beta-2.lua)
 - [Upstream changelog 1.0.1](data/upstream-changelog-1.0.1.md)
 - [1.0.1 build triage](evidence/codex-1.0.1-triage.txt)
 - [Runtime-decrypted string dictionary](data/decrypted-runtime-dictionary.txt)
@@ -33,15 +37,26 @@ original buildable project. Android/executor runtime behavior was not tested.
 The stock `libroblox.so` engine and the x86_64 executor variant are inventoried,
 not decompiled.
 
-## Prelude gate (current frontier)
+## Prelude gate — broken via live dump (2026-12-14)
 
 The prelude loader (`FUN_00251474`) decrypts the executor's Luau API surface
 only after the executor script-context object exists, and that object is
 created on the task-driven worker path (`FUN_00308bc8` -> init cluster ->
 call site `0x30a5b4`) when the real Roblox client lifecycle fires. Static
 emulation cannot synthesize that context (worker ctx+0x48 == NULL), so
-recovery moves to a rooted live device: `tools/wave-dump.py` scans the
+recovery moved to a rooted live device: `tools/wave-dump.py` scans the
 running app's memory and captures the prelude plaintext at load time.
+
+**First recovery succeeded** (see
+[reports/runtime-dump-first-recovery.md](reports/runtime-dump-first-recovery.md)):
+8 chunks captured from a rooted cloud phone confirm the prelude bootstrap
+(HWID whitelist, per-game task dispatch, remote UI fetch URLs) and the
+runtime UI framework in plaintext. The loader pulls its UI from public
+gists, so the full 6,256-line `Codex-Keysystem-2` UI source is archived at
+`data/runtime-scripts/`, and the boot chain (Arceus-X-NEO file system,
+Xploit-Framework UI, `wss://api.codex.lol/live` auth gateway, scriptblox
+browser) is fully mapped. Remaining gap: the C-side implementations of the
+executor API names, targeted with a longer re-scan.
 
 ## Input identity
 
